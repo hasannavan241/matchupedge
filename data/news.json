@@ -2671,7 +2671,7 @@
    "summary": "Tennessee expects rookie WR Carnell Tate back from a shoulder injury that cost him two games, but RB Tyjae Spears went to injured reserve. Dallas is badly hit: TE Jake Ferguson, G Tyler Booker, S P.J. Locke and WR Jonathan Mingo are inactive and CB DaRon Bland is on injured reserve."
   },
   "nfl_2026_12_ATL_MIN": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "ATL @ MIN",
    "items": [
     {
@@ -2700,6 +2700,15 @@
      "text": "The Vikings traded for Kirk Cousins from the Raiders on Nov. 10; he remains the starter.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28",
+     "team": "MIN",
+     "text": "LB Blake Cashman (back) was added to the injury report as questionable.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -2711,12 +2720,16 @@
     {
      "t": "NFL Week 12 injury report",
      "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+    },
+    {
+     "t": "NFL news roundup: Latest league updates from Saturday, Nov. 28",
+     "u": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
     }
    ],
-   "summary": "Kirk Cousins, reacquired Nov. 10, starts against his old team for Minnesota (7-3), which has ruled out WR Jordan Addison, LT Christian Darrisaw and CB Isaiah Rodgers; S Harrison Smith is questionable. Atlanta (3-7) is without five, including WRs Jahan Dotson and Zachariah Branch and G Matthew Bergeron."
+   "summary": "Kirk Cousins, reacquired Nov. 10, starts against his old team for Minnesota (7-3), which has ruled out WR Jordan Addison, LT Christian Darrisaw and CB Isaiah Rodgers; S Harrison Smith and LB Blake Cashman are questionable. Atlanta (3-7) is without five, including WRs Jahan Dotson and Zachariah Branch and G Matthew Bergeron."
   },
   "nfl_2026_12_BAL_HOU": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "BAL @ HOU",
    "items": [
     {
@@ -2765,6 +2778,10 @@
     {
      "t": "NFL Week 12 injury report",
      "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+    },
+    {
+     "t": "NFL Transactions: Saturday 11/28",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/"
     }
    ],
    "summary": "Baltimore (4-7) has lost six straight with Jacoby Brissett in for Lamar Jackson. DT Nnamdi Madubuike, G Vega Ioane and S Jaylinn Hawkins are out, but CB Marlon Humphrey returns from a one-game suspension. Houston (4-6) has ruled out DE Danielle Hunter, WR Kayshon Boutte, TE Brevin Jordan and C Keylan Rutledge."
@@ -3117,7 +3134,7 @@
    "summary": "A Thanksgiving-night fight for first in the AFC: Buffalo (9-1) leads Kansas City (8-2) by a game. The Chiefs are without RB Kenneth Walker III, RT Jaylon Moore and DT Omarr Norman-Lott, while RG Trey Smith returns from a concussion. Buffalo made CB Christian Benford inactive; TE Dalton Kincaid, G O'Cyrus Torrence and LB Dorian Williams are not among the inactives."
   },
   "nfl_2026_12_LV_CLE": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "LV @ CLE",
    "items": [
     {
@@ -3146,6 +3163,24 @@
      "text": "DE Derek Barnett is out; WR Denzel Boston, G Austin Barber and RB Raheim Sanders are questionable.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://dicecitysports.com/2026/11/28/raiders-make-multiple-roster-moves-ahead-of-browns-matchup-brock-bowers-remains-questionable",
+     "team": "LV",
+     "text": "DT Tim Keenan III and G Jackson Powers-Johnson were placed on IR; DE Patrick Johnson was activated from IR.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/",
+     "team": "CLE",
+     "text": "RB Raheim Sanders was activated from injured reserve.",
+     "total": 0,
+     "type": "other"
     }
    ],
    "lg": "nfl",
@@ -3157,12 +3192,16 @@
     {
      "t": "NFL Week 12 injury report",
      "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+    },
+    {
+     "t": "Raiders make multiple roster moves ahead of Browns matchup",
+     "u": "https://dicecitysports.com/2026/11/28/raiders-make-multiple-roster-moves-ahead-of-browns-matchup-brock-bowers-remains-questionable"
     }
    ],
    "summary": "Rookie Fernando Mendoza makes his second start for Las Vegas (4-7), whose defensive interior is gutted: DTs Adam Butler, Tonka Hemingway and Tim Keenan III are out. TE Brock Bowers (ankle) is questionable after missing Friday's practice. Cleveland (6-4) has ruled out DE Derek Barnett; WR Denzel Boston and RG Austin Barber are questionable."
   },
   "nfl_2026_12_NE_LAC": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "NE @ LAC",
    "items": [
     {
@@ -3200,6 +3239,15 @@
      "text": "Tommy DeVito starts at quarterback with Drake Maye (fibula) out.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/",
+     "team": "NE",
+     "text": "Starting G Alijah Vera-Tucker was activated from injured reserve, where he had been since Oct. 22; WR A.J. Brown went to IR.",
+     "total": 0,
+     "type": "return"
     }
    ],
    "lg": "nfl",
@@ -3215,12 +3263,16 @@
     {
      "t": "NFL Week 12 injury report",
      "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+    },
+    {
+     "t": "NFL Transactions: Saturday 11/28",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/"
     }
    ],
-   "summary": "A battle of backups: Justin Herbert (concussion) is out, so DJ Uiagalelei makes his first career start for Los Angeles (1-9), and Tommy DeVito starts for New England (5-5) with Drake Maye out. The Patriots have also ruled out WRs A.J. Brown and Romeo Doubs and CB Carlton Davis III; the Chargers are thin at linebacker."
+   "summary": "A battle of backups: Justin Herbert (concussion) is out, so DJ Uiagalelei makes his first career start for Los Angeles (1-9), and Tommy DeVito starts for New England (5-5) with Drake Maye out. The Patriots get G Alijah Vera-Tucker back from IR but are without WRs A.J. Brown and Romeo Doubs and CB Carlton Davis III; the Chargers are thin at linebacker."
   },
   "nfl_2026_12_NO_CIN": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "NO @ CIN",
    "items": [
     {
@@ -3249,6 +3301,15 @@
      "text": "G Dalton Risner out; CB Jalen Davis doubtful; WR Tee Higgins (hamstring, no practice Friday) and WR Andrei Iosivas (thumb) questionable.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0.2,
+     "src": "https://www.wlwt.com/article/andrei-iosivas-activated-off-injured-reserve/74554982",
+     "team": "CIN",
+     "text": "WR Andrei Iosivas, a Week 1 starter, was activated from IR after missing about two months with a thumb injury.",
+     "total": 0,
+     "type": "return"
     }
    ],
    "lg": "nfl",
@@ -3264,12 +3325,20 @@
     {
      "t": "Saints Friday Injury Report: Week 12",
      "u": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-friday"
+    },
+    {
+     "t": "Andrei Iosivas activated from injured reserve ahead of Bengals' matchup with Saints",
+     "u": "https://www.wlwt.com/article/andrei-iosivas-activated-off-injured-reserve/74554982"
+    },
+    {
+     "t": "Tee Higgins injury update",
+     "u": "https://bleacherreport.com/articles/25538190-tee-higgins-injury-update-latest-bengals-wrs-hamstring-and-status-saints-game"
     }
    ],
-   "summary": "New Orleans (3-7) visits Cincinnati (7-3) without TE Juwan Johnson, with both starting tackles, Taliese Fuaga and Asim Richards, questionable along with TE Noah Fant. The Bengals have ruled out G Dalton Risner, list CB Jalen Davis as doubtful, and WR Tee Higgins (hamstring) is questionable after not practicing Friday."
+   "summary": "New Orleans (3-7) visits Cincinnati (7-3) without TE Juwan Johnson, with both starting tackles, Taliese Fuaga and Asim Richards, questionable along with TE Noah Fant. The Bengals get WR Andrei Iosivas back from IR, but WR Tee Higgins (hamstring) is questionable after missing Friday and G Dalton Risner is out."
   },
   "nfl_2026_12_NYG_IND": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "NYG @ IND",
    "items": [
     {
@@ -3307,6 +3376,15 @@
      "text": "DT Shelby Harris (illness) is out; OLB Abdul Carter and CB Dru Phillips have no designation.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28",
+     "team": "IND",
+     "text": "CB Cam Taylor-Britt (groin) was activated from injured reserve and removed from the injury report.",
+     "total": 0,
+     "type": "return"
     }
    ],
    "lg": "nfl",
@@ -3322,12 +3400,16 @@
     {
      "t": "Giants' Shelby Harris out, Abdul Carter cleared",
      "u": "https://www.si.com/nfl/giants/onsi/giants-shelby-harris-out-abdul-carter-cleared-colts-injury-report-01m8fgeektjq"
+    },
+    {
+     "t": "NFL news roundup: Latest league updates from Saturday, Nov. 28",
+     "u": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
     }
    ],
-   "summary": "Anthony Richardson makes his first start since 2024 for Indianapolis (3-8), which gets CB Sauce Gardner and LT Bernhard Raimann back after one missed game but has ruled out T Jalen Travis and CB Charvarius Ward. The Giants (6-3-1) are without DT Shelby Harris; OLB Abdul Carter and CB Dru Phillips are cleared to play."
+   "summary": "Anthony Richardson makes his first start since 2024 for Indianapolis (3-8), which gets CBs Sauce Gardner and Cam Taylor-Britt and LT Bernhard Raimann back but has ruled out T Jalen Travis and CB Charvarius Ward. The Giants (6-3-1) are without DT Shelby Harris; OLB Abdul Carter and CB Dru Phillips are cleared to play."
   },
   "nfl_2026_12_NYJ_MIA": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "NYJ @ MIA",
    "items": [
     {
@@ -3365,6 +3447,33 @@
      "text": "CB Julius Brents, WR Jared Wayne and P Bradley Pinion are out; LB Ronnie Harrison questionable.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/",
+     "team": "NYJ",
+     "text": "DT T'Vondre Sweat was activated from injured reserve (knee) and returns to the run defense.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28",
+     "team": "NYJ",
+     "text": "DL David Onyemata (abdomen) was downgraded to out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/",
+     "team": "MIA",
+     "text": "LB Ronnie Harrison was activated from injured reserve.",
+     "total": 0,
+     "type": "other"
     }
    ],
    "lg": "nfl",
@@ -3376,9 +3485,17 @@
     {
      "t": "NFL Week 12 injury report",
      "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+    },
+    {
+     "t": "NFL news roundup: Latest league updates from Saturday, Nov. 28",
+     "u": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+    },
+    {
+     "t": "NFL Transactions: Saturday 11/28",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/"
     }
    ],
-   "summary": "The Jets (3-8) come off a win at the Chargers but will be without WR Omar Cooper Jr.; DTs T'Vondre Sweat and David Onyemata are questionable while awaiting activation from IR. Miami (1-9) starts rookie Kyle McCord for a third straight week, has ruled out CB Julius Brents and WR Jared Wayne, and loses punter Bradley Pinion."
+   "summary": "The Jets (3-8) come off a win at the Chargers and get DT T'Vondre Sweat back from IR, though DL David Onyemata and WR Omar Cooper Jr. are out. Miami (1-9) starts rookie Kyle McCord for a third straight week, has ruled out CB Julius Brents and WR Jared Wayne, and loses punter Bradley Pinion."
   },
   "nfl_2026_12_PHI_DAL": {
    "at": "2026-11-26T17:06:09Z",
@@ -3452,7 +3569,7 @@
    "summary": "Philadelphia (3-7) starts Joe Milton against his former team with Jalen Hurts out for the season. CB Quinyon Mitchell and Saquon Barkley have no designation; CB Jonathan Jones and OLB Arnold Ebiketie are out. Dallas gets S Jalen Thompson back from injured reserve and LBs Dee Winters and Jaishawn Barham are cleared, but TE Jake Ferguson and G Tyler Booker are out."
   },
   "nfl_2026_12_SEA_SF": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "SEA @ SF",
    "items": [
     {
@@ -3499,6 +3616,15 @@
      "text": "G Quenton Nelson, RT Abe Lucas and NT Jarran Reed are out.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/49ers-activate-austen-pleasants-waive-214431907.html",
+     "team": "SF",
+     "text": "OL Austen Pleasants was activated from injured reserve, with RT Colton McKivitz on IR.",
+     "total": 0,
+     "type": "other"
     }
    ],
    "lg": "nfl",
@@ -3518,12 +3644,16 @@
     {
      "t": "NFL Week 12 injury report",
      "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
+    },
+    {
+     "t": "49ers activate Austen Pleasants, waive Tatum Bethune",
+     "u": "https://sports.yahoo.com/nfl/articles/49ers-activate-austen-pleasants-waive-214431907.html"
     }
    ],
    "summary": "Brock Purdy (ankle) is out, so Mac Jones makes his first start of the season for San Francisco (9-1). Seattle (6-4) gets QB Sam Darnold, LT Charles Cross and DT Leonard Williams back after two missed games but is without G Quenton Nelson, RT Abe Lucas and NT Jarran Reed. WR Mike Evans (Achilles) is questionable after a limited week."
   },
   "nfl_2026_12_TEN_JAX": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "TEN @ JAX",
    "items": [
     {
@@ -3552,6 +3682,15 @@
      "text": "WR Parker Washington, RB Bhayshul Tuten, G Patrick Mekari and DE B.J. Green are out; C Robert Hainsey questionable.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/titans-fail-activate-fernando-carmona-214518794.html",
+     "team": "TEN",
+     "text": "Rookie RG Fernando Carmona Jr. was not activated from IR and was downgraded to out; LG Peter Skoronski is also out.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -3567,12 +3706,16 @@
     {
      "t": "Titans WR Wan'Dale Robinson out for season",
      "u": "https://www.profootballrumors.com/2026/11/titans-wr-wandale-robinson-out-for-season"
+    },
+    {
+     "t": "Titans fail to activate Fernando Carmona; downgrade him to out",
+     "u": "https://sports.yahoo.com/nfl/articles/titans-fail-activate-fernando-carmona-214518794.html"
     }
    ],
-   "summary": "Tennessee (1-9) visits Jacksonville (7-3) without CB Cor'Dale Flott, S Terrell Burgess and WR Wan'Dale Robinson, who is out for the season; T Dan Moore Jr. and rookie G Fernando Carmona Jr., still on injured reserve, are questionable. The Jaguars have ruled out WR Parker Washington, RB Bhayshul Tuten, G Patrick Mekari and DE B.J. Green."
+   "summary": "Tennessee (1-9) visits Jacksonville (7-3) without CB Cor'Dale Flott, S Terrell Burgess, WR Wan'Dale Robinson and both starting guards, Peter Skoronski and Fernando Carmona Jr., who was not activated from IR; T Dan Moore Jr. is questionable. The Jaguars have ruled out WR Parker Washington, RB Bhayshul Tuten, G Patrick Mekari and DE B.J. Green."
   },
   "nfl_2026_12_WAS_ARI": {
-   "at": "2026-11-28T17:06:58Z",
+   "at": "2026-11-29T00:05:05Z",
    "game": "WAS @ ARI",
    "items": [
     {
@@ -3618,8 +3761,8 @@
   }
  },
  "meta": {
-  "at": "2026-11-28T17:08:00Z",
-  "games": 17,
-  "note": "Week 12 NFL refresh, 5 NBA Saturday games, Ipswich v Villa pre-kickoff update"
+  "at": "2026-11-29T00:05:05Z",
+  "games": 10,
+  "note": "Saturday refresh of Week 12 Sunday NFL games: IR activations and downgrades."
  }
 }
