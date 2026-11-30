@@ -1,5 +1,109 @@
 {
  "docs": {
+  "epl_401878750": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Brentford v Arsenal",
+   "items": [
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/rice-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-brentford_610123.html",
+     "team": "Arsenal",
+     "text": "Bukayo Saka (quad) is out for at least another couple of weeks.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/rice-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-brentford_610123.html",
+     "team": "Arsenal",
+     "text": "Martín Zubimendi (hamstring) is out until just before Christmas.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.06,
+     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/rice-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-brentford_610123.html",
+     "team": "Arsenal",
+     "text": "Declan Rice (dead leg) missed the Man City draw and is a doubt.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.03,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Arsenal",
+     "text": "David Raya (shoulder) was a doubt before the weekend.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Brentford",
+     "text": "Nathan Collins, Aaron Hickey, Rico Henry, Antoni Milambo, Josh Dasilva and Kaye Furo listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Brentford",
+     "text": "Igor Thiago was suspended for gameweek 12 and is available again.",
+     "total": 0,
+     "type": "return"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Arsenal injury, suspension list vs. Brentford (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/rice-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-brentford_610123.html"
+    },
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Leaders Arsenal, six points clear after a 2-2 draw with Man City, are without Bukayo Saka and Martín Zubimendi until around Christmas, and Declan Rice is a doubt with a dead leg. Brentford, fresh from a 4-0 win over Man United, have a long injury list but get Igor Thiago back from suspension. It's a London derby, four days before Arsenal face Tottenham."
+  },
+  "epl_401878751": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Aston Villa v Everton",
+   "items": [
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Aston Villa",
+     "text": "Amadou Onana (knee) and Matteo Ruggeri (hamstring) listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Everton",
+     "text": "James Tarkowski was suspended for gameweek 12 and is available again.",
+     "total": 0,
+     "type": "return"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Aston Villa remain without Amadou Onana (knee) and Matteo Ruggeri (hamstring). Everton had captain James Tarkowski suspended for gameweek 12 and otherwise reported no absences."
+  },
   "epl_401878752": {
    "at": "2026-11-28T17:06:58Z",
    "game": "Ipswich v Aston Villa",
@@ -75,6 +179,300 @@
     }
    ],
    "summary": "Ipswich, winless in five and two points above the drop zone, have Leif Davis fit to start at left-back. Villa, winless in six in all competitions and without a goal in four of them, lost at Galatasaray on Tuesday; Matty Cash is back from concussion and Pau Torres returns, but Matteo Ruggeri and Amadou Onana remain out."
+  },
+  "epl_401879217": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Newcastle v Man United",
+   "items": [
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/maguire-out-sesko-rashford-latest-man-united-injury-suspension-list-vs-newcastle_610118.html",
+     "team": "Man United",
+     "text": "Harry Maguire is suspended after his fifth league booking of the season.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/maguire-out-sesko-rashford-latest-man-united-injury-suspension-list-vs-newcastle_610118.html",
+     "team": "Man United",
+     "text": "Benjamin Šeško (shin, until the new year) and Carlos Baleba (hamstring) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Man United",
+     "text": "Bruno Fernandes (virus) was a doubt before the weekend.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/maguire-out-sesko-rashford-latest-man-united-injury-suspension-list-vs-newcastle_610118.html",
+     "team": "Man United",
+     "text": "Marcus Rashford (hip), out since mid-October, is a major doubt; Manuel Ugarte (knee) out long-term.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.06,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Newcastle",
+     "text": "Joelinton (hamstring) and Ewen Jaouen listed out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Man United injury, suspension list vs. Newcastle (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/maguire-out-sesko-rashford-latest-man-united-injury-suspension-list-vs-newcastle_610118.html"
+    },
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Man United, beaten 4-0 at Brentford, lose Harry Maguire to a one-match ban and are without Benjamin Šeško, Carlos Baleba and Manuel Ugarte; Marcus Rashford is a major doubt and Bruno Fernandes was a doubt with a virus. Newcastle are missing Joelinton."
+  },
+  "epl_401879218": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Man City v Leeds",
+   "items": [
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Man City",
+     "text": "Antoine Semenyo (knee) listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Leeds",
+     "text": "Mateo Joseph (knee) listed out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Manchester City drew 2-2 with leaders Arsenal at the weekend and are missing only Antoine Semenyo (knee) on the latest list. Leeds are also close to full strength, with only Mateo Joseph out."
+  },
+  "epl_401879219": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Liverpool v Sunderland",
+   "items": [
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/anyone-back-for-iraola-liverpool-injury-suspension-list-vs-sunderland_610153.html",
+     "team": "Liverpool",
+     "text": "Cody Gakpo is out with a calf injury picked up on international duty.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/anyone-back-for-iraola-liverpool-injury-suspension-list-vs-sunderland_610153.html",
+     "team": "Liverpool",
+     "text": "Ryan Gravenberch (heel) is a major doubt; Iraola says they are managing the pain.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-29T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/anyone-back-for-iraola-liverpool-injury-suspension-list-vs-sunderland_610153.html",
+     "team": "Liverpool",
+     "text": "Hugo Ekitike (Achilles), Giovanni Leoni and Conor Bradley (knees) are long-term absentees.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Sunderland",
+     "text": "Granit Xhaka (calf) listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Sunderland",
+     "text": "Brian Brobbey, Dan Ballard, Habib Diarra and Romaine Mundle also listed out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Liverpool injury, suspension list vs. Sunderland (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/anyone-back-for-iraola-liverpool-injury-suspension-list-vs-sunderland_610153.html"
+    },
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Andoni Iraola's Liverpool, fourth after a 1-1 Merseyside derby, are without Cody Gakpo (calf), and Ryan Gravenberch is a major doubt with a heel problem. Hugo Ekitike remains out until January. Sunderland, beaten 2-0 by Tottenham, are missing Granit Xhaka, Brian Brobbey, Dan Ballard, Habib Diarra and Romaine Mundle."
+  },
+  "epl_401879220": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Hull City v Nottm Forest",
+   "items": [
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Hull City",
+     "text": "Hidemasa Morita, Tim Iroegbunam, Eliot Matazo, Joe Gelhardt and Matt Targett listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.04,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Hull City",
+     "text": "Charlie Hughes (groin) and Ilyas Ansah (back) are doubts.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.06,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Nottm Forest",
+     "text": "Nicolás Domínguez (muscle) and Nicolò Savona (knee) listed out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    },
+    {
+     "t": "Hull City vs Nottingham Forest preview (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/premier-league/hull-city-vs-nottingham-forest_game_263843.html"
+    }
+   ],
+   "summary": "Hull, who beat Brighton 2-0 on 22 November, have a long injury list in midfield, with Hidemasa Morita, Tim Iroegbunam and Eliot Matazo out. Forest arrive after beating Chelsea 3-2 and are missing only Nicolás Domínguez and Nicolò Savona."
+  },
+  "epl_401879222": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Chelsea v Crystal Palace",
+   "items": [
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.15,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Chelsea",
+     "text": "Striker João Pedro (quad), Reece James (knee), Jorrel Hato (back) and Maxence Lacroix (hamstring) listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.03,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Chelsea",
+     "text": "Jamie Gittens (ankle) is a doubt.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Crystal Palace",
+     "text": "Ismaila Sarr (groin), Chadi Riad (knee) and Takehiro Tomiyasu (calf) listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Crystal Palace",
+     "text": "Jean-Philippe Mateta and Yeremy Pino were suspended for gameweek 12 and are available again.",
+     "total": 0,
+     "type": "return"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Chelsea come off a 3-2 defeat at Nottingham Forest and, per the latest team news, are without striker João Pedro and Reece James, with Jamie Gittens a doubt. Palace are missing Ismaila Sarr, but Jean-Philippe Mateta and Yeremy Pino have served their suspensions."
+  },
+  "epl_401879223": {
+   "at": "2026-11-30T00:05:42Z",
+   "game": "Bournemouth v Brighton",
+   "items": [
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Bournemouth",
+     "text": "Alex Toth, Julian Araújo and Juanlu Sánchez listed out; Eli Junior Kroupi (illness) a doubt.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Brighton",
+     "text": "Kaoru Mitoma, Evan Ferguson, Stefanos Tzimas, Malick Yalcouye and Zadok Yohanna listed out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-27T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "team": "Brighton",
+     "text": "Matt O'Riley (ankle), Jaouen Hadjam and Olivier Boscagli are doubts.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    }
+   ],
+   "summary": "Bournemouth are without full-backs Julian Araújo and Juanlu Sánchez and midfielder Alex Toth, with Eli Junior Kroupi a doubt. Brighton have a long list: Kaoru Mitoma and Evan Ferguson are out, and Matt O'Riley is a doubt."
   },
   "epl_401879226": {
    "at": "2026-11-27T17:06:00Z",
@@ -1986,77 +2384,6 @@
    ],
    "summary": "Cincinnati plays without RG Dalton Risner and S Kyle Dugger, both inactive; reserve Jalen Rivers starts at right guard. Joe Burrow starts after a midweek illness. Washington is expected to have RB Jacory Croskey-Merritt back from four games on IR, but CB Amik Robertson is inactive and Terry McLaurin remains on IR."
   },
-  "nfl_2026_11_MIN_SF": {
-   "at": "2026-11-23T00:06:50Z",
-   "game": "MIN @ SF",
-   "items": [
-    {
-     "at": "2026-11-20T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.yardbarker.com/nfl/articles/49ers_vs_vikings_final_injurypractice_report_ahead_of_week_11_showdown/s1_17111_44594023",
-     "team": "MIN",
-     "text": "QB Kyler Murray (hamstring) is ruled out; Kirk Cousins starts again.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-11-20T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.yardbarker.com/nfl/articles/49ers_vs_vikings_final_injurypractice_report_ahead_of_week_11_showdown/s1_17111_44594023",
-     "team": "MIN",
-     "text": "WR Jordan Addison (thumb) ruled out; CB Isaiah Rodgers and S Jay Ward were questionable.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-22T12:00:00Z",
-     "impact": 0.5,
-     "src": "https://www.49ers.com/news/mike-evans-active-dre-greenlaw-out-vs-vikings-inactives-week-11-minvssf",
-     "team": "SF",
-     "text": "WR Mike Evans (Achilles) is active for his first game since Week 6.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-11-22T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.49ers.com/news/mike-evans-active-dre-greenlaw-out-vs-vikings-inactives-week-11-minvssf",
-     "team": "SF",
-     "text": "LB Dre Greenlaw (neck) is inactive; QB Mac Jones (illness) is active as the backup.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-21T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-minvssf",
-     "team": "SF",
-     "text": "DL CJ West activated from IR; CB Nate Hobbs downgraded to out; WR Brandin Cooks waived.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Mike Evans Active, Dre Greenlaw OUT vs. Vikings; Inactives Week 11 #MINvsSF",
-     "u": "https://www.49ers.com/news/mike-evans-active-dre-greenlaw-out-vs-vikings-inactives-week-11-minvssf"
-    },
-    {
-     "t": "Mike Evans officially active for SNF in Mexico (NBC Sports)",
-     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-22/mike-evans-officially-active-for-snf-in-mexico"
-    },
-    {
-     "t": "49ers vs. Vikings final injury/practice report ahead of Week 11 showdown (Yardbarker)",
-     "u": "https://www.yardbarker.com/nfl/articles/49ers_vs_vikings_final_injurypractice_report_ahead_of_week_11_showdown/s1_17111_44594023"
-    },
-    {
-     "t": "49ers Make a Series of Moves Ahead of #MINvsSF",
-     "u": "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-minvssf"
-    }
-   ],
-   "summary": "Kirk Cousins starts again for Minnesota with Kyler Murray (hamstring) and WR Jordan Addison ruled out. San Francisco gets WR Mike Evans back for his first game since Week 6, but LB Dre Greenlaw (neck) is inactive and CB Nate Hobbs is out."
-  },
   "nfl_2026_12_ATL_MIN": {
    "at": "2026-11-29T17:08:15Z",
    "game": "ATL @ MIN",
@@ -2190,7 +2517,7 @@
    "summary": "Baltimore (4-7) has lost six straight with Jacoby Brissett in for Lamar Jackson. DT Nnamdi Madubuike, G Vega Ioane and S Jaylinn Hawkins are inactive, but CB Marlon Humphrey is back from a one-game suspension and RB Derrick Henry is cleared. Houston (4-6) is without DE Danielle Hunter, WR Kayshon Boutte and C Keylan Rutledge."
   },
   "nfl_2026_12_CAR_TB": {
-   "at": "2026-11-29T17:08:15Z",
+   "at": "2026-11-30T00:05:42Z",
    "game": "CAR @ TB",
    "items": [
     {
@@ -2536,33 +2863,24 @@
    "summary": "A Thanksgiving-night fight for first in the AFC: Buffalo (9-1) leads Kansas City (8-2) by a game. The Chiefs are without RB Kenneth Walker III, RT Jaylon Moore and DT Omarr Norman-Lott, while RG Trey Smith returns from a concussion. Buffalo made CB Christian Benford inactive; TE Dalton Kincaid, G O'Cyrus Torrence and LB Dorian Williams are not among the inactives."
   },
   "nfl_2026_12_LV_CLE": {
-   "at": "2026-11-29T17:08:15Z",
+   "at": "2026-11-30T00:05:42Z",
    "game": "LV @ CLE",
    "items": [
     {
-     "at": "2026-11-27T12:00:00Z",
+     "at": "2026-11-29T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/bowers-practices-limited-basis-ahead-000314947.html",
+     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
      "team": "LV",
-     "text": "Rookie QB Fernando Mendoza makes his second career start.",
+     "text": "Rookie QB Fernando Mendoza, the No. 1 overall pick, makes his third career start.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-11-27T12:00:00Z",
+     "at": "2026-11-29T23:50:00Z",
      "impact": 0,
-     "src": "https://www.raiders.com/news/raiders-browns-week-12-injury-report",
+     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
      "team": "LV",
-     "text": "DTs Adam Butler, Tonka Hemingway, Tim Keenan III and G Jackson Powers-Johnson are out; TE Brock Bowers (ankle) questionable.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.raiders.com/news/raiders-browns-week-12-injury-report",
-     "team": "CLE",
-     "text": "DE Derek Barnett is out; WR Denzel Boston, G Austin Barber and RB Raheim Sanders are questionable.",
+     "text": "TE Brock Bowers (ankle) is inactive, his second straight missed game.",
      "total": 0,
      "type": "injury"
     },
@@ -2571,49 +2889,45 @@
      "impact": 0,
      "src": "https://dicecitysports.com/2026/11/28/raiders-make-multiple-roster-moves-ahead-of-browns-matchup-brock-bowers-remains-questionable",
      "team": "LV",
-     "text": "DT Tim Keenan III and G Jackson Powers-Johnson were placed on IR; DE Patrick Johnson was activated from IR.",
+     "text": "DTs Adam Butler and Tonka Hemingway are out; DT Tim Keenan III and G Jackson Powers-Johnson are on IR.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-11-28T12:00:00Z",
+     "at": "2026-11-29T23:50:00Z",
      "impact": 0,
-     "src": "https://nfltraderumors.co/nfl-transactions-saturday-11-28-2/",
+     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
      "team": "CLE",
-     "text": "RB Raheim Sanders was activated from injured reserve.",
+     "text": "Rookie WR Denzel Boston (quad) and DE Derek Barnett are inactive; RG Austin Barber (knee) is active.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-29T23:50:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
+     "team": "CLE",
+     "text": "RB Raheim Sanders, activated from IR after a Week 5 hip injury, is active.",
      "total": 0,
      "type": "other"
-    },
-    {
-     "at": "2026-11-29T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.rotowire.com/football/headlines/brock-bowers-injury-unlikely-to-play-sunday-per-rapoport-650380",
-     "team": "LV",
-     "text": "TE Brock Bowers (ankle) is unlikely to play, per NFL Network; he will warm up before a decision.",
-     "total": 0,
-     "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
+     "t": "Denzel Boston, Brock Bowers ruled out as Browns face Raiders on SNF",
+     "u": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html"
+    },
+    {
      "t": "Raiders-Browns Week 12 injury report",
      "u": "https://www.raiders.com/news/raiders-browns-week-12-injury-report"
     },
     {
-     "t": "NFL Week 12 injury report",
-     "u": "https://amp.nfl.com/news/nfl-week-12-injury-report-2026-season"
-    },
-    {
      "t": "Raiders make multiple roster moves ahead of Browns matchup",
      "u": "https://dicecitysports.com/2026/11/28/raiders-make-multiple-roster-moves-ahead-of-browns-matchup-brock-bowers-remains-questionable"
-    },
-    {
-     "t": "Brock Bowers Injury: Unlikely to play Sunday, per Rapoport",
-     "u": "https://www.rotowire.com/football/headlines/brock-bowers-injury-unlikely-to-play-sunday-per-rapoport-650380"
     }
    ],
-   "summary": "Rookie Fernando Mendoza makes his second start for Las Vegas (4-7), whose defensive interior is gutted: DTs Adam Butler, Tonka Hemingway and Tim Keenan III are out. TE Brock Bowers (ankle) is questionable and reported unlikely to play. Cleveland (6-4) has ruled out DE Derek Barnett; WR Denzel Boston and RG Austin Barber are questionable."
+   "summary": "Rookie Fernando Mendoza makes his third start for Las Vegas (4-7) without TE Brock Bowers, who is inactive again, and with DTs Adam Butler and Tonka Hemingway out. Cleveland (6-4) is without rookie WR Denzel Boston and DE Derek Barnett, but RG Austin Barber plays and RB Raheim Sanders is back from IR."
   },
   "nfl_2026_12_NE_LAC": {
    "at": "2026-11-29T17:08:15Z",
@@ -3207,8 +3521,8 @@
   }
  },
  "meta": {
-  "at": "2026-11-29T17:09:00Z",
-  "games": 21,
-  "note": "NFL Week 12 Sunday inactives and MNF statuses plus Sunday NBA slate; no EPL match within 72h."
+  "at": "2026-11-30T00:06:30Z",
+  "games": 10,
+  "note": "LV@CLE inactives, CAR@TB refreshed, 8 EPL midweek matches added from latest team news."
  }
 }
