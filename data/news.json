@@ -1,7 +1,7 @@
 {
  "docs": {
   "epl_401878750": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Brentford v Arsenal",
    "items": [
     {
@@ -23,22 +23,22 @@
      "type": "injury"
     },
     {
-     "at": "2026-11-29T12:00:00Z",
+     "at": "2026-11-30T12:00:00Z",
      "impact": -0.06,
-     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/rice-saka-zubimendi-latest-arsenal-injury-suspension-list-vs-brentford_610123.html",
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
      "team": "Arsenal",
-     "text": "Declan Rice (dead leg) missed the Man City draw and is a doubt.",
+     "text": "Declan Rice (dead leg) missed the Man City draw; Arteta: 'a matter of days'. A doubt.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": -0.03,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
      "team": "Arsenal",
-     "text": "David Raya (shoulder) was a doubt before the weekend.",
+     "text": "David Raya passed a fitness test and played the full 90 against Man City.",
      "total": 0,
-     "type": "injury"
+     "type": "return"
     },
     {
      "at": "2026-11-27T12:00:00Z",
@@ -68,12 +68,16 @@
     {
      "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
      "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    },
+    {
+     "t": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out"
     }
    ],
-   "summary": "Leaders Arsenal, six points clear after a 2-2 draw with Man City, are without Bukayo Saka and Martín Zubimendi until around Christmas, and Declan Rice is a doubt with a dead leg. Brentford, fresh from a 4-0 win over Man United, have a long injury list but get Igor Thiago back from suspension. It's a London derby, four days before Arsenal face Tottenham."
+   "summary": "Leaders Arsenal, six points clear after a 2-2 draw with Man City, are without Bukayo Saka and Martín Zubimendi, and Declan Rice is a doubt with a dead leg; David Raya is fit. Brentford, fresh from a 4-0 win over Man United, have a long injury list but get Igor Thiago back from suspension in this London derby."
   },
   "epl_401878751": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Aston Villa v Everton",
    "items": [
     {
@@ -181,7 +185,7 @@
    "summary": "Ipswich, winless in five and two points above the drop zone, have Leif Davis fit to start at left-back. Villa, winless in six in all competitions and without a goal in four of them, lost at Galatasaray on Tuesday; Matty Cash is back from concussion and Pau Torres returns, but Matteo Ruggeri and Amadou Onana remain out."
   },
   "epl_401879217": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Newcastle v Man United",
    "items": [
     {
@@ -208,6 +212,15 @@
      "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
      "team": "Man United",
      "text": "Bruno Fernandes (virus) was a doubt before the weekend.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.03,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "team": "Man United",
+     "text": "Noussair Mazraoui is a doubt with illness after missing Monday's training.",
      "total": 0,
      "type": "injury"
     },
@@ -239,12 +252,16 @@
     {
      "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
      "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    },
+    {
+     "t": "FPL Gameweek 13 team news: Monday's live injury updates (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
     }
    ],
    "summary": "Man United, beaten 4-0 at Brentford, lose Harry Maguire to a one-match ban and are without Benjamin Šeško, Carlos Baleba and Manuel Ugarte; Marcus Rashford is a major doubt and Bruno Fernandes was a doubt with a virus. Newcastle are missing Joelinton."
   },
   "epl_401879218": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Man City v Leeds",
    "items": [
     {
@@ -255,6 +272,24 @@
      "text": "Antoine Semenyo (knee) listed out.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
+     "team": "Man City",
+     "text": "Rayan Cherki was left out against Arsenal for his training attitude; Maresca expects him back to 100%.",
+     "total": 0,
+     "type": "drama"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "team": "Leeds",
+     "text": "Right-back Jayden Bogle serves a one-match ban for five bookings; Farke says everyone else bar Mateo Joseph is available.",
+     "total": 0,
+     "type": "suspension"
     },
     {
      "at": "2026-11-27T12:00:00Z",
@@ -271,12 +306,20 @@
     {
      "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
      "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    },
+    {
+     "t": "FPL Gameweek 13 team news: Monday's live injury updates (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
+    },
+    {
+     "t": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out"
     }
    ],
-   "summary": "Manchester City drew 2-2 with leaders Arsenal at the weekend and are missing only Antoine Semenyo (knee) on the latest list. Leeds are also close to full strength, with only Mateo Joseph out."
+   "summary": "Man City drew 2-2 with leaders Arsenal and are missing only Antoine Semenyo, while Rayan Cherki, dropped for his training attitude, is expected back in contention. Leeds lose right-back Jayden Bogle to a one-match ban; everyone else bar long-term absentee Mateo Joseph is available."
   },
   "epl_401879219": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Liverpool v Sunderland",
    "items": [
     {
@@ -307,22 +350,31 @@
      "type": "injury"
     },
     {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": -0.1,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.2,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
      "team": "Sunderland",
-     "text": "Granit Xhaka (calf) listed out.",
+     "text": "Granit Xhaka (calf) and Brian Brobbey (thigh) had scans; both out, as are Habib Diarra, Romaine Mundle and Dan Ballard.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": -0.1,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
      "team": "Sunderland",
-     "text": "Brian Brobbey, Dan Ballard, Habib Diarra and Romaine Mundle also listed out.",
+     "text": "Enzo Le Fée (muscle) out for a couple of weeks; Omar Alderete (dizziness) presumed out.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "team": "Sunderland",
+     "text": "Thomas Meunier starts a three-match ban for a red card; Sunderland are appealing.",
+     "total": 0,
+     "type": "suspension"
     }
    ],
    "lg": "epl",
@@ -334,12 +386,16 @@
     {
      "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
      "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    },
+    {
+     "t": "FPL Gameweek 13 team news: Monday's live injury updates (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
     }
    ],
-   "summary": "Andoni Iraola's Liverpool, fourth after a 1-1 Merseyside derby, are without Cody Gakpo (calf), and Ryan Gravenberch is a major doubt with a heel problem. Hugo Ekitike remains out until January. Sunderland, beaten 2-0 by Tottenham, are missing Granit Xhaka, Brian Brobbey, Dan Ballard, Habib Diarra and Romaine Mundle."
+   "summary": "Andoni Iraola's Liverpool are without Cody Gakpo (calf), and Ryan Gravenberch is a major doubt with a heel problem; Hugo Ekitike remains out until January. Sunderland's absence list keeps growing: Granit Xhaka, Brian Brobbey, Enzo Le Fée and Omar Alderete are out and Thomas Meunier is banned."
   },
   "epl_401879220": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Hull City v Nottm Forest",
    "items": [
     {
@@ -361,11 +417,11 @@
      "type": "injury"
     },
     {
-     "at": "2026-11-27T12:00:00Z",
+     "at": "2026-11-30T12:00:00Z",
      "impact": -0.06,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
      "team": "Nottm Forest",
-     "text": "Nicolás Domínguez (muscle) and Nicolò Savona (knee) listed out.",
+     "text": "Nicolò Savona (knee, back in team training) and Nicolás Domínguez (muscle) unavailable; Glasner reports no new concerns.",
      "total": 0,
      "type": "injury"
     }
@@ -379,47 +435,60 @@
     {
      "t": "Hull City vs Nottingham Forest preview (Sports Mole)",
      "u": "https://www.sportsmole.co.uk/football/premier-league/hull-city-vs-nottingham-forest_game_263843.html"
+    },
+    {
+     "t": "FPL Gameweek 13 team news: Monday's live injury updates (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
     }
    ],
    "summary": "Hull, who beat Brighton 2-0 on 22 November, have a long injury list in midfield, with Hidemasa Morita, Tim Iroegbunam and Eliot Matazo out. Forest arrive after beating Chelsea 3-2 and are missing only Nicolás Domínguez and Nicolò Savona."
   },
   "epl_401879222": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Chelsea v Crystal Palace",
    "items": [
     {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": -0.15,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.sportsmole.co.uk/football/chelsea/injuries-and-suspensions/anyone-back-for-alonso-chelsea-injury-suspension-list-vs-crystal-palace_610186.html",
      "team": "Chelsea",
-     "text": "Striker João Pedro (quad), Reece James (knee), Jorrel Hato (back) and Maxence Lacroix (hamstring) listed out.",
+     "text": "Striker João Pedro (thigh) still out, possible return Dec 5; Maxence Lacroix and Jamie Gittens also expected to miss out.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": -0.03,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
-     "team": "Chelsea",
-     "text": "Jamie Gittens (ankle) is a doubt.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-27T12:00:00Z",
-     "impact": -0.1,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
-     "team": "Crystal Palace",
-     "text": "Ismaila Sarr (groin), Chadi Riad (knee) and Takehiro Tomiyasu (calf) listed out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-27T12:00:00Z",
+     "at": "2026-11-30T12:00:00Z",
      "impact": 0,
-     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html",
+     "src": "https://www.sportsmole.co.uk/football/chelsea/injuries-and-suspensions/anyone-back-for-alonso-chelsea-injury-suspension-list-vs-crystal-palace_610186.html",
+     "team": "Chelsea",
+     "text": "Reece James (knee) and Jorrel Hato (back) out until around early January; long absences already in results.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
      "team": "Crystal Palace",
-     "text": "Jean-Philippe Mateta and Yeremy Pino were suspended for gameweek 12 and are available again.",
+     "text": "Ismaila Sarr (groin) and Chadi Riad (knee) out; Takehiro Tomiyasu (calf) training but likely too soon.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "team": "Crystal Palace",
+     "text": "Axel Disasi is ineligible to face his parent club Chelsea.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "team": "Crystal Palace",
+     "text": "Jean-Philippe Mateta and Yeremy Pino are back from one-match suspensions.",
      "total": 0,
      "type": "return"
     }
@@ -427,14 +496,18 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Premier League team news: Injuries, suspensions and doubts for gameweek 12 (Sports Mole)",
-     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+     "t": "Chelsea injury, suspension list vs. Crystal Palace (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/chelsea/injuries-and-suspensions/anyone-back-for-alonso-chelsea-injury-suspension-list-vs-crystal-palace_610186.html"
+    },
+    {
+     "t": "FPL Gameweek 13 team news: Monday's live injury updates (Fantasy Football Scout)",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
     }
    ],
-   "summary": "Chelsea come off a 3-2 defeat at Nottingham Forest and, per the latest team news, are without striker João Pedro and Reece James, with Jamie Gittens a doubt. Palace are missing Ismaila Sarr, but Jean-Philippe Mateta and Yeremy Pino have served their suspensions."
+   "summary": "Chelsea, beaten 3-2 at Forest, are still without striker João Pedro, with Reece James, Jorrel Hato, Maxence Lacroix and Jamie Gittens also out. Palace get Jean-Philippe Mateta and Yeremy Pino back from suspension but are missing Ismaila Sarr, and loanee Axel Disasi cannot face his parent club."
   },
   "epl_401879223": {
-   "at": "2026-11-30T00:05:42Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "Bournemouth v Brighton",
    "items": [
     {
@@ -2210,77 +2283,6 @@
    ],
    "summary": "New Orleans visits a 2-17 Sacramento team on a three-game slide. Zion Williamson is expected back after sitting out in Portland to manage a thigh injury. Trey Murphy III is rolling, with 25 and 30 points since his return. The Kings hope Zach LaVine (knee) returns after two missed games."
   },
-  "nfl_2026_11_CIN_WAS": {
-   "at": "2026-11-24T00:05:34Z",
-   "game": "CIN @ WAS",
-   "items": [
-    {
-     "at": "2026-11-23T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.wlwt.com/article/cincinnati-bengals-washington-commanders-inactives-monday/74511659",
-     "team": "CIN",
-     "text": "Inactive: G Dalton Risner (knee), S Kyle Dugger, OT Myles Hinton; Jalen Rivers replaces Risner at right guard.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-21T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/articles/bengals-declare-two-players-against-232818676.html",
-     "team": "CIN",
-     "text": "LB Oren Burks (groin) is on IR; WR Andrei Iosivas (thumb) was doubtful, still awaiting activation from IR.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-21T12:00:00Z",
-     "impact": 0.3,
-     "src": "https://www.cbssports.com/fantasy/football/news/commanders-jacory-croskey-merritt-expected-to-return-for-mnf/",
-     "team": "WAS",
-     "text": "RB Jacory Croskey-Merritt, out four games (groin), is expected to be activated from IR and play.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-11-23T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-23/no-surprises-in-commanders-inactives-for-mnf",
-     "team": "WAS",
-     "text": "Inactive: CB Amik Robertson, DT Ricky Barber, G Tanoa Togiai. WR Terry McLaurin remains on injured reserve.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-22T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.wlwt.com/article/bengals-provide-injury-update-ahead-of-matchup-with-commanders/74499054",
-     "team": "CIN",
-     "text": "Joe Burrow is not on the final injury report despite an illness during the week and starts.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Bengals, Commanders announce inactive players for Monday Night Football",
-     "u": "https://www.wlwt.com/article/cincinnati-bengals-washington-commanders-inactives-monday/74511659"
-    },
-    {
-     "t": "No surprises in Commanders' inactives for MNF",
-     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-23/no-surprises-in-commanders-inactives-for-mnf"
-    },
-    {
-     "t": "Bengals declare two players out against Commanders",
-     "u": "https://sports.yahoo.com/articles/bengals-declare-two-players-against-232818676.html"
-    },
-    {
-     "t": "Commanders' Jacory Croskey-Merritt expected to return for MNF",
-     "u": "https://www.cbssports.com/fantasy/football/news/commanders-jacory-croskey-merritt-expected-to-return-for-mnf/"
-    }
-   ],
-   "summary": "Cincinnati plays without RG Dalton Risner and S Kyle Dugger, both inactive; reserve Jalen Rivers starts at right guard. Joe Burrow starts after a midweek illness. Washington is expected to have RB Jacory Croskey-Merritt back from four games on IR, but CB Amik Robertson is inactive and Terry McLaurin remains on IR."
-  },
   "nfl_2026_12_ATL_MIN": {
    "at": "2026-11-29T17:08:15Z",
    "game": "ATL @ MIN",
@@ -2414,7 +2416,7 @@
    "summary": "Baltimore (4-7) has lost six straight with Jacoby Brissett in for Lamar Jackson. DT Nnamdi Madubuike, G Vega Ioane and S Jaylinn Hawkins are inactive, but CB Marlon Humphrey is back from a one-game suspension and RB Derrick Henry is cleared. Houston (4-6) is without DE Danielle Hunter, WR Kayshon Boutte and C Keylan Rutledge."
   },
   "nfl_2026_12_CAR_TB": {
-   "at": "2026-11-30T17:05:56Z",
+   "at": "2026-12-01T00:05:23Z",
    "game": "CAR @ TB",
    "items": [
     {
@@ -2427,20 +2429,20 @@
      "type": "other"
     },
     {
-     "at": "2026-11-28T12:00:00Z",
+     "at": "2026-11-30T12:00:00Z",
      "impact": 0,
-     "src": "https://clutchpoints.com/nfl/carolina-panthers/panthers-news-tetairoa-mcmillan-gets-injury-update-for-buccaneers-matchup",
+     "src": "https://www.panthers.com/news/week-12-inactives-at-tampa-bay-two-defensive-starters-out-against-bucs",
      "team": "CAR",
-     "text": "LBs Bobby Okereke and Pat Jones II are out; WR Tetairoa McMillan (foot) has no designation; RB Jonathon Brooks (IR) questionable.",
+     "text": "Inactive: LBs Bobby Okereke and Pat Jones II, CB Marco Wilson, C Sam Hecht; OLB Thomas Incoom activated from IR.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-11-28T12:00:00Z",
+     "at": "2026-11-30T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/buccaneers-week-12-injury-report-203058497.html",
+     "src": "https://www.buccaneers.com/news/bucs-panthers-inactives-sirvocea-dennis-ruled-out-monday-night",
      "team": "TB",
-     "text": "Three defensive backs, including S Antoine Winfield Jr. and CB Benjamin Morrison, are out; WR Jalen McMillan questionable.",
+     "text": "Inactive: S Antoine Winfield Jr., LB SirVocea Dennis (back); CB Benjamin Morrison on IR; WR Jalen McMillan still on IR.",
      "total": 0,
      "type": "injury"
     },
@@ -2452,6 +2454,15 @@
      "text": "Tampa Bay Times calls it do-or-die: a win puts the Bucs back in the NFC South race; Mayfield is 5-12 in his last 17 starts.",
      "total": 0,
      "type": "motivation"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buccaneers.com/news/bucs-panthers-inactives-sirvocea-dennis-ruled-out-monday-night",
+     "team": "TB",
+     "text": "LB Christian Rozeboom activated from injured reserve; active as the third linebacker.",
+     "total": 0,
+     "type": "return"
     }
    ],
    "lg": "nfl",
@@ -2475,9 +2486,17 @@
     {
      "t": "It's do-or-die time for the Bucs Monday night against Panthers",
      "u": "https://www.tampabay.com/sports/bucs/2026/11/30/buccaneers-carolina-panthers-baker-mayfield-todd-bowles-dave-canales-nfc-south/"
+    },
+    {
+     "t": "Week 12 inactives at Tampa Bay: Two defensive starters out against Bucs (Panthers.com)",
+     "u": "https://www.panthers.com/news/week-12-inactives-at-tampa-bay-two-defensive-starters-out-against-bucs"
+    },
+    {
+     "t": "Bucs-Panthers inactives: SirVocea Dennis ruled out (Buccaneers.com)",
+     "u": "https://www.buccaneers.com/news/bucs-panthers-inactives-sirvocea-dennis-ruled-out-monday-night"
     }
    ],
-   "summary": "Carolina visits Tampa Bay on Monday night in an NFC South game the Tampa Bay Times calls do-or-die for the Bucs. Both Bryce Young and Baker Mayfield are cleared to start. Carolina is without LBs Bobby Okereke and Pat Jones II, while Tampa Bay has ruled out S Antoine Winfield Jr. and CB Benjamin Morrison."
+   "summary": "Carolina visits Tampa Bay on Monday night in an NFC South game the Tampa Bay Times calls do-or-die for the Bucs. Bryce Young and Baker Mayfield both start. Carolina is without LBs Bobby Okereke and Pat Jones II; Tampa Bay has S Antoine Winfield Jr. and LB SirVocea Dennis inactive but gets LB Christian Rozeboom back from IR."
   },
   "nfl_2026_12_CHI_DET": {
    "at": "2026-11-26T17:06:09Z",
@@ -3489,8 +3508,8 @@
   }
  },
  "meta": {
-  "at": "2026-11-30T17:05:56Z",
+  "at": "2026-12-01T00:06:30Z",
   "games": 9,
-  "note": "2 NFL, 7 NBA; EPL docs still fresh"
+  "note": "CAR @ TB inactives plus 8 Premier League midweek matches refreshed from Monday press conferences."
  }
 }
