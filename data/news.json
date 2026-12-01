@@ -694,120 +694,6 @@
    ],
    "summary": "Seventh-placed Leeds come off wins over Tottenham and at Chelsea, and Daniel Farke says everyone is available. Coventry, three points above the drop zone after a 3-2 win at Crystal Palace, lose striker Taiwo Awoniyi to a significant ankle injury, with Haji Wright still a few weeks away. Frank Onyeka is fit."
   },
-  "nba_401909314": {
-   "at": "2026-11-24T17:05:07Z",
-   "game": "DET @ ORL",
-   "items": [
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://fansided.com/nba/are-cade-cunningham-and-jalen-duren-playing-tonight-full-nba-injury-report-for-pistons-vs-magic",
-     "team": "DET",
-     "text": "Cade Cunningham (knee) is listed probable and expected to play.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://fansided.com/nba/are-cade-cunningham-and-jalen-duren-playing-tonight-full-nba-injury-report-for-pistons-vs-magic",
-     "team": "DET",
-     "text": "C Jalen Duren (hamstring) remains out; he has played only two games this season. Duncan Robinson (quad) is also out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://fansided.com/nba/are-cade-cunningham-and-jalen-duren-playing-tonight-full-nba-injury-report-for-pistons-vs-magic",
-     "team": "ORL",
-     "text": "Paolo Banchero (ankle) is out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Are Cade Cunningham and Jalen Duren playing tonight? Full NBA injury report for Pistons vs. Magic (FanSided)",
-     "u": "https://fansided.com/nba/are-cade-cunningham-and-jalen-duren-playing-tonight-full-nba-injury-report-for-pistons-vs-magic"
-    }
-   ],
-   "summary": "An NBA Cup group game with both teams missing their big man or star: Detroit is again without C Jalen Duren (hamstring), who has played only two games, and Orlando without Paolo Banchero (ankle). Cade Cunningham is listed probable with a knee issue and expected to play."
-  },
-  "nba_401909315": {
-   "at": "2026-11-24T17:05:07Z",
-   "game": "BOS @ WSH",
-   "items": [
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.com/nba/game/_/gameId/401909315/celtics-wizards",
-     "team": "BOS",
-     "text": "C Mitchell Robinson is out with an illness.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.com/nba/game/_/gameId/401909315/celtics-wizards",
-     "team": "WSH",
-     "text": "Justin Champagnie (foot) and Jamir Watkins (knee) are out long term; Reece Beekman (shoulder) and Tristan Vukcevic (hip) are also out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Celtics vs. Wizards (Nov 24, 2026) game page (ESPN)",
-     "u": "https://www.espn.com/nba/game/_/gameId/401909315/celtics-wizards"
-    }
-   ],
-   "summary": "Boston (11-6) arrives on a four-game losing streak, while Washington (7-11) has won three in a row. The injury lists are light for the regulars: Boston is missing C Mitchell Robinson (illness), and Washington is without Justin Champagnie, Jamir Watkins, Reece Beekman and Tristan Vukcevic."
-  },
-  "nba_401909316": {
-   "at": "2026-11-24T17:05:07Z",
-   "game": "DAL @ DEN",
-   "items": [
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": -0.1,
-     "src": "https://am1300thezone.iheart.com/content/2026-11-24-mavericks-vs-nuggets-injury-report-nov-24/",
-     "team": "DEN",
-     "text": "Julian Strawther is out with a knee injury.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://am1300thezone.iheart.com/content/2026-11-24-mavericks-vs-nuggets-injury-report-nov-24/",
-     "team": "DAL",
-     "text": "P.J. Washington (shoulder) and Walter Clayton Jr. (knee) are day-to-day.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-24T12:00:00Z",
-     "impact": 0,
-     "src": "https://am1300thezone.iheart.com/content/2026-11-24-mavericks-vs-nuggets-injury-report-nov-24/",
-     "team": "DAL",
-     "text": "C Dereck Lively II (foot) remains out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Mavericks vs. Nuggets Injury Report (iHeart)",
-     "u": "https://am1300thezone.iheart.com/content/2026-11-24-mavericks-vs-nuggets-injury-report-nov-24/"
-    }
-   ],
-   "summary": "Denver (10-5) hosts Dallas (10-7) in an NBA Cup group game. The Nuggets' only absence is Julian Strawther (knee), who is out. Dallas is without Dereck Lively II (foot), with P.J. Washington (shoulder) and Walter Clayton Jr. (knee) day-to-day."
-  },
   "nba_401909317": {
    "at": "2026-11-25T17:07:33Z",
    "game": "MIA @ PHI",
@@ -2283,6 +2169,343 @@
    ],
    "summary": "New Orleans visits a 2-17 Sacramento team on a three-game slide. Zion Williamson is expected back after sitting out in Portland to manage a thigh injury. Trey Murphy III is rolling, with 25 and 30 points since his return. The Kings hope Zach LaVine (knee) returns after two missed games."
   },
+  "nba_401910068": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "IND @ CLE",
+   "items": [
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
+     "team": "CLE",
+     "text": "Evan Mobley (right great toe sprain) remains out; Jaylon Tyson starts in his place.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
+     "team": "IND",
+     "text": "Tyrese Haliburton (left hamstring strain) was listed probable in the Pacers' preview.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
+     "team": "IND",
+     "text": "T.J. McConnell questionable (hamstring management); Johnny Furphy (ACL) and Ben Sheppard (meniscus) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
+     "team": "",
+     "text": "Indiana (6-14) has lost seven of eight; Cleveland (9-11) has lost three straight.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Game Preview: Pacers at Cavaliers on Tuesday, December 1",
+     "u": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201"
+    }
+   ],
+   "summary": "Two struggling teams meet in Cleveland: the Pacers have lost seven of eight and the Cavaliers three straight. Cleveland is still without Evan Mobley (toe), with Jaylon Tyson starting in his place. Indiana listed Tyrese Haliburton as probable in its preview after a hamstring strain, with T.J. McConnell questionable."
+  },
+  "nba_401910069": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "MEM @ PHI",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
+     "team": "PHI",
+     "text": "Joel Embiid and LeBron James are both back in the lineup tonight.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
+     "team": "PHI",
+     "text": "Jaylen Brown remains out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
+     "team": "MEM",
+     "text": "Zach Edey and Cameron Boozer are out, weakening Memphis on the offensive glass.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
+     "u": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html"
+    }
+   ],
+   "summary": "The East-leading Sixers (16-5) get Joel Embiid and LeBron James back as Memphis visits, though Jaylen Brown is still out. Philadelphia is expected to go all out tonight before resting players against Denver on Wednesday. Memphis is 10-1 on the road but is missing Zach Edey and Cameron Boozer, which hurts its work on the glass."
+  },
+  "nba_401910070": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "ATL @ MIA",
+   "items": [
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/",
+     "team": "MIA",
+     "text": "Giannis Antetokounmpo questionable (left posterior tibialis tightness) after playing 32 minutes Sunday.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/",
+     "team": "MIA",
+     "text": "Pelle Larsson questionable (left hip inflammation); Andrew Wiggins available despite ankle impingement.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/",
+     "team": "ATL",
+     "text": "CJ McCollum (calf), Jock Landale (toe), Mouhamed Gueye (foot) and Asa Newell out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Miami Heat list Giannis and Pelle Larsson as questionable vs. Atlanta",
+     "u": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/"
+    }
+   ],
+   "summary": "Miami's Giannis Antetokounmpo is questionable with left lower-leg tightness after scoring 36 on Sunday, and starter Pelle Larsson is questionable with hip inflammation. Atlanta is short-handed in the frontcourt and without CJ McCollum (calf strain)."
+  },
+  "nba_401910071": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "NY @ CHI",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond",
+     "team": "CHI",
+     "text": "Josh Giddey (ankle soreness) is probable and expected to play.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond",
+     "team": "CHI",
+     "text": "Norman Powell (hamstring strain) and Caleb Wilson (metacarpal fracture) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond",
+     "team": "NY",
+     "text": "Josh Hart questionable (calf tightness); Andre Drummond out (concussion).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Knicks vs. Bulls injury report: Josh Giddey set to return, Andre Drummond among 3 New York players listed",
+     "u": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond"
+    }
+   ],
+   "summary": "The Bulls expect Josh Giddey back from ankle soreness but remain without Norman Powell and rookie Caleb Wilson. The Knicks list Josh Hart as questionable with calf tightness and are without Andre Drummond (concussion)."
+  },
+  "nba_401910072": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "TOR @ HOU",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/",
+     "team": "TOR",
+     "text": "Kawhi Leonard (left knee swelling) and RJ Barrett (hamstring) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/",
+     "team": "HOU",
+     "text": "Isaiah Crawford (knee) is out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/",
+     "team": "",
+     "text": "Houston has won four straight; Toronto has won three of four, including a win over Denver.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Gameday: Raptors @ Rockets, December 1",
+     "u": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/"
+    }
+   ],
+   "summary": "Toronto visits Houston without Kawhi Leonard (knee swelling) and RJ Barrett (hamstring), leaning on Scottie Barnes after his 41-point night against Denver. The Rockets (16-5) have won four straight and lead the league in offensive rating."
+  },
+  "nba_401910073": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "LAC @ PHX",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report",
+     "team": "LAC",
+     "text": "Bradley Beal (right knee injury management) and Jordan Miller (shoulder surgery) out; Yanic Konan Niederhauser questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report",
+     "team": "PHX",
+     "text": "Mark Williams remains out recovering from left shoulder surgery.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Phoenix Suns vs. LA Clippers official injury report",
+     "u": "https://www.si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report"
+    }
+   ],
+   "summary": "The Clippers visit Phoenix without Bradley Beal (knee injury management) or Jordan Miller, with Darius Garland running the offense. The Suns are without center Mark Williams after shoulder surgery and lean on Devin Booker."
+  },
+  "nba_401910074": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "MIN @ POR",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance",
+     "team": "MIN",
+     "text": "Anthony Edwards (knee arthroscopy) misses his 18th straight game; LaMelo Ball (ankle) out a third straight.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance",
+     "team": "POR",
+     "text": "Damian Lillard (calf soreness) and Shaedon Sharpe out; Deni Avdija (quad) and Robert Williams III questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance",
+     "team": "POR",
+     "text": "Ja Morant is back from injury and had 24 points and 10 assists in Portland's last game.",
+     "total": 0,
+     "type": "return"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Timberwolves vs. Blazers injury report: LaMelo Ball still out, but Deni Avdija has a chance",
+     "u": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance"
+    }
+   ],
+   "summary": "Minnesota is still without Anthony Edwards (18th straight game) and LaMelo Ball (ankle sprain). Portland is missing Damian Lillard (calf) and Shaedon Sharpe, with Deni Avdija questionable, but Ja Morant is back and had 24 points and 10 assists last game."
+  },
+  "nba_401910075": {
+   "at": "2026-12-01T17:05:30Z",
+   "game": "UTAH @ GS",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
+     "team": "GS",
+     "text": "Stephen Curry (oblique tear), Jimmy Butler III (ACL) and Kristaps Porzingis (not with team) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
+     "team": "GS",
+     "text": "Brandin Podziemski (knee bone bruise), De'Anthony Melton and Gui Santos questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
+     "team": "UTAH",
+     "text": "Lauri Markkanen (hand fracture), Jaren Jackson Jr. (MCL tear) and Svi Mykhailiuk (calf) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
+     "team": "GS",
+     "text": "The Warriors are seeking their 10th straight home win.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Jazz vs. Warriors injury report: Brandin Podziemski among 3 questionable Dubs",
+     "u": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs"
+    }
+   ],
+   "summary": "Golden State goes for a 10th straight home win while missing Stephen Curry (oblique tear), Jimmy Butler (ACL) and Kristaps Porzingis (not with the team). Brandin Podziemski is questionable. Utah is without Lauri Markkanen and Jaren Jackson Jr."
+  },
   "nfl_2026_12_ATL_MIN": {
    "at": "2026-11-29T17:08:15Z",
    "game": "ATL @ MIN",
@@ -3449,42 +3672,60 @@
    "summary": "Josh Johnson starts again for Arizona (3-8) with rookie Carson Beck (back) ruled out, along with G Jon Gaines II and DL Zach Carter. Washington (4-5-1) is nearly whole: only CB Amik Robertson is out, and WR Stefon Diggs is off the report after missing Wednesday for personal reasons."
   },
   "nfl_2026_13_KC_LA": {
-   "at": "2026-11-30T17:05:56Z",
+   "at": "2026-12-01T17:05:30Z",
    "game": "KC @ LA",
    "items": [
     {
-     "at": "2026-11-28T12:00:00Z",
-     "impact": 0,
-     "src": "https://ramblinfan.com/everything-we-know-dont-rams-injuries-week-13-chiefs",
-     "team": "LA",
-     "text": "WR Puka Nacua (MCL surgery) remains out and is highly unlikely to return this season.",
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://sports.yahoo.com/nfl/articles/rams-chiefs-injury-report-one-001625644.html",
+     "team": "KC",
+     "text": "RB Kenneth Walker III (groin) practiced fully Monday after missing three games and is on track to play.",
      "total": 0,
-     "type": "loss"
+     "type": "return"
     },
     {
-     "at": "2026-11-28T12:00:00Z",
+     "at": "2026-11-30T12:00:00Z",
      "impact": 0,
-     "src": "https://ramblinfan.com/everything-we-know-dont-rams-injuries-week-13-chiefs",
-     "team": "LA",
-     "text": "WR Davante Adams (hamstring, IR) will not return this week; McVay: 'We're not there yet.'",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-28T12:00:00Z",
-     "impact": 0,
-     "src": "https://ramblinfan.com/everything-we-know-dont-rams-injuries-week-13-chiefs",
-     "team": "LA",
-     "text": "C Coleman Shelton (hamstring) is out; LG Steve Avila has a shot to play; TE Tyler Higbee (pulmonary contusion) uncertain.",
+     "src": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-first-injury-report-week-13-rams/",
+     "team": "KC",
+     "text": "G Trey Smith (ankle) did not practice Monday; Hunter Nourzad is next up at right guard. OL Jaylon Moore and Joshua Ezeudu limited.",
      "total": 0,
      "type": "injury"
     },
     {
      "at": "2026-11-30T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/trey-smith-among-3-chiefs-203832343.html",
+     "src": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-first-injury-report-week-13-rams/",
      "team": "KC",
-     "text": "G Trey Smith was among three Chiefs not practicing to start the Rams game week.",
+     "text": "WR Jalen Royals (ankle) did not practice and is expected to miss the game.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-11-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nfl.com/news/rams-targeting-week-13-return-for-davante-adams-puka-nacua-out-extended-period-of-time",
+     "team": "LA",
+     "text": "WR Puka Nacua is out for an extended period after knee surgery; WR Davante Adams remains on injured reserve.",
+     "total": 0,
+     "type": "loss"
+    },
+    {
+     "at": "2026-11-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/rams-chiefs-injury-report-one-001625644.html",
+     "team": "LA",
+     "text": "C Coleman Shelton (hamstring) did not practice; LG Steve Avila returned to practice as limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/los-angeles-rams/rams-tyler-higbee-injury-update-chiefs/",
+     "team": "LA",
+     "text": "TE Tyler Higbee (pulmonary contusion) was limited Monday; McVay hopes to have him back, decision expected Wednesday.",
      "total": 0,
      "type": "injury"
     }
@@ -3492,24 +3733,28 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Everything we know (and don't) about Rams' injuries for Week 13 vs. Chiefs",
-     "u": "https://ramblinfan.com/everything-we-know-dont-rams-injuries-week-13-chiefs"
+     "t": "Rams-Chiefs injury report: One DNP for LA, Kenneth Walker full participant",
+     "u": "https://sports.yahoo.com/nfl/articles/rams-chiefs-injury-report-one-001625644.html"
+    },
+    {
+     "t": "Kansas City Chiefs' first injury report for Week 13 vs. Los Angeles Rams",
+     "u": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-first-injury-report-week-13-rams/"
+    },
+    {
+     "t": "Rams Get Major Tyler Higbee Injury Boost Ahead of Chiefs Game",
+     "u": "https://heavy.com/sports/nfl/los-angeles-rams/rams-tyler-higbee-injury-update-chiefs/"
     },
     {
      "t": "Rams targeting Week 13 return for Davante Adams; Puka Nacua out 'extended period of time'",
      "u": "https://www.nfl.com/news/rams-targeting-week-13-return-for-davante-adams-puka-nacua-out-extended-period-of-time"
-    },
-    {
-     "t": "Trey Smith among 3 Chiefs players not practicing to start Rams game week",
-     "u": "https://sports.yahoo.com/nfl/articles/trey-smith-among-3-chiefs-203832343.html"
     }
    ],
-   "summary": "Patrick Mahomes and the Chiefs visit Matthew Stafford's Rams on Thursday night. The Rams' receiver room is thin: Puka Nacua is out long-term after knee surgery and Davante Adams is still on injured reserve. Their line is also hurting, with C Coleman Shelton out and LG Steve Avila hoping to return. Kansas City's G Trey Smith is banged up early in the week."
+   "summary": "Patrick Mahomes and the Chiefs visit Matthew Stafford's Rams on Thursday night. Kansas City should get RB Kenneth Walker III back from a three-game groin absence, but its line is banged up with G Trey Smith not practicing. The Rams remain without Puka Nacua and Davante Adams, and C Coleman Shelton missed Monday's practice."
   }
  },
  "meta": {
-  "at": "2026-12-01T00:06:30Z",
+  "at": "2026-12-01T17:06:00Z",
   "games": 9,
-  "note": "CAR @ TB inactives plus 8 Premier League midweek matches refreshed from Monday press conferences."
+  "note": "KC @ LA refreshed (Walker return) and 8 NBA games for Dec 1; EPL docs not yet due."
  }
 }
