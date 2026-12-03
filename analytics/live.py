@@ -146,8 +146,13 @@ def espn_epl(old, now, fixture_dates=()):
     dates = set()
     for lg in first.get("leagues") or []:
         for c in lg.get("calendar") or []:
+            # an entry is the day as a string ("2026-12-03T08:00Z": midnight US Pacific on the day the scoreboard files
+            # the matches under), so the day is its first ten characters. Reading it as a full time failed on every
+            # entry, which left openfootball's dates alone: matches moved for television (Thursdays, Sundays, Mondays)
+            # were never fetched.
+            c = (c.get("startDate") or c.get("value") or "") if isinstance(c, dict) else c
             try:
-                dates.add(when(str(c)[:19] + "+00:00").date() if "T" in str(c) else dt.date.fromisoformat(str(c)[:10]))
+                dates.add(dt.date.fromisoformat(str(c)[:10]))
             except Exception:
                 pass
     for d in fixture_dates:
