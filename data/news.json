@@ -2946,6 +2946,61 @@
    ],
    "summary": "Indiana is again without Tyrese Haliburton, who has played only five games this season. Atlanta misses CJ McCollum with a calf injury, along with Mouhamed Gueye, Asa Newell and Henri Veesaar, who is out for the season."
   },
+  "nba_401910086": {
+   "at": "2026-12-03T17:12:00Z",
+   "game": "WSH @ MIA",
+   "items": [
+    {
+     "at": null,
+     "impact": 0,
+     "src": "https://www.espn.com/nba/preview/_/gameId/401910086",
+     "team": "WSH",
+     "text": "Justin Champagnie and Jamir Watkins are out; Felix Okpara is suspended.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Wizards vs. Heat preview - ESPN",
+     "u": "https://www.espn.com/nba/preview/_/gameId/401910086"
+    }
+   ],
+   "summary": "Miami (13-7) has won three straight and shares the Southeast lead; Washington (7-14) has lost three in a row. Giannis Antetokounmpo and Bam Adebayo carry the Heat, while Anthony Davis and Trae Young lead a young Wizards side without Justin Champagnie and Jamir Watkins."
+  },
+  "nba_401910087": {
+   "at": "2026-12-03T17:12:00Z",
+   "game": "CLE @ CHI",
+   "items": [
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.espn.com/nba/preview/_/gameId/401910087",
+     "team": "CLE",
+     "text": "James Harden (illness) is now listed out, joining Evan Mobley (toe) on the sideline.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.espn.com/nba/preview/_/gameId/401910087",
+     "team": "CHI",
+     "text": "Norman Powell (hamstring), Caleb Wilson (hand) and Leonard Miller (hamstring) are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Cavaliers vs. Bulls preview - ESPN",
+     "u": "https://www.espn.com/nba/preview/_/gameId/401910087"
+    }
+   ],
+   "summary": "Chicago (8-12) brings a four-game win streak; Cleveland (9-12) has lost four straight and is 2-7 on the road. The Cavaliers are without Evan Mobley and now list James Harden out with an illness, leaving Donovan Mitchell to carry the load. The Bulls are missing Norman Powell and Caleb Wilson."
+  },
   "nba_401910088": {
    "at": "2026-12-02T17:06:00Z",
    "game": "TOR @ SA",
@@ -2981,6 +3036,38 @@
     }
    ],
    "summary": "Toronto visits the 17-5 Spurs without Kawhi Leonard (knee) and RJ Barrett (hamstring). San Antonio is missing Stephon Castle (hip management) and Tobias Harris (calf), with Julian Champagnie questionable with hamstring tightness."
+  },
+  "nba_401910089": {
+   "at": "2026-12-03T17:12:00Z",
+   "game": "UTAH @ POR",
+   "items": [
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.espn.com/nba/preview/_/gameId/401910089",
+     "team": "UTAH",
+     "text": "Lauri Markkanen (wrist) and Jaren Jackson Jr. (knee) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.espn.com/nba/preview/_/gameId/401910089",
+     "team": "POR",
+     "text": "Damian Lillard (calf), Shaedon Sharpe (meniscus) and Robert Williams III (illness) are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Jazz vs. Trail Blazers preview - ESPN",
+     "u": "https://www.espn.com/nba/preview/_/gameId/401910089"
+    }
+   ],
+   "summary": "Portland (14-7) hosts Utah (5-17), which has won two straight but is 3-14 against winning teams. Both sides are short-handed: the Jazz are without Lauri Markkanen and Jaren Jackson Jr., the Blazers without Damian Lillard, Shaedon Sharpe and Robert Williams III. Deni Avdija leads Portland; Keyonte George leads Utah."
   },
   "nfl_2026_12_ATL_MIN": {
    "at": "2026-11-29T17:08:15Z",
@@ -3196,81 +3283,6 @@
     }
    ],
    "summary": "Carolina visits Tampa Bay on Monday night in an NFC South game the Tampa Bay Times calls do-or-die for the Bucs. Bryce Young and Baker Mayfield both start. Carolina is without LBs Bobby Okereke and Pat Jones II; Tampa Bay has S Antoine Winfield Jr. and LB SirVocea Dennis inactive but gets LB Christian Rozeboom back from IR."
-  },
-  "nfl_2026_12_CHI_DET": {
-   "at": "2026-11-26T17:06:09Z",
-   "game": "CHI @ DET",
-   "items": [
-    {
-     "at": "2026-11-23T12:00:00Z",
-     "impact": 0.3,
-     "src": "https://detroitsportsnation.com/dan-campbell-kerby-joseph-injury-update-thanksgiving/ddrysdale/detroit-lions/11/23/2026/510186/",
-     "team": "DET",
-     "text": "S Kerby Joseph returned from a 406-day knee absence with 40-plus snaps; Campbell says there are no red flags.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-11-26T12:00:00Z",
-     "impact": 0,
-     "src": "https://detroitsportsnation.com/detroit-lions-inactives-bears-thanksgiving-dj-wonnum/ddrysdale/detroit-lions/11/26/2026/510873/",
-     "team": "DET",
-     "text": "Inactive: DE DJ Wonnum, S Chuck Clark, CBs Keith Abney II and Ennis Rakestraw Jr., EDGE Tyrus Wheat; Aidan Hutchinson is on IR.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-26T12:00:00Z",
-     "impact": 0,
-     "src": "https://detroitsportsnation.com/detroit-lions-inactives-bears-thanksgiving-dj-wonnum/ddrysdale/detroit-lions/11/26/2026/510873/",
-     "team": "DET",
-     "text": "TE Sam LaPorta and CB D.J. Reed are active.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-11-26T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcchicago.com/news/local/chicago-bears-inactives-list-kyler-gordon-roschon-johnson-out/4021676/",
-     "team": "CHI",
-     "text": "Inactive: CB Kyler Gordon (shoulder), S Elijah Hicks (concussion), RB Roschon Johnson (ankle). CB Tyrique Stevenson will play.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://detroitlions.com/news/recap-lions-vs-buccaneers-goff-gibbs-williams",
-     "team": "",
-     "text": "Both teams are 8-2 atop the NFC North: Chicago on a five-game win streak, Detroit on six.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Chicago Bears' inactives list released for game vs. Lions",
-     "u": "https://www.nbcchicago.com/news/local/chicago-bears-inactives-list-kyler-gordon-roschon-johnson-out/4021676/"
-    },
-    {
-     "t": "Detroit Lions Announce Decision on DJ Wonnum, Chuck Clark",
-     "u": "https://detroitsportsnation.com/detroit-lions-inactives-bears-thanksgiving-dj-wonnum/ddrysdale/detroit-lions/11/26/2026/510873/"
-    },
-    {
-     "t": "Dan Campbell: Kerby Joseph injury update",
-     "u": "https://detroitsportsnation.com/dan-campbell-kerby-joseph-injury-update-thanksgiving/ddrysdale/detroit-lions/11/23/2026/510186/"
-    },
-    {
-     "t": "D.J. Reed off injury report, 2 defensive starters questionable vs. Bears",
-     "u": "https://sports.yahoo.com/nfl/articles/d-j-reed-off-injury-205351258.html"
-    },
-    {
-     "t": "Bears injury report: Kyler Gordon, Roschon Johnson out for Thanksgiving game",
-     "u": "https://www.nbcchicago.com/news/local/bears-injury-report-kyler-gordon-roschon-johnson-out-for-thanksgiving-game/4021439/"
-    }
-   ],
-   "summary": "A Thanksgiving meeting of 8-2 NFC North leaders: Chicago has won five straight and Detroit six. The Bears are without CB Kyler Gordon, S Elijah Hicks and RB Roschon Johnson, but CB Tyrique Stevenson plays. Detroit's inactives are all defenders, including DJ Wonnum and Chuck Clark, while S Kerby Joseph, CB D.J. Reed and TE Sam LaPorta are available."
   },
   "nfl_2026_12_DEN_PIT": {
    "at": "2026-11-27T17:06:00Z",
@@ -3811,77 +3823,6 @@
    ],
    "summary": "The Jets (3-8) come off a win at the Chargers and get DT T'Vondre Sweat back from four games on IR; DT Harrison Phillips is good to go, but WR Omar Cooper Jr. and DL David Onyemata are out. Miami (1-9) starts rookie Kyle McCord for a third straight week without CB Julius Brents and WR Jared Wayne, with Jack Browning punting for the injured Bradley Pinion."
   },
-  "nfl_2026_12_PHI_DAL": {
-   "at": "2026-11-26T17:06:09Z",
-   "game": "PHI @ DAL",
-   "items": [
-    {
-     "at": "2026-11-25T12:00:00Z",
-     "impact": 0.3,
-     "src": "https://www.newsminimalist.com/articles/cowboys-activate-safety-jalen-thompson-for-thanksgiving-game-vs-eagles-fd985b07",
-     "team": "DAL",
-     "text": "S Jalen Thompson, out since Week 3 (hamstring), was activated from injured reserve for the game.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-11-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nfl/cowboys/onsi/week-12-injury-report-cowboys-down-2-offensive-starters-on-thanksgiving",
-     "team": "DAL",
-     "text": "TE Jake Ferguson, G Tyler Booker, S P.J. Locke III and WR Jonathan Mingo are out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://northeasttimes.com/?p=166359",
-     "team": "PHI",
-     "text": "Jalen Hurts (blood clots) is on IR, likely for the season; Joe Milton is the starter.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-11-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nfl/cowboys/onsi/week-12-injury-report-cowboys-down-2-offensive-starters-on-thanksgiving",
-     "team": "PHI",
-     "text": "CB Jonathan Jones and OLB Arnold Ebiketie are out; CB Quinyon Mitchell carries no designation.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://dallassportsjournal.com/cowboys-eagles-final-injury-report-winters-barham-thompson/",
-     "team": "DAL",
-     "text": "LBs Dee Winters (knee) and Jaishawn Barham (hip/groin) and QB Dak Prescott (hand) finished the week with no designation.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Cowboys activate safety Jalen Thompson for Thanksgiving game",
-     "u": "https://www.newsminimalist.com/articles/cowboys-activate-safety-jalen-thompson-for-thanksgiving-game-vs-eagles-fd985b07"
-    },
-    {
-     "t": "Week 12 Injury Report: Cowboys down 2 offensive starters on Thanksgiving",
-     "u": "https://www.si.com/nfl/cowboys/onsi/week-12-injury-report-cowboys-down-2-offensive-starters-on-thanksgiving"
-    },
-    {
-     "t": "Eagles: Jalen Hurts out, Joe Milton starts",
-     "u": "https://northeasttimes.com/?p=166359"
-    },
-    {
-     "t": "Cowboys vs. Eagles Injury Report: Jake Ferguson Among 4 Out",
-     "u": "https://dallassportsjournal.com/cowboys-eagles-final-injury-report-winters-barham-thompson/"
-    }
-   ],
-   "summary": "Philadelphia (3-7) starts Joe Milton against his former team with Jalen Hurts out for the season. CB Quinyon Mitchell and Saquon Barkley have no designation; CB Jonathan Jones and OLB Arnold Ebiketie are out. Dallas gets S Jalen Thompson back from injured reserve and LBs Dee Winters and Jaishawn Barham are cleared, but TE Jake Ferguson and G Tyler Booker are out."
-  },
   "nfl_2026_12_SEA_SF": {
    "at": "2026-11-29T17:08:15Z",
    "game": "SEA @ SF",
@@ -4336,6 +4277,47 @@
    ],
    "summary": "Green Bay expect LB Zaire Franklin back after missing time since Week 6, and Josh Jacobs could return from finger surgery after two missed games. Spencer Rattler starts again for New Orleans with Tyler Shough (shoulder) not practicing; RT Taliese Fuaga was limited."
   },
+  "nfl_2026_13_HOU_PIT": {
+   "at": "2026-12-03T17:12:00Z",
+   "game": "HOU @ PIT",
+   "items": [
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/",
+     "team": "PIT",
+     "text": "Aaron Rodgers was released; Mason Rudolph starts at QB, with Will Howard (no NFL snaps) now his backup.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/",
+     "team": "PIT",
+     "text": "Rodgers left amid tension with McCarthy over changing plays at the line; McCarthy says the offense will shift toward the run.",
+     "total": 0,
+     "type": "drama"
+    },
+    {
+     "at": null,
+     "impact": 0,
+     "src": "https://www.nfl.com/injuries",
+     "team": "HOU",
+     "text": "DE Danielle Hunter is doubtful; DE Will Anderson, RB David Montgomery and C Keylan Rutledge are questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Steelers offense shifts as Mason Rudolph takes over",
+     "u": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/"
+    }
+   ],
+   "summary": "C.J. Stroud's Texans visit Pittsburgh on Sunday night. The Steelers released Aaron Rodgers after friction with Mike McCarthy, so Mason Rudolph makes his 21st career start and McCarthy plans to lean on the run with Jaylen Warren and Rico Dowdle. Houston carries a long injury list, with Danielle Hunter doubtful and Will Anderson questionable."
+  },
   "nfl_2026_13_JAX_CHI": {
    "at": "2026-12-03T00:08:00Z",
    "game": "JAX @ CHI",
@@ -4386,7 +4368,7 @@
    "summary": "Jacksonville go to Chicago with a thin roster: LT Walker Little and CB Jarrian Jones are done for the season, and RB Bhayshul Tuten, WR Parker Washington and TE Brenton Strange missed Wednesday's practice. The Bears are without TE Colston Loveland, while Kyler Gordon sat out again and Luther Burden was cleared."
   },
   "nfl_2026_13_KC_LA": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-03T17:12:00Z",
    "game": "KC @ LA",
    "items": [
     {
@@ -4706,8 +4688,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-03T00:10:00Z",
-  "games": 19,
-  "note": "Week 13 NFL Wednesday injury reports and EPL midweek results/team news for Saturday's round; NBA not due."
+  "at": "2026-12-03T17:13:00Z",
+  "games": 5,
+  "note": "TNF KC@LA refresh, new HOU@PIT (Rodgers released, Rudolph starts) and Thursday's NBA games; EPL not due."
  }
 }
