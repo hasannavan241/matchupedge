@@ -1,48 +1,61 @@
 {
  "docs": {
   "epl_401878747": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "Nottm Forest v Brighton",
    "items": [
     {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": -0.06,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.15,
+     "src": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
      "team": "Nottm Forest",
-     "text": "Nicolò Savona (knee, back in team training) and Nicolás Domínguez (muscle) unavailable.",
+     "text": "Liam Delap suspended after his fifth yellow card of the season.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.06,
+     "src": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
+     "team": "Nottm Forest",
+     "text": "Nikola Milenkovic (illness) and James McAtee (hamstring) doubts.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": -0.12,
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
+     "team": "Brighton",
+     "text": "Lewis Dunk (hip) a major doubt; Mats Wieffer (ankle) a doubt.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-02T12:00:00Z",
+     "impact": -0.05,
      "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
      "team": "Brighton",
-     "text": "Lewis Dunk (minor issue), Kaoru Mitoma, Evan Ferguson and Matt O'Riley out midweek.",
+     "text": "Kaoru Mitoma, Evan Ferguson and Matt O'Riley missed the midweek draw; status unclear.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
+     "src": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
      "team": "Brighton",
      "text": "Olivier Boscagli is available again after his suspension.",
      "total": 0,
      "type": "return"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": -0.03,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
-     "team": "Brighton",
-     "text": "Mats Wieffer (ankle) a doubt.",
-     "total": 0,
-     "type": "injury"
     }
    ],
    "lg": "epl",
    "sources": [
+    {
+     "t": "Preview: Nottingham Forest vs Brighton - team news",
+     "u": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html"
+    },
     {
      "t": "Hull 1-1 Nottm Forest",
      "u": "https://www.espn.com/soccer/match/_/gameId/401879220"
@@ -50,13 +63,59 @@
     {
      "t": "Bournemouth 0-0 Brighton",
      "u": "https://www.beinsports.com/en-us/soccer/premier-league/articles/bournemouth-0-0-brighton-hosts-11-game-winning-run-comes-to-an-end-2026-12-02"
-    },
-    {
-     "t": "FPL Gameweek 13 team news: Tuesday's live injury updates",
-     "u": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates"
     }
    ],
-   "summary": "Forest drew 1-1 at Hull on Wednesday and are missing only Nicolás Domínguez and Nicolò Savona. Brighton held Bournemouth 0-0 but have not scored in three league games; Lewis Dunk, Kaoru Mitoma, Evan Ferguson and Matt O'Riley were out midweek, and Olivier Boscagli returns from a ban."
+   "summary": "Forest lose striker Liam Delap to a suspension after his fifth booking at Hull, with Nikola Milenkovic and James McAtee doubts. Brighton have not scored in three league games; Lewis Dunk is a major doubt with a hip problem and Mats Wieffer is pushing to return, while Olivier Boscagli is back from a ban."
+  },
+  "epl_401878748": {
+   "at": "2026-12-04T00:10:00Z",
+   "game": "Newcastle v Sunderland",
+   "items": [
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.2,
+     "src": "https://www.thestatszone.com/newcastle-vs-sunderland-preview-team-news-prediction-243762",
+     "team": "Sunderland",
+     "text": "Out: Dan Ballard, Enzo Le Fée, Mundle, Granit Xhaka. Doubts: Omar Alderete; Habib Diarra and Brian Brobbey unlikely.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.thestatszone.com/newcastle-vs-sunderland-preview-team-news-prediction-243762",
+     "team": "Sunderland",
+     "text": "Thomas Meunier is suspended.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.thestatszone.com/newcastle-vs-sunderland-preview-team-news-prediction-243762",
+     "team": "Newcastle",
+     "text": "Sean Steur (illness) a doubt; Joelinton and Matias Fernández-Pardo outside shots to return.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": null,
+     "impact": 0,
+     "src": "https://www.thestatszone.com/newcastle-vs-sunderland-preview-team-news-prediction-243762",
+     "team": "",
+     "text": "Tyne-Wear derby.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Newcastle vs Sunderland Preview: Team News",
+     "u": "https://www.thestatszone.com/newcastle-vs-sunderland-preview-team-news-prediction-243762"
+    }
+   ],
+   "summary": "A Tyne-Wear derby at St James' Park. Newcastle beat Man United midweek and hope Joelinton can return, with Sean Steur ill. Sunderland are four games without a win and badly stretched: Dan Ballard, Enzo Le Fée and Granit Xhaka are out, Thomas Meunier is suspended and Omar Alderete is a doubt."
   },
   "epl_401878750": {
    "at": "2026-12-02T17:06:00Z",
@@ -255,16 +314,70 @@
    ],
    "summary": "Ipswich, winless in five and two points above the drop zone, have Leif Davis fit to start at left-back. Villa, winless in six in all competitions and without a goal in four of them, lost at Galatasaray on Tuesday; Matty Cash is back from concussion and Pau Torres returns, but Matteo Ruggeri and Amadou Onana remain out."
   },
+  "epl_401879209": {
+   "at": "2026-12-04T00:10:00Z",
+   "game": "Tottenham v Arsenal",
+   "items": [
+    {
+     "at": "2026-12-02T12:00:00Z",
+     "impact": -0.2,
+     "src": "https://eveshamobserver.co.uk/lifestyle/tottenham-v-arsenal-preview-de-zerbi-faces-his-first-north-london-derby-with-spurs-in-form/",
+     "team": "Arsenal",
+     "text": "Bukayo Saka (thigh) out until around 20 December.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-02T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://eveshamobserver.co.uk/lifestyle/tottenham-v-arsenal-preview-de-zerbi-faces-his-first-north-london-derby-with-spurs-in-form/",
+     "team": "Arsenal",
+     "text": "Martin Zubimendi (hamstring) out until mid-December; Declan Rice (dead leg) expected back.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-02T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://fantasyfootballscout.co.uk/2026/12/02/fpl-gameweek-13-team-news-wednesdays-injury-updates",
+     "team": "Tottenham",
+     "text": "Mathys Tel and Mykhailo Mudryk out; James Maddison a doubt. Simons, Savio and Odobert long-term absentees.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-02T12:00:00Z",
+     "impact": 0,
+     "src": "https://eveshamobserver.co.uk/lifestyle/tottenham-v-arsenal-preview-de-zerbi-faces-his-first-north-london-derby-with-spurs-in-form/",
+     "team": "Tottenham",
+     "text": "Micky van de Ven faces a possible suspension after an incident at Sunderland.",
+     "total": 0,
+     "type": "other"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Tottenham v Arsenal preview: De Zerbi faces first north London derby",
+     "u": "https://eveshamobserver.co.uk/lifestyle/tottenham-v-arsenal-preview-de-zerbi-faces-his-first-north-london-derby-with-spurs-in-form/"
+    },
+    {
+     "t": "FPL Gameweek 13 team news: Wednesday's injury updates",
+     "u": "https://fantasyfootballscout.co.uk/2026/12/02/fpl-gameweek-13-team-news-wednesdays-injury-updates"
+    }
+   ],
+   "summary": "Roberto De Zerbi's first north London derby: Spurs have won five of six league games. Arsenal lead by six points but are without Bukayo Saka until around 20 December and Martin Zubimendi until mid-December; Declan Rice should be back. Tottenham miss Mathys Tel and Mykhailo Mudryk, with James Maddison a doubt."
+  },
   "epl_401879210": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "Man United v Coventry",
    "items": [
     {
-     "at": "2026-11-30T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": -0.12,
-     "src": "https://givemesport.com/man-utd-injury-news-pochettino-mazraoui-newcastle",
+     "src": "https://www.goal.com/en/news/manchester-united-coventry-city-premier-league-preview/blt35fcc5c426141b86",
      "team": "Man United",
-     "text": "Benjamin Šeško (hamstring, until the new year) and Carlos Baleba (hamstring, 10-12 weeks) out.",
+     "text": "Benjamin Šeško, Carlos Baleba and Manuel Ugarte are out.",
      "total": 0,
      "type": "injury"
     },
@@ -276,6 +389,15 @@
      "text": "Harry Maguire is available again after his one-match ban.",
      "total": 0,
      "type": "return"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.goal.com/en/news/manchester-united-coventry-city-premier-league-preview/blt35fcc5c426141b86",
+     "team": "Man United",
+     "text": "United are 19th, winless in 10 league games, and have parted ways with director of football Jason Wilcox.",
+     "total": 0,
+     "type": "drama"
     },
     {
      "at": "2026-12-02T12:00:00Z",
@@ -290,35 +412,44 @@
    "lg": "epl",
    "sources": [
     {
+     "t": "Man Utd vs Coventry Premier League preview",
+     "u": "https://www.goal.com/en/news/manchester-united-coventry-city-premier-league-preview/blt35fcc5c426141b86"
+    },
+    {
      "t": "Newcastle 2-1 Man Utd: Mauricio Pochettino loses third league game as Harvey Barnes strikes twice",
      "u": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/4619767458009778232"
     },
     {
      "t": "Coventry City News Today: Ipswich Win, Thomas-Asante Double and Wright Fitness (2 December)",
      "u": "https://thefalse9.com/2026/12/coventry-news-today-2-december-2026.html"
-    },
-    {
-     "t": "Man Utd injury news ahead of Newcastle",
-     "u": "https://givemesport.com/man-utd-injury-news-pochettino-mazraoui-newcastle"
     }
    ],
-   "summary": "Man United lost 2-1 at Newcastle on Wednesday, Mauricio Pochettino's third league defeat, but Harry Maguire returns from suspension. Benjamin Šeško and Carlos Baleba are out. Promoted Coventry beat Ipswich 2-0 with a Brandon Thomas-Asante double but are without Haji Wright and several others."
+   "summary": "Man United are 19th and Mauricio Pochettino has lost all three league games in charge, the first United boss to do so. Harry Maguire returns from a ban, but Benjamin Šeško, Carlos Baleba and Manuel Ugarte are out. Promoted Coventry are without Haji Wright, Taiwo Awoniyi and Aurele Amenda."
   },
   "epl_401879211": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "Leeds v Ipswich",
    "items": [
     {
-     "at": "2026-11-30T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.09,
+     "src": "https://sports.yahoo.com/soccer/articles/farke-gudmundssons-fitness-james-injury-171743814.html",
+     "team": "Leeds",
+     "text": "Dan James (hamstring) ruled out; Gabriel Gudmundsson (back) 50-50.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-02T12:00:00Z",
      "impact": 0,
      "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
      "team": "Leeds",
-     "text": "Right-back Jayden Bogle is available again after a one-match ban; Mateo Joseph (knee) still out.",
+     "text": "Right-back Jayden Bogle is available again after a one-match ban.",
      "total": 0,
      "type": "return"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": null,
      "impact": 0,
      "src": "https://thefalse9.com/2026/12/ipswich-news-today-2-december-2026.html",
      "team": "Ipswich",
@@ -330,48 +461,31 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Ipswich Town News Today: Coventry Defeat, O'Neil's Verdict (2 December)",
-     "u": "https://thefalse9.com/2026/12/ipswich-news-today-2-december-2026.html"
-    },
-    {
-     "t": "Manchester City 2 Leeds United 0",
-     "u": "https://sports.yahoo.com/soccer/articles/manchester-city-2-leeds-united-213400503.html"
-    },
-    {
-     "t": "FPL Gameweek 13 team news: Monday's live injury updates",
-     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
+     "t": "Farke on Gudmundsson's fitness, James' new injury and facing Ipswich",
+     "u": "https://sports.yahoo.com/soccer/articles/farke-gudmundssons-fitness-james-injury-171743814.html"
     }
    ],
-   "summary": "Leeds lost 2-0 at Man City on Wednesday but get right-back Jayden Bogle back from suspension, with only Mateo Joseph out. Ipswich lost 2-0 at Coventry, are winless in seven league games and sit three points above the relegation zone."
+   "summary": "Leeds lost at Man City on Wednesday and Daniel Farke has ruled out Dan James with a hamstring injury, with Gabriel Gudmundsson a 50-50 call. Jayden Bogle returns from a ban. Ipswich are winless in seven league games and three points above the relegation zone."
   },
-  "epl_401879213": {
-   "at": "2026-12-03T00:08:00Z",
-   "game": "Chelsea v Liverpool",
+  "epl_401879212": {
+   "at": "2026-12-04T00:10:00Z",
+   "game": "Everton v Fulham",
    "items": [
     {
      "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-crystal-palace",
-     "team": "Chelsea",
-     "text": "João Pedro (out since October), Reece James, Maxence Lacroix and Jorrel Hato unavailable; no new concerns.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
      "impact": -0.08,
-     "src": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league",
-     "team": "Liverpool",
-     "text": "Cody Gakpo (muscle) and Ryan Gravenberch (heel) missed Wednesday's win; doubts for Saturday.",
+     "src": "https://sports.yahoo.com/soccer/articles/moyes-norgaard-injury-dewsbury-halls-143758514.html",
+     "team": "Everton",
+     "text": "Christian Nørgaard is out, with specialists examining his Achilles.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league",
-     "team": "Liverpool",
-     "text": "Hugo Ekitike remains sidelined.",
+     "at": "2026-12-02T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://fantasyfootballscout.co.uk/2026/12/02/fpl-gameweek-13-team-news-wednesdays-injury-updates",
+     "team": "Fulham",
+     "text": "Oscar Bobb (groin surgery, out until Jan/Feb), Joachim Andersen and Emile Smith Rowe (hip) unavailable.",
      "total": 0,
      "type": "injury"
     }
@@ -379,54 +493,87 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Chelsea 2-1 Crystal Palace report",
-     "u": "https://www.espn.com/soccer/report/_/gameId/401879222"
+     "t": "Moyes on Norgaard injury, Dewsbury-Hall's impact and Toffees' form",
+     "u": "https://sports.yahoo.com/soccer/articles/moyes-norgaard-injury-dewsbury-halls-143758514.html"
     },
     {
-     "t": "Barcola strikes at the death as Liverpool snatch last-gasp win against Sunderland",
-     "u": "https://www.flashscoreusa.com/news/liverpool-sunderland-premier-league-report-december-2-2026/nBoF9OI7/"
-    },
-    {
-     "t": "Xabi Alonso confirms Chelsea team news for Crystal Palace",
-     "u": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-crystal-palace"
-    },
-    {
-     "t": "Liverpool v Sunderland team news",
-     "u": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+     "t": "FPL Gameweek 13 team news: Wednesday's injury updates",
+     "u": "https://fantasyfootballscout.co.uk/2026/12/02/fpl-gameweek-13-team-news-wednesdays-injury-updates"
     }
    ],
-   "summary": "Both sides won with stoppage-time goals on Wednesday: Chelsea came from behind to beat Palace 2-1 and Liverpool edged Sunderland 2-1 through Bradley Barcola. Chelsea are still without João Pedro, Reece James, Maxence Lacroix and Jorrel Hato. Liverpool were missing Cody Gakpo and Ryan Gravenberch midweek, with Hugo Ekitike still out."
+   "summary": "Everton lost from ahead at Villa on Wednesday and are without Christian Nørgaard, whose Achilles is being examined by specialists. Fulham, who played at Tottenham on Thursday, are missing Oscar Bobb until the new year after groin surgery, plus Joachim Andersen and Emile Smith Rowe."
   },
-  "epl_401879214": {
-   "at": "2026-12-03T00:08:00Z",
-   "game": "Brentford v Man City",
+  "epl_401879213": {
+   "at": "2026-12-04T00:10:00Z",
+   "game": "Chelsea v Liverpool",
    "items": [
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": -0.12,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
-     "team": "Brentford",
-     "text": "Callum Wilson out; Collins, Hickey, Henry and Furo also unavailable.",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.15,
+     "src": "https://www.espn.com.au/football/story/_/id/50670675/chelsea-vs-liverpool-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+     "team": "Liverpool",
+     "text": "Ryan Gravenberch (heel) and Cody Gakpo (muscle) ruled out after missing Wednesday's win.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
+     "src": "https://www.espn.com.au/football/story/_/id/50670675/chelsea-vs-liverpool-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+     "team": "Liverpool",
+     "text": "Conor Bradley (knee) and Hugo Ekitike (Achilles) remain out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.espn.com.au/football/story/_/id/50670675/chelsea-vs-liverpool-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+     "team": "Chelsea",
+     "text": "João Pedro, Reece James, Maxence Lacroix, Jorrel Hato and Jamie Gittens all out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Chelsea vs. Liverpool: team news, referee, predicted line-ups",
+     "u": "https://www.espn.com.au/football/story/_/id/50670675/chelsea-vs-liverpool-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
+    }
+   ],
+   "summary": "Both sides won with stoppage-time goals on Wednesday. Liverpool are without Ryan Gravenberch, Cody Gakpo, Conor Bradley and Hugo Ekitike, though Giovanni Leoni is back in training. Chelsea are still missing João Pedro, Reece James, Maxence Lacroix, Jorrel Hato and Jamie Gittens."
+  },
+  "epl_401879214": {
+   "at": "2026-12-04T00:10:00Z",
+   "game": "Brentford v Man City",
+   "items": [
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-man-city-prediction-team-news-lineups_610384.html",
      "team": "Brentford",
-     "text": "Striker Igor Thiago has served his three-match ban.",
+     "text": "Out: Callum Wilson, Aaron Hickey, Nathan Collins, Rico Henry, Kaye Furo, Antoni Milambo.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-man-city-prediction-team-news-lineups_610384.html",
+     "team": "Brentford",
+     "text": "Striker Igor Thiago is available after a three-match ban.",
      "total": 0,
      "type": "return"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": -0.04,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-man-city-prediction-team-news-lineups_610384.html",
      "team": "Man City",
-     "text": "Antoine Semenyo (knee) close to a return but not confirmed. A doubt.",
+     "text": "Antoine Semenyo returned off the bench against Leeds; Elliot Anderson and Matheus Nunes expected fit.",
      "total": 0,
-     "type": "injury"
+     "type": "return"
     },
     {
      "at": "2026-12-02T12:00:00Z",
@@ -441,48 +588,57 @@
    "lg": "epl",
    "sources": [
     {
+     "t": "Preview: Brentford vs Manchester City - team news",
+     "u": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-man-city-prediction-team-news-lineups_610384.html"
+    },
+    {
      "t": "Brentford 1-1 Arsenal: Dango Ouattara's late equaliser",
      "u": "https://www.skysports.com/football/brentford-vs-arsenal/7625378939100304232"
     },
     {
      "t": "Manchester City 2 Leeds United 0",
      "u": "https://sports.yahoo.com/soccer/articles/manchester-city-2-leeds-united-213400503.html"
-    },
-    {
-     "t": "FPL Gameweek 13 team news: Tuesday's live injury updates",
-     "u": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates"
     }
    ],
-   "summary": "Brentford drew 1-1 with leaders Arsenal through Dango Ouattara's late equaliser and get Igor Thiago back from his ban, but Callum Wilson and several others are out. Man City beat Leeds 2-0 to end a winless run; Antoine Semenyo is close to returning and Rayan Cherki missed out again."
+   "summary": "Brentford drew with leaders Arsenal and get Igor Thiago back from his ban, but Callum Wilson, Nathan Collins, Aaron Hickey and Rico Henry are out. Man City beat Leeds to end a winless run, with Antoine Semenyo back off the bench and Rayan Cherki an unused substitute."
   },
   "epl_401879215": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "Aston Villa v Crystal Palace",
    "items": [
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": -0.08,
-     "src": "https://thefalse9.com/2026/12/aston-villa-vs-everton-predicted-lineup-team-news-2-december.html",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-crystal-palace-prediction-team-news-lineups_610387.html",
      "team": "Aston Villa",
-     "text": "Amadou Onana (knee) and Matteo Ruggeri (hamstring, back around 2 January) out.",
+     "text": "Amadou Onana (knee) and Matteo Ruggeri (hamstring) out; Boubacar Kamara and Aaron Wan-Bissaka doubts.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": -0.08,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
-     "team": "Crystal Palace",
-     "text": "Ismaila Sarr (groin) and Chadi Riad (knee) out; Takehiro Tomiyasu (calf) training.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates",
+     "src": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-crystal-palace-prediction-team-news-lineups_610387.html",
+     "team": "Aston Villa",
+     "text": "Evann Guessand, on loan from Palace, cannot face his parent club.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-crystal-palace-prediction-team-news-lineups_610387.html",
      "team": "Crystal Palace",
-     "text": "Axel Disasi, ineligible against parent club Chelsea, is available again.",
+     "text": "Ismaila Sarr, Chadi Riad and Takehiro Tomiyasu out; Adam Wharton and Tyrick Mitchell doubts.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-crystal-palace-prediction-team-news-lineups_610387.html",
+     "team": "Crystal Palace",
+     "text": "Axel Disasi is available again after missing the Chelsea game.",
      "total": 0,
      "type": "return"
     }
@@ -490,72 +646,65 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Aston Villa 2-1 Everton",
-     "u": "https://www.avfc.co.uk/news/2026/december/02/report-aston-villa-everton/"
-    },
-    {
-     "t": "Chelsea 2-1 Crystal Palace report",
-     "u": "https://www.espn.com/soccer/report/_/gameId/401879222"
-    },
-    {
-     "t": "Aston Villa vs Everton predicted lineup and team news",
-     "u": "https://thefalse9.com/2026/12/aston-villa-vs-everton-predicted-lineup-team-news-2-december.html"
-    },
-    {
-     "t": "FPL Gameweek 13 team news: Monday's live injury updates",
-     "u": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-gameweek-13-team-news-mondays-live-injury-updates"
+     "t": "Preview: Aston Villa vs Crystal Palace - team news",
+     "u": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-crystal-palace-prediction-team-news-lineups_610387.html"
     }
    ],
-   "summary": "Villa came from behind to beat Everton 2-1 on Wednesday, 17-year-old Brian Madjo scoring the winner, and had Matty Cash back at right-back. Amadou Onana and Matteo Ruggeri remain out. Palace were beaten late at Chelsea and are without Ismaila Sarr and Chadi Riad, though loanee Axel Disasi is eligible again."
+   "summary": "Villa came from behind to beat Everton on Wednesday but remain without Amadou Onana and Matteo Ruggeri, with Boubacar Kamara and Aaron Wan-Bissaka doubts and loanee Evann Guessand ineligible. Palace are missing Ismaila Sarr, Chadi Riad and Takehiro Tomiyasu, with Adam Wharton and Tyrick Mitchell carrying knocks."
   },
   "epl_401879216": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "Bournemouth v Hull City",
    "items": [
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
-     "team": "Bournemouth",
-     "text": "Justin Kluivert is available again after serving a one-match ban.",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.13,
+     "src": "https://sports.yahoo.com/soccer/articles/jakirovic-team-news-covering-mcburnie-164824312.html",
+     "team": "Hull City",
+     "text": "Oli McBurnie banned after his fifth yellow card of the season.",
      "total": 0,
-     "type": "return"
+     "type": "suspension"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://www.sportsmole.co.uk/football/bournemouth/top-four-race/preview/bournemouth-vs-hull-city-prediction-team-news-lineups_610480.html",
+     "team": "Hull City",
+     "text": "Out: Morita, Iroegbunam, Matazo, Gelhardt, Targett, Norton-Cuffy. Doubts: Coyle, Giles, Stroud, Mendy, Crooks.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
      "impact": -0.07,
-     "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
+     "src": "https://www.sportsmole.co.uk/football/bournemouth/top-four-race/preview/bournemouth-vs-hull-city-prediction-team-news-lineups_610480.html",
      "team": "Bournemouth",
      "text": "Alex Toth, Julian Araújo and Juanlu Sánchez out.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": -0.12,
+     "at": "2026-12-02T12:00:00Z",
+     "impact": 0,
      "src": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates",
-     "team": "Hull City",
-     "text": "Hidemasa Morita, Tim Iroegbunam, Eliot Matazo, Joe Gelhardt and Matt Targett out.",
+     "team": "Bournemouth",
+     "text": "Justin Kluivert is available again after a one-match ban.",
      "total": 0,
-     "type": "injury"
+     "type": "return"
     }
    ],
    "lg": "epl",
    "sources": [
     {
-     "t": "Bournemouth 0-0 Brighton: Hosts' 11-game winning run comes to an end",
-     "u": "https://www.beinsports.com/en-us/soccer/premier-league/articles/bournemouth-0-0-brighton-hosts-11-game-winning-run-comes-to-an-end-2026-12-02"
+     "t": "Jakirovic on team news, covering McBurnie",
+     "u": "https://sports.yahoo.com/soccer/articles/jakirovic-team-news-covering-mcburnie-164824312.html"
     },
     {
-     "t": "Hull 1-1 Nottm Forest",
-     "u": "https://www.espn.com/soccer/match/_/gameId/401879220"
-    },
-    {
-     "t": "FPL Gameweek 13 team news: Tuesday's live injury updates",
-     "u": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-team-news-tuesdays-live-injury-updates"
+     "t": "Preview: Bournemouth vs Hull City - team news",
+     "u": "https://www.sportsmole.co.uk/football/bournemouth/top-four-race/preview/bournemouth-vs-hull-city-prediction-team-news-lineups_610480.html"
     }
    ],
-   "summary": "Bournemouth's 11-game winning run ended in a 0-0 draw with Brighton, but they have 22 points and seven straight home clean sheets. Justin Kluivert returns from suspension; Alex Toth, Julian Araújo and Juanlu Sánchez are out. Hull drew 1-1 with Forest and still miss several midfielders."
+   "summary": "Bournemouth's winning run ended in a 0-0 draw with Brighton, but they have seven straight home clean sheets and Justin Kluivert is back from a ban. Hull lose striker Oli McBurnie to a suspension on top of six injured players, and Ruben Jakirovic says his XI is a 'big question mark'."
   },
   "epl_401879217": {
    "at": "2026-12-02T17:06:00Z",
@@ -3364,77 +3513,6 @@
    ],
    "summary": "Pittsburgh (6-4) starts Mason Rudolph after releasing Aaron Rodgers, who criticized Mike McCarthy a day after being benched. WR Michael Pittman Jr. returns from injured reserve, but OLB Alex Highsmith and G Gennings Dunker are out. Denver (8-2) gets RB Tyler Badie back from IR and S Brandon Jones back as a starter; S Taylor Rapp is out."
   },
-  "nfl_2026_12_KC_BUF": {
-   "at": "2026-11-27T00:06:34Z",
-   "game": "KC @ BUF",
-   "items": [
-    {
-     "at": "2026-11-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://heavy.com/sports/nfl/kansas-city-chiefs/chiefs-bills-final-injury-report-thanksgiving/",
-     "team": "KC",
-     "text": "RB Kenneth Walker III, RT Jaylon Moore and DT Omarr Norman-Lott are out; DT Peter Woods and TE Noah Gray are questionable.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://heavy.com/sports/nfl/kansas-city-chiefs/chiefs-bills-final-injury-report-thanksgiving/",
-     "team": "KC",
-     "text": "RG Trey Smith carries no designation and is expected back from a concussion.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://www.kmbc.com/article/chiefs-bills-thanksgiving-2026-nine-things-to-watch/74514572",
-     "team": "KC",
-     "text": "Rookie RB Emmett Johnson has topped 100 rushing yards in consecutive starts with Walker out.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-11-26T23:55:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/live/chiefs-bills-score-live-updates-inactives-highlights-stats-where-to-watch-week-12-thanksgiving-235500403.html",
-     "team": "BUF",
-     "text": "Inactive: CB Christian Benford, OLB Mike Danna, DL Greg Gaines, T/G Jude Bowry, WR Skyler Bell, S Jalon Kilgore.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://www.kmbc.com/article/chiefs-bills-thanksgiving-2026-nine-things-to-watch/74514572",
-     "team": "",
-     "text": "First place in the AFC is at stake: Buffalo (9-1, six straight wins) leads Kansas City (8-2) by one game.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Chiefs rule out 3 players in final injury report before Bills game",
-     "u": "https://heavy.com/sports/nfl/kansas-city-chiefs/chiefs-bills-final-injury-report-thanksgiving/"
-    },
-    {
-     "t": "Chiefs-Bills Thanksgiving: nine things to watch",
-     "u": "https://www.kmbc.com/article/chiefs-bills-thanksgiving-2026-nine-things-to-watch/74514572"
-    },
-    {
-     "t": "Bills' Thanksgiving injury report: 5 players questionable vs. Chiefs",
-     "u": "https://sports.yahoo.com/nfl/articles/bills-thanksgiving-injury-report-5-190026800.html"
-    },
-    {
-     "t": "Chiefs vs. Bills live updates, inactives",
-     "u": "https://sports.yahoo.com/nfl/live/chiefs-bills-score-live-updates-inactives-highlights-stats-where-to-watch-week-12-thanksgiving-235500403.html"
-    }
-   ],
-   "summary": "A Thanksgiving-night fight for first in the AFC: Buffalo (9-1) leads Kansas City (8-2) by a game. The Chiefs are without RB Kenneth Walker III, RT Jaylon Moore and DT Omarr Norman-Lott, while RG Trey Smith returns from a concussion. Buffalo made CB Christian Benford inactive; TE Dalton Kincaid, G O'Cyrus Torrence and LB Dorian Williams are not among the inactives."
-  },
   "nfl_2026_12_LV_CLE": {
    "at": "2026-11-30T00:05:42Z",
    "game": "LV @ CLE",
@@ -4022,33 +4100,33 @@
    "summary": "Josh Johnson starts again for Arizona (3-8) with rookie Carson Beck (back) ruled out, along with G Jon Gaines II and DL Zach Carter. Washington (4-5-1) is nearly whole: only CB Amik Robertson is out, and WR Stefon Diggs is off the report after missing Wednesday for personal reasons."
   },
   "nfl_2026_13_BUF_NE": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "BUF @ NE",
    "items": [
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
      "team": "NE",
-     "text": "QB Drake Maye (fibula) did not practice; Tommy DeVito looking forward to his first start in Gillette.",
+     "text": "QB Drake Maye (fibula) did not practice Thursday; Tommy DeVito in line to start.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
      "team": "NE",
-     "text": "DNP: T Will Campbell, DT Christian Barmore, CB Carlton Davis III, LB Christian Elliss. WR Romeo Doubs limited.",
+     "text": "DNP: DT Christian Barmore, LB Christian Elliss. Limited: T Will Campbell, CB Carlton Davis III, WR Romeo Doubs.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
      "team": "BUF",
-     "text": "Only CB Christian Benford and DL T.J. Sanders limited; Kincaid and Torrence full.",
+     "text": "RB James Cook III (illness) did not practice Thursday; CB Christian Benford and DL T.J. Sanders limited.",
      "total": 0,
      "type": "injury"
     }
@@ -4058,20 +4136,24 @@
     {
      "t": "Week 13 Injury Report: Patriots vs. Bills",
      "u": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
+    },
+    {
+     "t": "Week 13 Injury Report: Patriots vs. Bills",
+     "u": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
     }
    ],
-   "summary": "Drake Maye (fibula) did not practice and Tommy DeVito is preparing for his first start at Gillette Stadium. New England also had Will Campbell, Christian Barmore and Carlton Davis sit out, while WR Romeo Doubs was limited in his return from IR. Buffalo are close to full strength."
+   "summary": "Drake Maye (fibula) missed practice again Thursday, so Tommy DeVito is in line to start. Will Campbell and Carlton Davis III returned on a limited basis, while Christian Barmore sat out. Buffalo are close to full strength, though RB James Cook III missed Thursday with an illness."
   },
   "nfl_2026_13_CAR_MIN": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "CAR @ MIN",
    "items": [
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season",
      "team": "MIN",
-     "text": "LT Christian Darrisaw and WR Jordan Addison limited Wednesday; LB Blake Cashman and CB Isaiah Rodgers did not practice.",
+     "text": "LT Christian Darrisaw and WR Jordan Addison limited Thursday; LB Blake Cashman and CB Isaiah Rodgers did not practice.",
      "total": 0,
      "type": "injury"
     },
@@ -4085,17 +4167,21 @@
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season",
      "team": "CAR",
-     "text": "DNP: TE Darren Waller, T Monroe Freeling, OLB Patrick Jones II. QB Bryce Young (foot) practiced fully.",
+     "text": "TE Darren Waller (knee) upgraded to limited Thursday; QB Bryce Young (foot) full again.",
      "total": 0,
      "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
+    {
+     "t": "Vikings vs Panthers injury report, Week 13 2026",
+     "u": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season"
+    },
     {
      "t": "Initial Vikings Against Panthers Injury Report for Week 13 of 2026",
      "u": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season"
@@ -4105,27 +4191,27 @@
      "u": "https://www.startribune.com/minnesota-vikings-injury-report-jordan-addison-update-carolina-panthers-caleb-banks-brian-flores-nfl/601932063"
     }
    ],
-   "summary": "The 8-3 Vikings host the 6-5 Panthers with LT Christian Darrisaw and WR Jordan Addison back at practice on a limited basis; Minnesota waived Jauan Jennings. Bryce Young practiced fully, but Carolina had TE Darren Waller, T Monroe Freeling and OLB Patrick Jones II sit out."
+   "summary": "The 8-3 Vikings host the 6-5 Panthers. LT Christian Darrisaw and WR Jordan Addison were limited again on Thursday, while LB Blake Cashman and CB Isaiah Rodgers sat out. Bryce Young practised fully, and TE Darren Waller returned on a limited basis."
   },
   "nfl_2026_13_CIN_CLE": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "CIN @ CLE",
    "items": [
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
      "team": "CIN",
-     "text": "QB Joe Burrow (sprained ankle) was limited in Wednesday's practice; no game status yet.",
+     "text": "QB Joe Burrow (ankle) was a full participant Thursday after a limited Wednesday; on track to start.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
      "src": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
      "team": "CIN",
-     "text": "WR Tee Higgins (hamstring) did not practice; CB Jalen Davis designated to return and practiced fully.",
+     "text": "WR Tee Higgins (hamstring) limited Thursday after missing Wednesday.",
      "total": 0,
      "type": "injury"
     },
@@ -4151,6 +4237,10 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "Bengals Week 13 Injury Report",
+     "u": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
+    },
+    {
      "t": "Week 13 Injury Report (Bengals at Browns)",
      "u": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
     },
@@ -4159,10 +4249,10 @@
      "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/rapoport-burrow-dealing-with-a-sprained-ankle"
     }
    ],
-   "summary": "Joe Burrow is nursing a sprained ankle but was limited, not held out, on Wednesday ahead of the trip to Cleveland. Tee Higgins (hamstring) did not practice. The Browns had five players miss practice, including TE Harold Fannin Jr. (concussion), WR Denzel Boston and DT Mason Graham."
+   "summary": "Joe Burrow's sprained ankle looks less of a worry: he was upgraded to a full practice on Thursday. Tee Higgins (hamstring) also returned on a limited basis after sitting out Wednesday. The Browns have a long list, with TE Harold Fannin Jr. (concussion), WR Denzel Boston and DT Mason Graham among those held out early in the week."
   },
   "nfl_2026_13_DET_ATL": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "DET @ ATL",
    "items": [
     {
@@ -4175,35 +4265,43 @@
      "type": "loss"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/detroit-lions-release-initial-injury-210628631.html",
+     "src": "https://www.si.com/nfl/lions/onsi/detroit-lions-2026-week-13-thursday-injury-report-three-out",
      "team": "DET",
-     "text": "DNP Wednesday: G Tate Ratledge, EDGE Derrick Moore, LB Malcolm Rodriguez, CB Ennis Rakestraw Jr.; Branch and Wonnum limited.",
+     "text": "DNP Thursday: DE Derrick Moore, LB Malcolm Rodriguez, CB Ennis Rakestraw. Limited: G Tate Ratledge, S Brian Branch, DE D.J. Wonnum.",
      "total": 0,
      "type": "injury"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/detroit-lions-release-initial-injury-210628631.html",
-     "team": "DET",
-     "text": "RB Isiah Pacheco and S Chuck Clark were full participants; Detroit signed LB Bobby Wagner to the practice squad.",
-     "total": 0,
-     "type": "other"
     },
     {
      "at": "2026-11-30T12:00:00Z",
      "impact": 0,
      "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/stefanski-penix-will-start-again-in-week-13",
      "team": "ATL",
-     "text": "Michael Penix Jr. starts; Stefanski expects him to start the rest of the year. Tua Tagovailoa released; Andy Dalton backs up.",
+     "text": "Michael Penix Jr. starts; Stefanski expects him to start the rest of the year. Tua Tagovailoa released.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.atlantafalcons.com/news/falcons-injury-report-wr-jahan-dotson-misses-second-consecutive-week-13-practice",
+     "team": "ATL",
+     "text": "DNP Thursday: WR Jahan Dotson (hamstring), DB Billy Bowman. Limited: G Matthew Bergeron, DE Cam Thomas, WR Zachariah Branch.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
+    {
+     "t": "Detroit Lions 2026 Week 13 Thursday Injury Report",
+     "u": "https://www.si.com/nfl/lions/onsi/detroit-lions-2026-week-13-thursday-injury-report-three-out"
+    },
+    {
+     "t": "Falcons injury report: Jahan Dotson misses second Week 13 practice",
+     "u": "https://www.atlantafalcons.com/news/falcons-injury-report-wr-jahan-dotson-misses-second-consecutive-week-13-practice"
+    },
     {
      "t": "Detroit Lions Release Initial Injury Report for Atlanta Falcons Matchup",
      "u": "https://sports.yahoo.com/nfl/articles/detroit-lions-release-initial-injury-210628631.html"
@@ -4211,16 +4309,12 @@
     {
      "t": "Stefanski: Penix will start again in Week 13",
      "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/stefanski-penix-will-start-again-in-week-13"
-    },
-    {
-     "t": "Lions edge rusher Aidan Hutchinson has season-ending right knee injury, AP source says",
-     "u": "https://www.ajc.com/news/2026/11/lions-edge-rusher-aidan-hutchinson-has-season-ending-right-knee-injury-ap-source-says/"
     }
    ],
-   "summary": "Detroit visit an Atlanta side that has lost five of its last six. Kevin Stefanski says Michael Penix Jr. starts again and expects him to stay the starter after Tua Tagovailoa was released, despite nine interceptions in a month. The Lions are without Aidan Hutchinson for the season and had four defenders and RG Tate Ratledge miss Wednesday's practice."
+   "summary": "Detroit visit an Atlanta side that has lost five of its last six, with Michael Penix Jr. still the Falcons' starter after Tua Tagovailoa's release. The Lions are without Aidan Hutchinson for the season; Derrick Moore, Malcolm Rodriguez and Ennis Rakestraw sat out Thursday while RG Tate Ratledge returned on a limited basis. Atlanta's Jahan Dotson missed a second practice."
   },
   "nfl_2026_13_GB_NO": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "GB @ NO",
    "items": [
     {
@@ -4233,11 +4327,11 @@
      "type": "return"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/lafleur-jacobs-could-play-in-week-13",
+     "src": "https://www.si.com/nfl/packers/onsi/packers-saints-thursday-injury-report-what-are-the-chances-plus-big-addition",
      "team": "GB",
-     "text": "RB Josh Jacobs (finger surgery) could return after missing two games; G Kevin Zeitler (ankle) is day-to-day.",
+     "text": "RB Josh Jacobs (finger) limited in a glove; a game-time decision. Javon Bullard and Lukas Van Ness did not practice Thursday.",
      "total": 0,
      "type": "injury"
     },
@@ -4251,11 +4345,11 @@
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
+     "src": "https://www.si.com/nfl/packers/onsi/packers-saints-thursday-injury-report-what-are-the-chances-plus-big-addition",
      "team": "NO",
-     "text": "RT Taliese Fuaga (knee), out the last three games, was limited Wednesday.",
+     "text": "DNP Thursday: QB Tyler Shough, RB Travis Etienne (personal), CB Martin Emerson. RT Taliese Fuaga limited.",
      "total": 0,
      "type": "injury"
     }
@@ -4263,19 +4357,19 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "Packers-Saints Thursday Injury Report",
+     "u": "https://www.si.com/nfl/packers/onsi/packers-saints-thursday-injury-report-what-are-the-chances-plus-big-addition"
+    },
+    {
      "t": "Packers' Week 13 Injury Report Roundup: RB Josh Jacobs, LB Zaire Franklin, and More",
      "u": "https://sports.yahoo.com/nfl/articles/packers-week-13-injury-report-023318215.html"
     },
     {
      "t": "Saints Wednesday Injury Report: 2026 Week 13 vs. Green Bay Packers",
      "u": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday"
-    },
-    {
-     "t": "LaFleur: Jacobs could play in Week 13",
-     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/lafleur-jacobs-could-play-in-week-13"
     }
    ],
-   "summary": "Green Bay expect LB Zaire Franklin back after missing time since Week 6, and Josh Jacobs could return from finger surgery after two missed games. Spencer Rattler starts again for New Orleans with Tyler Shough (shoulder) not practicing; RT Taliese Fuaga was limited."
+   "summary": "Green Bay expect LB Zaire Franklin back after missing time since Week 6, and Josh Jacobs is a game-time decision after finger surgery. Spencer Rattler starts again for New Orleans with Tyler Shough not practising; the Saints were also without RB Travis Etienne (personal) and CB Martin Emerson on Thursday."
   },
   "nfl_2026_13_HOU_PIT": {
    "at": "2026-12-03T17:12:00Z",
@@ -4319,7 +4413,7 @@
    "summary": "C.J. Stroud's Texans visit Pittsburgh on Sunday night. The Steelers released Aaron Rodgers after friction with Mike McCarthy, so Mason Rudolph makes his 21st career start and McCarthy plans to lean on the run with Jaylen Warren and Rico Dowdle. Houston carries a long injury list, with Danielle Hunter doubtful and Will Anderson questionable."
   },
   "nfl_2026_13_JAX_CHI": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "JAX @ CHI",
    "items": [
     {
@@ -4327,25 +4421,25 @@
      "impact": 0,
      "src": "https://blackandteal.com/initial-jaguars-injury-report-vs-bears-parker-washington-others-still-out-bhayshul-tuten",
      "team": "JAX",
-     "text": "LT Walker Little and CB Jarrian Jones (knees) are out for the season and expected to go on injured reserve.",
+     "text": "LT Walker Little and CB Jarrian Jones (knees) are out for the season.",
      "total": 0,
      "type": "loss"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://blackandteal.com/initial-jaguars-injury-report-vs-bears-parker-washington-others-still-out-bhayshul-tuten",
+     "src": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-christian-watson-malik-nabers-brock-purdy-more-players-for-fantasy-football-234719691.html",
      "team": "JAX",
-     "text": "DNP: RB Bhayshul Tuten, WR Parker Washington, TE Brenton Strange (concussion), OT Wyatt Milum. Jakobi Meyers limited.",
+     "text": "RB Bhayshul Tuten (ankle) missed Wednesday and Thursday; could miss multiple games. TE Brenton Strange (concussion) still on the report.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://bleachernation.com/bears/2026/12/02/bears-injury-report-45",
+     "src": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-christian-watson-malik-nabers-brock-purdy-more-players-for-fantasy-football-234719691.html",
      "team": "CHI",
-     "text": "TE Colston Loveland out; CB Kyler Gordon sidelined again; WR Luther Burden cleared.",
+     "text": "TE Colston Loveland (knee) appears likely to miss the game; CB Kyler Gordon sidelined again.",
      "total": 0,
      "type": "injury"
     }
@@ -4353,22 +4447,22 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "NFL Injury Report, Week 13: latest news and updates",
+     "u": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-christian-watson-malik-nabers-brock-purdy-more-players-for-fantasy-football-234719691.html"
+    },
+    {
      "t": "Initial Jaguars injury report vs. Bears: Parker Washington & others still out",
      "u": "https://blackandteal.com/initial-jaguars-injury-report-vs-bears-parker-washington-others-still-out-bhayshul-tuten"
     },
     {
      "t": "Bears Injury Report: Burden Clear, Gordon Sidelined Again, More",
      "u": "https://bleachernation.com/bears/2026/12/02/bears-injury-report-45"
-    },
-    {
-     "t": "Bears Announce New Colston Loveland Injury Update Before Jaguars Game",
-     "u": "https://heavy.com/sports/nfl/chicago-bears/bears-colston-loveland-injury-update-jaguars/"
     }
    ],
-   "summary": "Jacksonville go to Chicago with a thin roster: LT Walker Little and CB Jarrian Jones are done for the season, and RB Bhayshul Tuten, WR Parker Washington and TE Brenton Strange missed Wednesday's practice. The Bears are without TE Colston Loveland, while Kyler Gordon sat out again and Luther Burden was cleared."
+   "summary": "Jacksonville go to Chicago thin up front, with LT Walker Little and CB Jarrian Jones done for the season. RB Bhayshul Tuten (ankle) sat out again Thursday and could miss multiple games, though Liam Coen hinted he could play without practising. The Bears look set to be without TE Colston Loveland."
   },
   "nfl_2026_13_KC_LA": {
-   "at": "2026-12-03T17:12:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "KC @ LA",
    "items": [
     {
@@ -4444,33 +4538,33 @@
    "summary": "Patrick Mahomes' Chiefs visit Matthew Stafford's Rams on Thursday night. Kenneth Walker III is off the injury report and returns after a three-game absence, but KC have ruled out RG Trey Smith and RT Jaylon Moore. The Rams get LG Steve Avila back but are without C Coleman Shelton, Puka Nacua and Davante Adams."
   },
   "nfl_2026_13_LAC_TB": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "LAC @ TB",
    "items": [
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
+     "src": "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
      "team": "LAC",
-     "text": "QB Justin Herbert (concussion) limited in his return to practice; no game status yet.",
+     "text": "QB Justin Herbert (concussion) upgraded to full participation Thursday.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
+     "src": "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
      "team": "LAC",
-     "text": "DNP: LB Daiyan Henley, CB Tarheeb Still, TE David Njoku, LB Akheem Mesidor, G Logan Taylor, RB Kimani Vidal.",
+     "text": "DNP Thursday: LB Daiyan Henley, G Logan Taylor, RB Kimani Vidal, WR Derius Davis, OLB Bud Dupree. CB Tarheeb Still limited.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-2-week-13-2026",
+     "src": "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
      "team": "TB",
-     "text": "S Antoine Winfield Jr. (ankle) did not practice; DL Calijah Kancey limited. RB Kenny Gainwell placed on IR.",
+     "text": "S Antoine Winfield Jr. (ankle) did not practice Thursday; RB Kenny Gainwell placed on IR.",
      "total": 0,
      "type": "injury"
     }
@@ -4478,18 +4572,14 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Chargers vs. Buccaneers Injury Report: Justin Herbert Limited, 10 Do Not Practice Wednesday",
-     "u": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026"
-    },
-    {
-     "t": "Buccaneers-Chargers Injury Report Dec.2",
-     "u": "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-2-week-13-2026"
+     "t": "Buccaneers-Chargers Injury Report Dec. 3",
+     "u": "https://www.buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13"
     }
    ],
-   "summary": "Justin Herbert returned to practice on a limited basis from his concussion, and the Chargers had ten players miss Wednesday's session. Tampa Bay's report is lighter: S Antoine Winfield Jr. (ankle) did not practice and RB Kenny Gainwell went to injured reserve."
+   "summary": "Justin Herbert moved to a full practice on Thursday despite his concussion designation, a strong sign he starts. The Chargers still held out LB Daiyan Henley, G Logan Taylor and RB Kimani Vidal. Tampa Bay's report is light: S Antoine Winfield Jr. (ankle) sat out again, and RB Kenny Gainwell is on injured reserve."
   },
   "nfl_2026_13_MIA_DEN": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "MIA @ DEN",
    "items": [
     {
@@ -4511,17 +4601,25 @@
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/dolphins-list-14-players-first-225426167.html",
+     "src": "https://sports.yahoo.com/nfl/articles/dolphins-bit-good-news-second-230051625.html",
      "team": "MIA",
-     "text": "OT Austin Jackson did not practice; CBs Brents, Johnson and Marshall, C Aaron Brewer and RB Ollie Gordon limited.",
+     "text": "OT Austin Jackson did not practice Thursday; CBs Brents, Johnson and Marshall, C Aaron Brewer limited. RB Ollie Gordon full.",
      "total": 0,
      "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
+    {
+     "t": "Dolphins get a bit of good news on second injury report of Week 13",
+     "u": "https://sports.yahoo.com/nfl/articles/dolphins-bit-good-news-second-230051625.html"
+    },
+    {
+     "t": "All Broncos on active roster practice fully ahead of Dolphins",
+     "u": "https://www.denverbroncos.com/news/injuryreport/injury-report-all-broncos-on-active-roster-practice-as-full-participants-ahead-of-week-13-game-vs-dolphins"
+    },
     {
      "t": "Injury Report: RB RJ Harvey a full participant in return to Broncos practice",
      "u": "https://www.denverbroncos.com/news/injuryreport/injury-report-rb-rj-harvey-a-full-participant-in-return-to-broncos-practice"
@@ -4531,10 +4629,10 @@
      "u": "https://sports.yahoo.com/nfl/articles/dolphins-list-14-players-first-225426167.html"
     }
    ],
-   "summary": "Denver get RB RJ Harvey back from injured reserve, a full participant after missing five games, and otherwise have a clean report. The Broncos are also mourning defensive line coach Jamar Cain. Kyle McCord's Dolphins listed 14 players, with OT Austin Jackson out of practice and several cornerbacks limited."
+   "summary": "Denver get RB RJ Harvey back from injured reserve and had every player on the active roster practise fully. The Broncos are also mourning defensive line coach Jamar Cain. Kyle McCord's Dolphins held out OT Austin Jackson again on Thursday, with several cornerbacks limited; RB Ollie Gordon II was a full participant."
   },
   "nfl_2026_13_PHI_ARI": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "PHI @ ARI",
    "items": [
     {
@@ -4547,20 +4645,20 @@
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/",
+     "src": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-devonta-smith-231020323.html",
      "team": "PHI",
-     "text": "TE Dallas Goedert not expected to play; WR DeVonta Smith, CB Jonathan Jones, RT Markel Bell did not practice.",
+     "text": "WR DeVonta Smith upgraded to limited Thursday; TE Dallas Goedert not expected to play. RB Tank Bigsby limited in IR window.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/",
+     "src": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-devonta-smith-231020323.html",
      "team": "ARI",
-     "text": "Carson Beck (back) will not practice; Kedon Slovis is being prepared to make his first start.",
+     "text": "Carson Beck (back) did not practice again; Kedon Slovis expected to make his first NFL start.",
      "total": 0,
      "type": "other"
     }
@@ -4568,22 +4666,26 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "Eagles Injury Report: DeVonta Smith upgraded to limited",
+     "u": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-devonta-smith-231020323.html"
+    },
+    {
      "t": "Eagles-Cardinals Week 13 injury report, with analysis",
      "u": "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/"
     }
    ],
-   "summary": "Both teams are deep into their quarterback depth. Joe Milton replaces Tanner McKee for the Eagles with Jalen Hurts out for the season, and Arizona are preparing fifth-stringer Kedon Slovis to start if Carson Beck's back keeps him out. Dallas Goedert is not expected to play and DeVonta Smith missed Wednesday."
+   "summary": "Both teams are deep into their quarterback depth. Joe Milton starts for the Eagles with Jalen Hurts out for the season, and Carson Beck (back) missed practice again, so Kedon Slovis is expected to make his first NFL start. DeVonta Smith was upgraded to limited on Thursday; Dallas Goedert is not expected to play."
   },
   "nfl_2026_13_SF_NYG": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "SF @ NYG",
    "items": [
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.49erswebzone.com/articles/205772-giants-injury-report-limited-practice/",
+     "src": "https://www.rotowire.com/football/headlines/mac-jones-injury-another-limited-practice-651261",
      "team": "SF",
-     "text": "QB Brock Purdy (ankle) returned to practice limited; Mac Jones (ankle) also limited, Kurtis Rourke the effective backup.",
+     "text": "QB Brock Purdy (ankle) limited but took most reps Thursday and is trending toward starting; Mac Jones (ankle) also limited.",
      "total": 0,
      "type": "other"
     },
@@ -4597,26 +4699,25 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.49erswebzone.com/articles/205772-giants-injury-report-limited-practice/",
-     "team": "SF",
-     "text": "DNP: Mike Evans, Deebo Samuel, DeForest Buckner, Ji'Ayir Brown; McCaffrey, Trent Williams, Keenan Allen rested.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.49erswebzone.com/articles/205772-giants-injury-report-limited-practice/",
+     "src": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-christian-watson-malik-nabers-brock-purdy-more-players-for-fantasy-football-234719691.html",
      "team": "NYG",
-     "text": "DNP: WR Malik Nabers (heel), OLB Abdul Carter (neck), RB Cam Skattebo (calf).",
+     "text": "WR Malik Nabers (heel) missed Wednesday and Thursday; Abdul Carter and Cam Skattebo also on the report.",
      "total": 0,
      "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
+    {
+     "t": "Mac Jones Injury: Another limited practice",
+     "u": "https://www.rotowire.com/football/headlines/mac-jones-injury-another-limited-practice-651261"
+    },
+    {
+     "t": "NFL Injury Report, Week 13: latest news and updates",
+     "u": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-christian-watson-malik-nabers-brock-purdy-more-players-for-fantasy-football-234719691.html"
+    },
     {
      "t": "49ers vs. Giants injury report: Top 2 QBs limited in practice",
      "u": "https://www.49erswebzone.com/articles/205772-giants-injury-report-limited-practice/"
@@ -4626,10 +4727,10 @@
      "u": "https://www.giants.com/news/week-13-san-francisco-49ers-john-harbaugh-brock-purdy-mac-jones-malachi-fields-christian-mccaffrey-george-kittle"
     }
    ],
-   "summary": "The 10-1 49ers visit the 7-3-1 Giants, who lead the NFC East. Both Brock Purdy and Mac Jones were limited with ankle injuries, with Purdy looking the more mobile. Dominick Puni (knee) may miss the game and Colton McKivitz is out for the season. New York's Malik Nabers, Abdul Carter and Cam Skattebo sat out Wednesday."
+   "summary": "The 10-1 49ers visit the NFC East-leading Giants. Brock Purdy (ankle) took most of the reps on Thursday and is trending toward starting, with Mac Jones still hobbled. New York's Malik Nabers (heel) missed practice again, which would push Malachi Fields and Isaiah Likely into bigger roles."
   },
   "nfl_2026_13_WAS_TEN": {
-   "at": "2026-12-03T00:08:00Z",
+   "at": "2026-12-04T00:10:00Z",
    "game": "WAS @ TEN",
    "items": [
     {
@@ -4638,6 +4739,15 @@
      "src": "https://sports.yahoo.com/nfl/articles/commanders-injury-antonio-williams-gets-185600560.html",
      "team": "WAS",
      "text": "WR Antonio Williams had meniscus surgery; Quinn says 'weeks, not months'.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-03T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026",
+     "team": "WAS",
+     "text": "RB Austin Ekeler (knee/ankle) did not practice Thursday; Oweh and Cosmi full.",
      "total": 0,
      "type": "injury"
     },
@@ -4651,20 +4761,11 @@
      "type": "other"
     },
     {
-     "at": "2026-12-02T12:00:00Z",
+     "at": "2026-12-03T12:00:00Z",
      "impact": 0,
-     "src": "https://www.hogshaven.com/washington-commanders-injuries/458314/commanders-titans-wednesday-injury-report-odafe-oweh-sam-cosmi",
-     "team": "WAS",
-     "text": "LB Odafe Oweh and G Sam Cosmi did not practice Wednesday.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.tennesseetitans.com/news/week-13-injury-report-titans-vs-commanders",
+     "src": "https://sports.yahoo.com/nfl/articles/titans-injury-report-dan-moore-223044119.html",
      "team": "TEN",
-     "text": "DNP: WR Chimere Dike, T Dan Moore Jr., G Chandler Zavala, DL John Franklin-Myers. G Jackson Slater back at practice from IR.",
+     "text": "DNP Thursday: WR Chimere Dike, T Dan Moore Jr., G Chandler Zavala. G Carmona (full) and G Slater (limited) in IR return windows.",
      "total": 0,
      "type": "injury"
     }
@@ -4672,24 +4773,28 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "Commanders vs. Titans Week 13 injury report",
+     "u": "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026"
+    },
+    {
+     "t": "Titans injury report: Dan Moore sits, Franklin-Myers limited",
+     "u": "https://sports.yahoo.com/nfl/articles/titans-injury-report-dan-moore-223044119.html"
+    },
+    {
      "t": "Commanders injury update: Antonio Williams gets some positive news",
      "u": "https://sports.yahoo.com/nfl/articles/commanders-injury-antonio-williams-gets-185600560.html"
     },
     {
      "t": "Week 13 Injury Report: Titans vs. Commanders",
      "u": "https://www.tennesseetitans.com/news/week-13-injury-report-titans-vs-commanders"
-    },
-    {
-     "t": "Commanders vs. Titans Wednesday injury report: Odafe Oweh, Sam Cosmi DNPs",
-     "u": "https://www.hogshaven.com/washington-commanders-injuries/458314/commanders-titans-wednesday-injury-report-odafe-oweh-sam-cosmi"
     }
    ],
-   "summary": "Washington's receiver room is stretched: Antonio Williams had meniscus surgery and is out for weeks, and Terry McLaurin remains sidelined; Brandon Aiyuk is on the practice squad. Odafe Oweh and Sam Cosmi missed Wednesday. Tennessee had five players sit out, including WR Chimere Dike and T Dan Moore Jr."
+   "summary": "Washington arrive on a three-game winning run, with Odafe Oweh and Sam Cosmi back to full practice on Thursday. RB Austin Ekeler sat out, and WR Antonio Williams is out for weeks after meniscus surgery. Tennessee held out WR Chimere Dike and T Dan Moore Jr., while guards Fernando Carmona and Jackson Slater practised in their IR return windows."
   }
  },
  "meta": {
-  "at": "2026-12-03T17:13:00Z",
-  "games": 5,
-  "note": "TNF KC@LA refresh, new HOU@PIT (Rodgers released, Rudolph starts) and Thursday's NBA games; EPL not due."
+  "at": "2026-12-04T00:12:00Z",
+  "games": 22,
+  "note": "Week 13 NFL Thursday practice reports and EPL matchweek 14 team news; no NBA game was due."
  }
 }
