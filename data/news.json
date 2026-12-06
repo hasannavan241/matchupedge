@@ -3453,7 +3453,7 @@
    "summary": "Josh Johnson starts again for Arizona (3-8) with rookie Carson Beck (back) ruled out, along with G Jon Gaines II and DL Zach Carter. Washington (4-5-1) is nearly whole: only CB Amik Robertson is out, and WR Stefon Diggs is off the report after missing Wednesday for personal reasons."
   },
   "nfl_2026_13_BUF_NE": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "BUF @ NE",
    "items": [
     {
@@ -3464,6 +3464,15 @@
      "text": "QB Drake Maye (fibula) ruled out; Tommy DeVito starts.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "team": "NE",
+     "text": "WR Romeo Doubs (shoulder), out since Oct. 18, activated from injured reserve.",
+     "total": 0,
+     "type": "return"
     },
     {
      "at": "2026-12-04T12:00:00Z",
@@ -3493,12 +3502,20 @@
     {
      "t": "Joe Burrow, Brock Purdy, NFL Injury Statuses and Fantasy Impact for Week 13",
      "u": "https://bleacherreport.com/articles/25541349-joe-burrow-brock-purdy-nfl-injury-statuses-and-fantasy-impact-week-13"
+    },
+    {
+     "t": "NFL Transactions: Saturday 12/5",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
+    },
+    {
+     "t": "Patriots' Romeo Doubs nears return vs. Bills",
+     "u": "https://www.bostonglobe.com/2026/12/02/sports/patriots-romeo-doubs-return-bills-nfl-football/"
     }
    ],
-   "summary": "Drake Maye has been ruled out with his fibula injury, so Tommy DeVito starts for New England. The Patriots ruled out three in all, with Christian Elliss and Romeo Doubs among six questionable. Buffalo are close to full strength, and James Cook is off the injury report after his illness."
+   "summary": "Drake Maye is out with his fibula injury, so Tommy DeVito starts for New England. The Patriots activated WR Romeo Doubs from injured reserve, out since mid-October with a shoulder injury; LB Christian Elliss is among those questionable. Buffalo are close to full strength, and James Cook is off the injury report."
   },
   "nfl_2026_13_CAR_MIN": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "CAR @ MIN",
    "items": [
     {
@@ -3539,24 +3556,24 @@
    "summary": "The 8-3 Vikings host the 6-5 Panthers without LB Blake Cashman and CB Isaiah Rodgers, both ruled out. LT Christian Darrisaw and WR Jordan Addison are questionable. Bryce Young practised fully all week, and TE Darren Waller returned to practice on a limited basis."
   },
   "nfl_2026_13_CIN_CLE": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "CIN @ CLE",
    "items": [
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://bleacherreport.com/articles/25541349-joe-burrow-brock-purdy-nfl-injury-statuses-and-fantasy-impact-week-13",
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/joe-burrow-ankle-expected-to-play-vs-browns",
      "team": "CIN",
-     "text": "QB Joe Burrow (ankle) questionable but expected to start.",
+     "text": "QB Joe Burrow (ankle) questionable but expected to play; QB Sean Clifford elevated from the practice squad.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://bleacherreport.com/articles/25541349-joe-burrow-brock-purdy-nfl-injury-statuses-and-fantasy-impact-week-13",
+     "src": "https://www.wlwt.com/article/demetrius-knight-jr-set-to-miss-bengals-browns-game/74620869",
      "team": "CIN",
-     "text": "WR Tee Higgins (hamstring) questionable.",
+     "text": "LB Demetrius Knight Jr. out; WR Tee Higgins (hamstring) questionable.",
      "total": 0,
      "type": "injury"
     },
@@ -3579,9 +3596,17 @@
     {
      "t": "Joe Burrow, Brock Purdy, NFL Injury Statuses and Fantasy Impact for Week 13",
      "u": "https://bleacherreport.com/articles/25541349-joe-burrow-brock-purdy-nfl-injury-statuses-and-fantasy-impact-week-13"
+    },
+    {
+     "t": "Joe Burrow (ankle) expected to play vs. Browns",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/joe-burrow-ankle-expected-to-play-vs-browns"
+    },
+    {
+     "t": "Demetrius Knight Jr. set to miss Bengals' matchup with Browns",
+     "u": "https://www.wlwt.com/article/demetrius-knight-jr-set-to-miss-bengals-browns-game/74620869"
     }
    ],
-   "summary": "Joe Burrow is listed questionable with his ankle sprain but is expected to start in Cleveland, and Tee Higgins is also questionable. The Browns ruled out DE Derek Barnett and WR Malachi Corley; TE Harold Fannin Jr. and WR Denzel Boston are questionable, while DT Mason Graham came off the report."
+   "summary": "Joe Burrow is questionable with his ankle but is expected to play in Cleveland; the Bengals elevated QB Sean Clifford as cover. LB Demetrius Knight Jr. is out and Tee Higgins is questionable. The Browns ruled out DE Derek Barnett and WR Malachi Corley, with TE Harold Fannin Jr. and WR Denzel Boston questionable."
   },
   "nfl_2026_13_DAL_SEA": {
    "at": "2026-12-05T17:07:07Z",
@@ -3668,7 +3693,7 @@
    "summary": "Both teams try to bounce back on Monday night. Mike Macdonald is sticking with Sam Darnold, and LG Quenton Nelson could return after three missed games, but Cooper Kupp sat out Friday. Dallas lost guard T.J. Bass for the season, though Tyler Booker is trending toward a return at right guard."
   },
   "nfl_2026_13_DET_ATL": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "DET @ ATL",
    "items": [
     {
@@ -3686,6 +3711,15 @@
      "src": "https://si.com/nfl/falcons/onsi/michael-penix-jr-leads-falcons-injury-list-as-andy-dalton-preps-for-first-start",
      "team": "ATL",
      "text": "Out: WR Jahan Dotson, DB Billy Bowman Jr. Doubtful: LB Divine Deablo. Questionable: G Bergeron, DE Cam Thomas.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "team": "ATL",
+     "text": "LB Divine Deablo placed on injured reserve; LB Brian Asamoah and DB Darren Hall elevated.",
      "total": 0,
      "type": "injury"
     },
@@ -3721,12 +3755,16 @@
     {
      "t": "Falcons vs. Lions: Final Week 13 injury report with game designations",
      "u": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html"
+    },
+    {
+     "t": "NFL Transactions: Saturday 12/5",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
     }
    ],
-   "summary": "Atlanta's quarterback is in doubt: Michael Penix Jr. is questionable with a back injury and had an MRI on Friday, and Andy Dalton would start if he cannot go. Detroit, without Aidan Hutchinson for the season, ruled out Ennis Rakestraw Jr. and Malcolm Rodriguez. The Falcons are without Jahan Dotson and Billy Bowman Jr."
+   "summary": "Atlanta's quarterback remains in doubt: Michael Penix Jr. is questionable with a back injury after a Friday MRI, and Andy Dalton starts if he cannot go. The Falcons put LB Divine Deablo on injured reserve and are without Jahan Dotson and Billy Bowman Jr. Detroit, without Aidan Hutchinson for the season, moved LB Malcolm Rodriguez to IR and ruled out Ennis Rakestraw Jr."
   },
   "nfl_2026_13_GB_NO": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "GB @ NO",
    "items": [
     {
@@ -3776,7 +3814,7 @@
    "summary": "Green Bay list ten players as questionable, including Josh Jacobs, Christian Watson and Matthew Golden, but LB Zaire Franklin practised fully on Friday after missing five games with a shin fracture, and Micah Parsons will play. Tyler Shough is out for New Orleans, so Spencer Rattler starts again; Travis Etienne is off the report."
   },
   "nfl_2026_13_HOU_PIT": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "HOU @ PIT",
    "items": [
     {
@@ -3798,6 +3836,15 @@
      "type": "drama"
     },
     {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/steelers-important-ir-move-texans-233044755.html",
+     "team": "PIT",
+     "text": "Rookie G Gennings Dunker activated from injured reserve after missing one game.",
+     "total": 0,
+     "type": "other"
+    },
+    {
      "at": "2026-12-04T12:00:00Z",
      "impact": 0,
      "src": "https://steelersdepot.com/2026/12/steelers-week-13-friday-injury-report-two-players-ruled-out-for-texans-game/",
@@ -3812,6 +3859,15 @@
      "src": "https://sports.yahoo.com/nfl/articles/5-texans-ruled-week-13-090505238.html",
      "team": "HOU",
      "text": "Out: DE Danielle Hunter, WRs Kayshon Boutte and Nikko Remigio, LBs Hummel and Hansen. WRs Marvin Harrison Jr., Tank Dell questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "team": "HOU",
+     "text": "LB Jake Hummel placed on injured reserve.",
      "total": 0,
      "type": "injury"
     }
@@ -3837,12 +3893,20 @@
     {
      "t": "5 Texans ruled out for Week 13 matchup against Steelers",
      "u": "https://sports.yahoo.com/nfl/articles/5-texans-ruled-week-13-090505238.html"
+    },
+    {
+     "t": "Steelers make important IR move before Texans game",
+     "u": "https://sports.yahoo.com/nfl/articles/steelers-important-ir-move-texans-233044755.html"
+    },
+    {
+     "t": "NFL Transactions: Saturday 12/5",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
     }
    ],
-   "summary": "Mason Rudolph starts for Pittsburgh after the release of Aaron Rodgers, and Mike McCarthy plans to lean on the run. DK Metcalf is cleared and Michael Pittman Jr. practised fully, but EDGE Jack Sawyer is out. Houston are without Danielle Hunter and two receivers, with Marvin Harrison Jr. and Tank Dell questionable."
+   "summary": "Mason Rudolph starts for Pittsburgh after the release of Aaron Rodgers, and Mike McCarthy plans to lean on the run. The Steelers activated rookie G Gennings Dunker from IR; EDGE Jack Sawyer is out. Houston are without Danielle Hunter, two receivers and LB Jake Hummel, now on IR, with Marvin Harrison Jr. and Tank Dell questionable."
   },
   "nfl_2026_13_JAX_CHI": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "JAX @ CHI",
    "items": [
     {
@@ -3963,15 +4027,15 @@
    "summary": "Patrick Mahomes' Chiefs visit Matthew Stafford's Rams on Thursday night. Kenneth Walker III is off the injury report and returns after a three-game absence, but KC have ruled out RG Trey Smith and RT Jaylon Moore. The Rams get LG Steve Avila back but are without C Coleman Shelton, Puka Nacua and Davante Adams."
   },
   "nfl_2026_13_LAC_TB": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "LAC @ TB",
    "items": [
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://bvmsports.com/2026/12/04/buccaneers-chargers-week-13-injury-report-winfield-out/",
+     "src": "https://www.espn.co.uk/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
      "team": "LAC",
-     "text": "QB Justin Herbert (concussion) questionable after full practices Thursday and Friday.",
+     "text": "QB Justin Herbert will start after clearing the concussion protocol, per ESPN sources.",
      "total": 0,
      "type": "other"
     },
@@ -3985,11 +4049,29 @@
      "type": "injury"
     },
     {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "team": "LAC",
+     "text": "WR Brenen Thompson placed on injured reserve.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0.1,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "team": "TB",
+     "text": "WR Jalen McMillan activated from injured reserve.",
+     "total": 0,
+     "type": "return"
+    },
+    {
      "at": "2026-12-04T12:00:00Z",
      "impact": 0,
      "src": "https://bvmsports.com/2026/12/04/buccaneers-chargers-week-13-injury-report-winfield-out/",
      "team": "TB",
-     "text": "Out: S Antoine Winfield Jr., CB Josh Hayes. WR Jalen McMillan questionable.",
+     "text": "Out: S Antoine Winfield Jr., CB Josh Hayes.",
      "total": 0,
      "type": "injury"
     }
@@ -3999,20 +4081,28 @@
     {
      "t": "Buccaneers-Chargers Week 13 Injury Report: Winfield Out",
      "u": "https://bvmsports.com/2026/12/04/buccaneers-chargers-week-13-injury-report-winfield-out/"
+    },
+    {
+     "t": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+     "u": "https://www.espn.co.uk/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers"
+    },
+    {
+     "t": "NFL Transactions: Saturday 12/5",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
     }
    ],
-   "summary": "Justin Herbert is officially questionable but practised fully on Thursday and Friday after his concussion. The Chargers ruled out five, including LB Daiyan Henley, G Logan Taylor and RB Kimani Vidal. Tampa Bay are healthier, missing S Antoine Winfield Jr. and CB Josh Hayes."
+   "summary": "Justin Herbert is cleared from the concussion protocol and will start for the 1-10 Chargers, according to ESPN sources. Los Angeles ruled out LB Daiyan Henley, G Logan Taylor and RB Kimani Vidal and put WR Brenen Thompson on IR. Tampa Bay activated WR Jalen McMillan from injured reserve but are without S Antoine Winfield Jr. and CB Josh Hayes."
   },
   "nfl_2026_13_MIA_DEN": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "MIA @ DEN",
    "items": [
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0.2,
-     "src": "https://www.si.com/nfl/dolphins/onsi/final-injury-report-how-the-dolphins-o-line-could-be-hurting-against-denver-01m91gtfs3vt",
+     "src": "https://kdvr.com/sports/denver-broncos/broncos-activate-rb-rj-harvey-ahead-of-dolphins-matchup/",
      "team": "DEN",
-     "text": "RB RJ Harvey, out since Week 7, practised fully and may be activated from IR.",
+     "text": "RB RJ Harvey, out since Week 7, activated from injured reserve.",
      "total": 0,
      "type": "return"
     },
@@ -4040,12 +4130,16 @@
     {
      "t": "Final Injury Report: How the Dolphins O-Line Could Be Hurting Against Denver",
      "u": "https://www.si.com/nfl/dolphins/onsi/final-injury-report-how-the-dolphins-o-line-could-be-hurting-against-denver-01m91gtfs3vt"
+    },
+    {
+     "t": "Running back RJ Harvey joins Broncos active roster for Dolphins matchup",
+     "u": "https://kdvr.com/sports/denver-broncos/broncos-activate-rb-rj-harvey-ahead-of-dolphins-matchup/"
     }
    ],
-   "summary": "Denver are close to full health: every active player practised fully, and RB RJ Harvey may be activated from injured reserve. The Broncos are mourning defensive line coach Jamar Cain. Miami ruled out RT Austin Jackson, with C Aaron Brewer, LB Willie Gay Jr. and CB JuJu Brents questionable."
+   "summary": "Denver are close to full health and activated RB RJ Harvey from injured reserve; he had been out since Week 7. The Broncos are mourning defensive line coach Jamar Cain. Miami ruled out RT Austin Jackson, with C Aaron Brewer, LB Willie Gay Jr. and CB JuJu Brents questionable."
   },
   "nfl_2026_13_PHI_ARI": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "PHI @ ARI",
    "items": [
     {
@@ -4099,15 +4193,15 @@
    "summary": "Both teams are deep into their quarterback depth. Joe Milton starts for the Eagles with Jalen Hurts out for the season. Carson Beck is out for Arizona, so Kedon Slovis makes his first NFL start, the Cardinals' fifth starter of the year. Dallas Goedert is out and DeVonta Smith questionable; Marvin Harrison Jr. is not expected to play."
   },
   "nfl_2026_13_SF_NYG": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "SF @ NYG",
    "items": [
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://www.49erswebzone.com/articles/205838-purdys-status-changes-giants-travel/",
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/brock-purdy-personal-joining-49ers-in-new-york",
      "team": "SF",
-     "text": "QB Brock Purdy downgraded to questionable and not traveling (personal); Mac Jones (ankle) questionable; Kurtis Rourke healthy.",
+     "text": "QB Brock Purdy (personal) traveled to New York Saturday and is expected to be ready; no official decision. Mac Jones (ankle) questionable.",
      "total": 0,
      "type": "other"
     },
@@ -4139,12 +4233,20 @@
     {
      "t": "49ers' Brock Purdy's status changes ahead of Giants game, won't travel with team",
      "u": "https://www.49erswebzone.com/articles/205838-purdys-status-changes-giants-travel/"
+    },
+    {
+     "t": "Brock Purdy (personal) joining 49ers in New York",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/brock-purdy-personal-joining-49ers-in-new-york"
+    },
+    {
+     "t": "Dueling reports leave 49ers' biggest Week 13 question unanswered",
+     "u": "https://sports.yahoo.com/nfl/articles/dueling-reports-leave-49ers-biggest-210842954.html"
     }
    ],
-   "summary": "The 49ers' quarterback is uncertain: Brock Purdy was downgraded to questionable and stayed in the Bay Area for a personal matter, with his wife reportedly due with their second child. Mac Jones is questionable with an ankle injury, leaving Kurtis Rourke as the only healthy QB. The Giants list Malik Nabers questionable and Cam Skattebo out."
+   "summary": "Brock Purdy, questionable for personal reasons with his wife reportedly due, flew to New York on Saturday to join the 49ers and is expected to be ready, though no decision is official. Mac Jones is questionable with an ankle injury, so Kurtis Rourke is the fallback. The 49ers are without Deebo Samuel; the Giants list Malik Nabers questionable and Cam Skattebo out."
   },
   "nfl_2026_13_WAS_TEN": {
-   "at": "2026-12-05T17:07:07Z",
+   "at": "2026-12-06T00:05:20Z",
    "game": "WAS @ TEN",
    "items": [
     {
@@ -4157,31 +4259,49 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nfl/commanders/onsi/commanders-titans-final-injury-report-week-13",
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0.2,
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
      "team": "WAS",
-     "text": "WR Dyami Brown (IR) questionable; activation decision due Friday night.",
+     "text": "WR Dyami Brown activated from injured reserve after missing four games.",
      "total": 0,
-     "type": "other"
+     "type": "return"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://www.si.com/nfl/commanders/onsi/commanders-titans-final-injury-report-week-13",
-     "team": "TEN",
-     "text": "Out: WR Chimere Dike, T Dan Moore Jr., G Chandler Zavala, G Jackson Slater. WR Carnell Tate questionable.",
+     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "team": "WAS",
+     "text": "LB Ale Kaho placed on injured reserve.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
-     "impact": 0.2,
-     "src": "https://www.si.com/nfl/commanders/onsi/commanders-titans-final-injury-report-week-13",
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
      "team": "TEN",
-     "text": "G Fernando Carmona to be activated from injured reserve; listed questionable (ankle).",
+     "text": "G Fernando Carmona, a Week 1 starter on IR since Sept. 29, activated.",
      "total": 0,
      "type": "return"
+    },
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
+     "team": "TEN",
+     "text": "WR Chimere Dike placed on IR; needs season-ending shoulder surgery.",
+     "total": 0,
+     "type": "loss"
+    },
+    {
+     "at": "2026-12-04T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nfl/commanders/onsi/commanders-titans-final-injury-report-week-13",
+     "team": "TEN",
+     "text": "Out: T Dan Moore Jr., G Chandler Zavala, G Jackson Slater. WR Carnell Tate questionable.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -4189,14 +4309,22 @@
     {
      "t": "Commanders-Titans Final Injury Report",
      "u": "https://www.si.com/nfl/commanders/onsi/commanders-titans-final-injury-report-week-13"
+    },
+    {
+     "t": "Titans activate G Fernando Carmona from injured reserve, place WR Chimere Dike on IR",
+     "u": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir"
+    },
+    {
+     "t": "NFL Transactions: Saturday 12/5",
+     "u": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
     }
    ],
-   "summary": "Washington arrive on a three-game winning run; Austin Ekeler has no designation, but WR Antonio Williams, WR Luke McCaffrey and CB Amik Robertson are out. Tennessee ruled out WR Chimere Dike and three offensive linemen, and plan to activate G Fernando Carmona from injured reserve."
+   "summary": "Washington arrive on a three-game winning run and activated WR Dyami Brown from injured reserve, though WRs Antonio Williams and Luke McCaffrey and CB Amik Robertson are out. Tennessee activated starting G Fernando Carmona, out since September, and put WR Chimere Dike on IR ahead of season-ending shoulder surgery; three offensive linemen are out."
   }
  },
  "meta": {
-  "at": "2026-12-05T17:07:07Z",
-  "games": 20,
-  "note": "Saturday refresh: Purdy not travelling (personal), Nelson may return for SEA, NBA Cup quarterfinals added."
+  "at": "2026-12-06T00:05:20Z",
+  "games": 12,
+  "note": "Saturday evening refresh of Week 13 Sunday NFL games: IR activations, Herbert to start, Purdy traveling."
  }
 }
