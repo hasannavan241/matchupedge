@@ -2668,73 +2668,6 @@
    ],
    "summary": "Carolina visits Tampa Bay on Monday night in an NFC South game the Tampa Bay Times calls do-or-die for the Bucs. Bryce Young and Baker Mayfield both start. Carolina is without LBs Bobby Okereke and Pat Jones II; Tampa Bay has S Antoine Winfield Jr. and LB SirVocea Dennis inactive but gets LB Christian Rozeboom back from IR."
   },
-  "nfl_2026_12_LV_CLE": {
-   "at": "2026-11-30T00:05:42Z",
-   "game": "LV @ CLE",
-   "items": [
-    {
-     "at": "2026-11-29T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
-     "team": "LV",
-     "text": "Rookie QB Fernando Mendoza, the No. 1 overall pick, makes his third career start.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-11-29T23:50:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
-     "team": "LV",
-     "text": "TE Brock Bowers (ankle) is inactive, his second straight missed game.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-28T12:00:00Z",
-     "impact": 0,
-     "src": "https://dicecitysports.com/2026/11/28/raiders-make-multiple-roster-moves-ahead-of-browns-matchup-brock-bowers-remains-questionable",
-     "team": "LV",
-     "text": "DTs Adam Butler and Tonka Hemingway are out; DT Tim Keenan III and G Jackson Powers-Johnson are on IR.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-29T23:50:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
-     "team": "CLE",
-     "text": "Rookie WR Denzel Boston (quad) and DE Derek Barnett are inactive; RG Austin Barber (knee) is active.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-29T23:50:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html",
-     "team": "CLE",
-     "text": "RB Raheim Sanders, activated from IR after a Week 5 hip injury, is active.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Denzel Boston, Brock Bowers ruled out as Browns face Raiders on SNF",
-     "u": "https://sports.yahoo.com/nfl/articles/denzel-boston-brock-bowers-ruled-235009301.html"
-    },
-    {
-     "t": "Raiders-Browns Week 12 injury report",
-     "u": "https://www.raiders.com/news/raiders-browns-week-12-injury-report"
-    },
-    {
-     "t": "Raiders make multiple roster moves ahead of Browns matchup",
-     "u": "https://dicecitysports.com/2026/11/28/raiders-make-multiple-roster-moves-ahead-of-browns-matchup-brock-bowers-remains-questionable"
-    }
-   ],
-   "summary": "Rookie Fernando Mendoza makes his third start for Las Vegas (4-7) without TE Brock Bowers, who is inactive again, and with DTs Adam Butler and Tonka Hemingway out. Cleveland (6-4) is without rookie WR Denzel Boston and DE Derek Barnett, but RG Austin Barber plays and RB Raheim Sanders is back from IR."
-  },
   "nfl_2026_13_BUF_NE": {
    "at": "2026-12-06T17:06:32Z",
    "game": "BUF @ NE",
@@ -2896,7 +2829,7 @@
    "summary": "Tee Higgins was a surprise inactive for Cincinnati with his hamstring, while Joe Burrow, questionable with his ankle, was expected to play. LB Demetrius Knight Jr. is out. Shedeur Sanders starts for Cleveland with Deshaun Watson out for the season; the Browns ruled out DE Derek Barnett and WR Malachi Corley."
   },
   "nfl_2026_13_DAL_SEA": {
-   "at": "2026-12-06T17:06:32Z",
+   "at": "2026-12-07T00:03:47Z",
    "game": "DAL @ SEA",
    "items": [
     {
@@ -2927,44 +2860,48 @@
      "type": "coach"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0.3,
-     "src": "https://heavy.com/sports/nfl/seattle-seahawks/cooper-kupp-injury-cowboys/",
+     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
      "team": "SEA",
-     "text": "LG Quenton Nelson, out three games after a knee procedure, practised fully Friday.",
+     "text": "LG Quenton Nelson, out three games after a minor knee procedure, practised fully Friday and is expected back Monday.",
      "total": 0,
      "type": "return"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/cowboys-injury-report-booker-possibly-221457483.html",
+     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
      "team": "DAL",
-     "text": "RG Tyler Booker (ankle) trending toward a return; KaVontae Turpin and Jonathan Mingo out.",
+     "text": "Out: G T.J. Bass, TE Jake Ferguson, WRs KaVontae Turpin and Jonathan Mingo, DT L.T. Overton. RG Tyler Booker questionable.",
      "total": 0,
      "type": "injury"
     },
     {
      "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
      "team": "SEA",
-     "text": "WR Cooper Kupp (hip) missed Friday practice.",
+     "text": "WR Cooper Kupp (hip) was limited Saturday after missing Friday's practice; he carries no game status.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-06T12:00:00Z",
+     "at": "2026-12-05T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
      "team": "SEA",
-     "text": "Rookie RB Jadarian Price reportedly tore his ACL and is out for the season.",
+     "text": "Out: G Anthony Bradford (needs knee surgery, done for the season), T Abraham Lucas, DT Jarran Reed, RB Jadarian Price (season-ending).",
      "total": 0,
      "type": "loss"
     }
    ],
    "lg": "nfl",
    "sources": [
+    {
+     "t": "Week 13 Injury Report: Seahawks vs. Cowboys",
+     "u": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
+    },
     {
      "t": "Cowboys suffer season ending injury before MNF vs Seahawks",
      "u": "https://sports.yahoo.com/nfl/articles/cowboys-suffer-season-ending-injury-174112033.html"
@@ -2990,7 +2927,7 @@
      "u": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html"
     }
    ],
-   "summary": "Both teams try to bounce back on Monday night. Mike Macdonald is sticking with Sam Darnold, and LG Quenton Nelson could return after three missed games, but Cooper Kupp sat out Friday. Dallas lost guard T.J. Bass for the season, though Tyler Booker is trending toward a return at right guard."
+   "summary": "Both teams try to bounce back on Monday night. Seattle stays with Sam Darnold and expects LG Quenton Nelson back after three missed games, but lost guard Anthony Bradford for the season and T Abraham Lucas is out again. Dallas are without guard T.J. Bass and TE Jake Ferguson, with RG Tyler Booker questionable."
   },
   "nfl_2026_13_DET_ATL": {
    "at": "2026-12-06T17:06:32Z",
@@ -3144,7 +3081,7 @@
    "summary": "Josh Jacobs and Christian Watson are active for Green Bay, and LB Zaire Franklin, back from a five-game absence, plays along with Keisean Nixon and Javon Bullard. G Kevin Zeitler and T Mekhi Becton are inactive. Tyler Shough is out for New Orleans, so Spencer Rattler starts again."
   },
   "nfl_2026_13_HOU_PIT": {
-   "at": "2026-12-06T17:06:32Z",
+   "at": "2026-12-07T00:03:47Z",
    "game": "HOU @ PIT",
    "items": [
     {
@@ -3166,40 +3103,49 @@
      "type": "drama"
     },
     {
-     "at": "2026-12-05T12:00:00Z",
+     "at": "2026-12-04T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/steelers-important-ir-move-texans-233044755.html",
-     "team": "PIT",
-     "text": "Rookie G Gennings Dunker activated from injured reserve after missing one game.",
+     "src": "https://www.wpxi.com/news/local/steelers-are-still-adjusting-new-normal-after-aaron-rodgers-exit-surging-houston-visits/R35DNMEMTVDZFIYTLM5C2BDVUM/",
+     "team": "HOU",
+     "text": "DE Will Anderson, the NFL sack leader, is expected to play after an eye injury.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-06T12:00:00Z",
      "impact": 0,
-     "src": "https://steelersdepot.com/2026/12/steelers-week-13-friday-injury-report-two-players-ruled-out-for-texans-game/",
+     "src": "https://steelersdepot.com/2026/12/steelers-vs-texans-inactives-for-week-13/",
      "team": "PIT",
-     "text": "Out: EDGE Jack Sawyer, CB Brandin Echols. WR Pittman Jr. and TE Freiermuth questionable after full practices; DK Metcalf has no status.",
+     "text": "Inactive: OLB Jack Sawyer (knee), CB Brandin Echols (quad). Pittman Jr. and Freiermuth are not on the inactive list.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-04T12:00:00Z",
+     "at": "2026-12-06T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/5-texans-ruled-week-13-090505238.html",
+     "src": "https://steelersdepot.com/2026/12/steelers-vs-texans-inactives-for-week-13/",
+     "team": "PIT",
+     "text": "Rookie G Gennings Dunker, activated from IR after missing one game, is active for his first game of the season.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
      "team": "HOU",
-     "text": "Out: DE Danielle Hunter, WRs Kayshon Boutte and Nikko Remigio, LBs Hummel and Hansen. WRs Marvin Harrison Jr., Tank Dell questionable.",
+     "text": "Inactive: DE Danielle Hunter, WRs Boutte and Remigio, LB Hansen, and OL Braden Smith, Wyatt Teller and Blake Fisher.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-05T12:00:00Z",
+     "at": "2026-12-06T12:00:00Z",
      "impact": 0,
-     "src": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/",
+     "src": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
      "team": "HOU",
-     "text": "LB Jake Hummel placed on injured reserve.",
+     "text": "WRs Marvin Harrison Jr. and Tank Dell, both questionable, are not on the inactive list.",
      "total": 0,
-     "type": "injury"
+     "type": "other"
     },
     {
      "at": "2026-12-04T12:00:00Z",
@@ -3214,39 +3160,23 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Week 13 Injury Report (Texans)",
-     "u": "https://www.steelers.com/news/week-13-injury-report-texans"
+     "t": "Texans Inactives: Week 13 at Pittsburgh Steelers",
+     "u": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers"
     },
     {
-     "t": "Texans Week 13 Injury Report",
-     "u": "https://houstontexans.com/news/week-13-injury-report-texans-at-steelers"
+     "t": "Steelers Vs Texans: Inactives For Week 13",
+     "u": "https://steelersdepot.com/2026/12/steelers-vs-texans-inactives-for-week-13/"
     },
     {
      "t": "Steelers offense under Mason Rudolph",
      "u": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/"
     },
     {
-     "t": "Steelers' Week 13 Friday Injury Report: Two Players Ruled Out For Texans Game",
-     "u": "https://steelersdepot.com/2026/12/steelers-week-13-friday-injury-report-two-players-ruled-out-for-texans-game/"
-    },
-    {
-     "t": "5 Texans ruled out for Week 13 matchup against Steelers",
-     "u": "https://sports.yahoo.com/nfl/articles/5-texans-ruled-week-13-090505238.html"
-    },
-    {
-     "t": "Steelers make important IR move before Texans game",
-     "u": "https://sports.yahoo.com/nfl/articles/steelers-important-ir-move-texans-233044755.html"
-    },
-    {
-     "t": "NFL Transactions: Saturday 12/5",
-     "u": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
-    },
-    {
      "t": "Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits",
      "u": "https://www.wpxi.com/news/local/steelers-are-still-adjusting-new-normal-after-aaron-rodgers-exit-surging-houston-visits/R35DNMEMTVDZFIYTLM5C2BDVUM/"
     }
    ],
-   "summary": "Mason Rudolph starts for Pittsburgh after the release of Aaron Rodgers, and Mike McCarthy plans to lean on the run. The Steelers activated rookie G Gennings Dunker from IR; EDGE Jack Sawyer is out. Houston are without Danielle Hunter, two receivers and LB Jake Hummel, now on IR, with Marvin Harrison Jr. and Tank Dell questionable."
+   "summary": "Mason Rudolph starts for Pittsburgh after Aaron Rodgers' release, with Mike McCarthy leaning on the run. The Steelers are without EDGE Jack Sawyer and CB Brandin Echols. Houston are missing Danielle Hunter and three offensive linemen, Braden Smith, Wyatt Teller and Blake Fisher, but Marvin Harrison Jr. and Tank Dell are not inactive."
   },
   "nfl_2026_13_JAX_CHI": {
    "at": "2026-12-06T17:06:32Z",
@@ -3670,8 +3600,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-06T17:06:32Z",
-  "games": 20,
-  "note": "Week 13 NFL refresh with 1 PM inactives; Sunday NBA slate from the official injury report"
+  "at": "2026-12-07T00:04:30Z",
+  "games": 2,
+  "note": "Evening run: HOU @ PIT inactives and DAL @ SEA final injury report."
  }
 }
