@@ -1226,343 +1226,6 @@
    ],
    "summary": "An NBA Cup quarterfinal in Portland. The Blazers have ruled out Damian Lillard (calf) and are without Shaedon Sharpe and Vit Krejci. Memphis are short too: Jerami Grant, Cameron Boozer, Scotty Pippen Jr., GG Jackson and Richie Saunders are all out."
   },
-  "nba_401910068": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "IND @ CLE",
-   "items": [
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
-     "team": "CLE",
-     "text": "Evan Mobley (right great toe sprain) remains out; Jaylon Tyson starts in his place.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
-     "team": "IND",
-     "text": "Tyrese Haliburton (left hamstring strain) was listed probable in the Pacers' preview.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
-     "team": "IND",
-     "text": "T.J. McConnell questionable (hamstring management); Johnny Furphy (ACL) and Ben Sheppard (meniscus) out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
-     "team": "",
-     "text": "Indiana (6-14) has lost seven of eight; Cleveland (9-11) has lost three straight.",
-     "total": 0,
-     "type": "motivation"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Game Preview: Pacers at Cavaliers on Tuesday, December 1",
-     "u": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201"
-    }
-   ],
-   "summary": "Two struggling teams meet in Cleveland: the Pacers have lost seven of eight and the Cavaliers three straight. Cleveland is still without Evan Mobley (toe), with Jaylon Tyson starting in his place. Indiana listed Tyrese Haliburton as probable in its preview after a hamstring strain, with T.J. McConnell questionable."
-  },
-  "nba_401910069": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "MEM @ PHI",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
-     "team": "PHI",
-     "text": "Joel Embiid and LeBron James are both back in the lineup tonight.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
-     "team": "PHI",
-     "text": "Jaylen Brown remains out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
-     "team": "MEM",
-     "text": "Zach Edey and Cameron Boozer are out, weakening Memphis on the offensive glass.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
-     "u": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html"
-    }
-   ],
-   "summary": "The East-leading Sixers (16-5) get Joel Embiid and LeBron James back as Memphis visits, though Jaylen Brown is still out. Philadelphia is expected to go all out tonight before resting players against Denver on Wednesday. Memphis is 10-1 on the road but is missing Zach Edey and Cameron Boozer, which hurts its work on the glass."
-  },
-  "nba_401910070": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "ATL @ MIA",
-   "items": [
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/",
-     "team": "MIA",
-     "text": "Giannis Antetokounmpo questionable (left posterior tibialis tightness) after playing 32 minutes Sunday.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/",
-     "team": "MIA",
-     "text": "Pelle Larsson questionable (left hip inflammation); Andrew Wiggins available despite ankle impingement.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/",
-     "team": "ATL",
-     "text": "CJ McCollum (calf), Jock Landale (toe), Mouhamed Gueye (foot) and Asa Newell out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Miami Heat list Giannis and Pelle Larsson as questionable vs. Atlanta",
-     "u": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/"
-    }
-   ],
-   "summary": "Miami's Giannis Antetokounmpo is questionable with left lower-leg tightness after scoring 36 on Sunday, and starter Pelle Larsson is questionable with hip inflammation. Atlanta is short-handed in the frontcourt and without CJ McCollum (calf strain)."
-  },
-  "nba_401910071": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "NY @ CHI",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond",
-     "team": "CHI",
-     "text": "Josh Giddey (ankle soreness) is probable and expected to play.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond",
-     "team": "CHI",
-     "text": "Norman Powell (hamstring strain) and Caleb Wilson (metacarpal fracture) out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond",
-     "team": "NY",
-     "text": "Josh Hart questionable (calf tightness); Andre Drummond out (concussion).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Knicks vs. Bulls injury report: Josh Giddey set to return, Andre Drummond among 3 New York players listed",
-     "u": "https://clutchpoints.com/nba/chicago-bulls/knicks-bulls-injury-report-josh-giddey-andre-drummond"
-    }
-   ],
-   "summary": "The Bulls expect Josh Giddey back from ankle soreness but remain without Norman Powell and rookie Caleb Wilson. The Knicks list Josh Hart as questionable with calf tightness and are without Andre Drummond (concussion)."
-  },
-  "nba_401910072": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "TOR @ HOU",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/",
-     "team": "TOR",
-     "text": "Kawhi Leonard (left knee swelling) and RJ Barrett (hamstring) are out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/",
-     "team": "HOU",
-     "text": "Isaiah Crawford (knee) is out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/",
-     "team": "",
-     "text": "Houston has won four straight; Toronto has won three of four, including a win over Denver.",
-     "total": 0,
-     "type": "motivation"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Gameday: Raptors @ Rockets, December 1",
-     "u": "https://raptorsrepublic.com/2026/12/01/gameday-raptors-rockets-december-1/"
-    }
-   ],
-   "summary": "Toronto visits Houston without Kawhi Leonard (knee swelling) and RJ Barrett (hamstring), leaning on Scottie Barnes after his 41-point night against Denver. The Rockets (16-5) have won four straight and lead the league in offensive rating."
-  },
-  "nba_401910073": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "LAC @ PHX",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report",
-     "team": "LAC",
-     "text": "Bradley Beal (right knee injury management) and Jordan Miller (shoulder surgery) out; Yanic Konan Niederhauser questionable.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report",
-     "team": "PHX",
-     "text": "Mark Williams remains out recovering from left shoulder surgery.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Phoenix Suns vs. LA Clippers official injury report",
-     "u": "https://www.si.com/nba/suns/onsi/phoenix-suns-los-angeles-clippers-official-injury-report"
-    }
-   ],
-   "summary": "The Clippers visit Phoenix without Bradley Beal (knee injury management) or Jordan Miller, with Darius Garland running the offense. The Suns are without center Mark Williams after shoulder surgery and lean on Devin Booker."
-  },
-  "nba_401910074": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "MIN @ POR",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance",
-     "team": "MIN",
-     "text": "Anthony Edwards (knee arthroscopy) misses his 18th straight game; LaMelo Ball (ankle) out a third straight.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance",
-     "team": "POR",
-     "text": "Damian Lillard (calf soreness) and Shaedon Sharpe out; Deni Avdija (quad) and Robert Williams III questionable.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance",
-     "team": "POR",
-     "text": "Ja Morant is back from injury and had 24 points and 10 assists in Portland's last game.",
-     "total": 0,
-     "type": "return"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Timberwolves vs. Blazers injury report: LaMelo Ball still out, but Deni Avdija has a chance",
-     "u": "https://clutchpoints.com/nba/nba-stories/timberwolves-vs-blazers-injury-report-lamelo-ball-deni-avdija-chance"
-    }
-   ],
-   "summary": "Minnesota is still without Anthony Edwards (18th straight game) and LaMelo Ball (ankle sprain). Portland is missing Damian Lillard (calf) and Shaedon Sharpe, with Deni Avdija questionable, but Ja Morant is back and had 24 points and 10 assists last game."
-  },
-  "nba_401910075": {
-   "at": "2026-12-01T17:05:30Z",
-   "game": "UTAH @ GS",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
-     "team": "GS",
-     "text": "Stephen Curry (oblique tear), Jimmy Butler III (ACL) and Kristaps Porzingis (not with team) out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
-     "team": "GS",
-     "text": "Brandin Podziemski (knee bone bruise), De'Anthony Melton and Gui Santos questionable.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
-     "team": "UTAH",
-     "text": "Lauri Markkanen (hand fracture), Jaren Jackson Jr. (MCL tear) and Svi Mykhailiuk (calf) out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs",
-     "team": "GS",
-     "text": "The Warriors are seeking their 10th straight home win.",
-     "total": 0,
-     "type": "motivation"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Jazz vs. Warriors injury report: Brandin Podziemski among 3 questionable Dubs",
-     "u": "https://clutchpoints.com/nba/golden-state-warriors/jazz-vs-warriors-injury-report-brandin-podziemski-among-3-questionable-dubs"
-    }
-   ],
-   "summary": "Golden State goes for a 10th straight home win while missing Stephen Curry (oblique tear), Jimmy Butler (ACL) and Kristaps Porzingis (not with the team). Brandin Podziemski is questionable. Utah is without Lauri Markkanen and Jaren Jackson Jr."
-  },
   "nba_401910076": {
    "at": "2026-12-02T17:06:00Z",
    "game": "MEM @ DET",
@@ -2064,6 +1727,97 @@
     }
    ],
    "summary": "Portland (14-7) hosts Utah (5-17), which has won two straight but is 3-14 against winning teams. Both sides are short-handed: the Jazz are without Lauri Markkanen and Jaren Jackson Jr., the Blazers without Damian Lillard, Shaedon Sharpe and Robert Williams III. Deni Avdija leads Portland; Keyonte George leads Utah."
+  },
+  "nba_401937079": {
+   "at": "2026-12-08T17:15:00Z",
+   "game": "BOS @ ATL",
+   "items": [
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nba/hawks/onsi/hawks-celtics-nba-cup-semifinals-preview-injuries-odds-score-prediction-projected-starters-01m99zczcc67",
+     "team": "ATL",
+     "text": "CJ McCollum (calf) and Luguentz Dort are out; Asa Newell, Mouhamed Gueye and Henri Veesaar also out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nba/hawks/onsi/hawks-celtics-nba-cup-semifinals-preview-injuries-odds-score-prediction-projected-starters-01m99zczcc67",
+     "team": "BOS",
+     "text": "Celtics list no one on the injury report; projected starters White, Walsh, Tatum, George, Queta.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nba/hawks/onsi/hawks-celtics-nba-cup-semifinals-preview-injuries-odds-score-prediction-projected-starters-01m99zczcc67",
+     "team": "",
+     "text": "NBA Cup semifinal: the winner advances to the Cup final.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Hawks-Celtics NBA Cup Semifinals Preview: Injuries and Projected Starters",
+     "u": "https://www.si.com/nba/hawks/onsi/hawks-celtics-nba-cup-semifinals-preview-injuries-odds-score-prediction-projected-starters-01m99zczcc67"
+    }
+   ],
+   "summary": "An NBA Cup semifinal with a final spot at stake. Boston arrives with a clean injury report and Jayson Tatum leading the way. Atlanta is short-handed: CJ McCollum and Luguentz Dort are out, which puts more of the defensive load on Dyson Daniels, Kingston Flemings and Jalen Johnson. The Hawks are one win from their first Cup final after losing in the 2024 semis."
+  },
+  "nba_401937080": {
+   "at": "2026-12-08T17:15:00Z",
+   "game": "SA @ MEM",
+   "items": [
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals",
+     "team": "MEM",
+     "text": "Ty Jerome (hamstring) and Cedric Coward (calf) questionable but both played Saturday; Cameron Boozer (ankle) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals",
+     "team": "MEM",
+     "text": "Jerami Grant (missed 8 games) and Scotty Pippen Jr. (out since October) upgraded to questionable, game-time calls.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals",
+     "team": "SA",
+     "text": "Tobias Harris (left calf strain) and Jayden Quaintance (knee surgery) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals",
+     "team": "",
+     "text": "NBA Cup semifinal: the winner advances to the Cup final.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Spurs vs. Grizzlies injury report: Ty Jerome among 4 key Memphis players questionable for NBA Cup Semifinals",
+     "u": "https://clutchpoints.com/nba/nba-stories/spurs-vs-grizzlies-injury-report-ty-jerome-among-4-key-memphis-players-questionable-nba-cup-semifinals"
+    }
+   ],
+   "summary": "The other NBA Cup semifinal puts 19-5 San Antonio, behind Victor Wembanyama, in Memphis. The Spurs are without Tobias Harris (calf). Memphis has lost three of four and lists Ty Jerome and Cedric Coward as questionable, though both played Saturday. Jerami Grant and Scotty Pippen Jr. are game-time decisions after long absences; Cameron Boozer is out."
   },
   "nba_401937096": {
    "at": "2026-12-06T17:06:32Z",
@@ -3392,8 +3146,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-08T00:06:00Z",
-  "games": 5,
-  "note": "Evening run: DAL @ SEA inactives, MIN @ NE first look, three Monday NBA games."
+  "at": "2026-12-08T17:16:00Z",
+  "games": 2,
+  "note": "Midday run: two NBA Cup semifinals (BOS @ ATL, SA @ MEM); MIN @ NE not yet due."
  }
 }
