@@ -2310,88 +2310,127 @@
    ],
    "summary": "Sacramento visit Denver without Zach LaVine, who has missed four games with knee pain, and Ben Simmons. Denver are nearly whole, missing only Spencer Jones (thumb sprain)."
   },
-  "nfl_2026_12_CAR_TB": {
-   "at": "2026-12-01T00:05:23Z",
-   "game": "CAR @ TB",
+  "nba_401937104": {
+   "at": "2026-12-08T00:05:00Z",
+   "game": "CHA @ TOR",
    "items": [
     {
-     "at": "2026-11-27T12:00:00Z",
+     "at": "2026-12-07T12:00:00Z",
      "impact": 0,
-     "src": "https://clutchpoints.com/nfl/carolina-panthers/panthers-week-12-injury-report-vs-buccaneers-tetairoa-mcmillan-injury-changes-pivotal-nfc-south-clash",
-     "team": "",
-     "text": "Both quarterbacks, Bryce Young (foot) and Baker Mayfield (foot/thumb), were full participants.",
+     "src": "https://hoopsnightly.com/games/2026-12-07-cha-at-tor",
+     "team": "TOR",
+     "text": "Kawhi Leonard (left knee) and RJ Barrett (right hamstring) are out; Trayce Jackson-Davis (ankle) is also out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://hoopsnightly.com/games/2026-12-07-cha-at-tor",
+     "team": "CHA",
+     "text": "Kon Knueppel (left hamstring) is out; Coby White (back) is day-to-day.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Hornets and Raptors meet in Toronto with both teams short-handed",
+     "u": "https://hoopsnightly.com/games/2026-12-07-cha-at-tor"
+    }
+   ],
+   "summary": "Both teams arrive short-handed in Toronto. The Raptors are without Kawhi Leonard, RJ Barrett and Trayce Jackson-Davis, leaning on Scottie Barnes and Immanuel Quickley. Charlotte miss rookie Kon Knueppel with a hamstring injury, while Coby White is day-to-day with a back issue."
+  },
+  "nba_401937105": {
+   "at": "2026-12-08T00:05:00Z",
+   "game": "BKN @ CHI",
+   "items": [
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/josh-giddey-hamstring-downgraded-to-out-monday",
+     "team": "CHI",
+     "text": "Josh Giddey (hamstring) was downgraded to out; Norman Powell (hamstring) is doubtful and Caleb Wilson (hand) is out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/articles/nets-bulls-game-preview-watch-150829800.html",
+     "team": "BKN",
+     "text": "Ben Saraf and Drake Powell are listed out on G League assignment; neither adds much to Brooklyn's margin.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-11-30T12:00:00Z",
+     "at": "2026-12-07T12:00:00Z",
      "impact": 0,
-     "src": "https://www.panthers.com/news/week-12-inactives-at-tampa-bay-two-defensive-starters-out-against-bucs",
-     "team": "CAR",
-     "text": "Inactive: LBs Bobby Okereke and Pat Jones II, CB Marco Wilson, C Sam Hecht; OLB Thomas Incoom activated from IR.",
+     "src": "https://sports.yahoo.com/nba/articles/nets-bulls-game-preview-watch-150829800.html",
+     "team": "BKN",
+     "text": "Nolan Traore (hamstring) and Mo Wagner (knee management) are out; Egor Demin (back) is probable.",
      "total": 0,
      "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.buccaneers.com/news/bucs-panthers-inactives-sirvocea-dennis-ruled-out-monday-night",
-     "team": "TB",
-     "text": "Inactive: S Antoine Winfield Jr., LB SirVocea Dennis (back); CB Benjamin Morrison on IR; WR Jalen McMillan still on IR.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.tampabay.com/sports/bucs/2026/11/30/buccaneers-carolina-panthers-baker-mayfield-todd-bowles-dave-canales-nfc-south/",
-     "team": "TB",
-     "text": "Tampa Bay Times calls it do-or-die: a win puts the Bucs back in the NFC South race; Mayfield is 5-12 in his last 17 starts.",
-     "total": 0,
-     "type": "motivation"
-    },
-    {
-     "at": "2026-11-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.buccaneers.com/news/bucs-panthers-inactives-sirvocea-dennis-ruled-out-monday-night",
-     "team": "TB",
-     "text": "LB Christian Rozeboom activated from injured reserve; active as the third linebacker.",
-     "total": 0,
-     "type": "return"
     }
    ],
-   "lg": "nfl",
+   "lg": "nba",
    "sources": [
     {
-     "t": "Panthers Week 12 injury report vs. Buccaneers",
-     "u": "https://clutchpoints.com/nfl/carolina-panthers/panthers-week-12-injury-report-vs-buccaneers-tetairoa-mcmillan-injury-changes-pivotal-nfc-south-clash"
+     "t": "Nets at Bulls game preview: How to watch, injuries, starting lineups",
+     "u": "https://sports.yahoo.com/nba/articles/nets-bulls-game-preview-watch-150829800.html"
     },
     {
-     "t": "Buccaneers-Panthers injury report, Nov. 26",
-     "u": "https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-26-week-12"
-    },
-    {
-     "t": "Panthers news: Tetairoa McMillan gets injury update for Buccaneers matchup",
-     "u": "https://clutchpoints.com/nfl/carolina-panthers/panthers-news-tetairoa-mcmillan-gets-injury-update-for-buccaneers-matchup"
-    },
-    {
-     "t": "Buccaneers Week 12 injury report: Three defensive backs ruled out",
-     "u": "https://sports.yahoo.com/nfl/articles/buccaneers-week-12-injury-report-203058497.html"
-    },
-    {
-     "t": "It's do-or-die time for the Bucs Monday night against Panthers",
-     "u": "https://www.tampabay.com/sports/bucs/2026/11/30/buccaneers-carolina-panthers-baker-mayfield-todd-bowles-dave-canales-nfc-south/"
-    },
-    {
-     "t": "Week 12 inactives at Tampa Bay: Two defensive starters out against Bucs (Panthers.com)",
-     "u": "https://www.panthers.com/news/week-12-inactives-at-tampa-bay-two-defensive-starters-out-against-bucs"
-    },
-    {
-     "t": "Bucs-Panthers inactives: SirVocea Dennis ruled out (Buccaneers.com)",
-     "u": "https://www.buccaneers.com/news/bucs-panthers-inactives-sirvocea-dennis-ruled-out-monday-night"
+     "t": "Josh Giddey (hamstring) downgraded to out Monday",
+     "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/josh-giddey-hamstring-downgraded-to-out-monday"
     }
    ],
-   "summary": "Carolina visits Tampa Bay on Monday night in an NFC South game the Tampa Bay Times calls do-or-die for the Bucs. Bryce Young and Baker Mayfield both start. Carolina is without LBs Bobby Okereke and Pat Jones II; Tampa Bay has S Antoine Winfield Jr. and LB SirVocea Dennis inactive but gets LB Christian Rozeboom back from IR."
+   "summary": "Chicago host Brooklyn without Josh Giddey, downgraded to out with a hamstring issue, and with Norman Powell doubtful and Caleb Wilson out. Brooklyn miss Nolan Traore and Mo Wagner and sent Ben Saraf and Drake Powell to the G League, leaving Michael Porter Jr. and Julius Randle to carry the load."
+  },
+  "nba_401937106": {
+   "at": "2026-12-08T00:05:00Z",
+   "game": "GS @ NO",
+   "items": [
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nba/golden-state-warriors/restriction-plan-steph-curry-pelicans-revealed/",
+     "team": "GS",
+     "text": "Curry (right oblique tear) is questionable; Kerr says he'd be capped around 30 minutes, above the site's estimate for him.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nba.com/pelicans/news/pelicans-vs-warriors-injury-report-game-preview-12-7-2026",
+     "team": "GS",
+     "text": "Out: Jimmy Butler III (ACL), Moses Moody (patellar tendon), Gary Payton II (knee); Kristaps Porzingis is not with the team.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nba.com/pelicans/news/pelicans-vs-warriors-injury-report-game-preview-12-7-2026",
+     "team": "NO",
+     "text": "Bennedict Mathurin (plantar fasciitis) and Karlo Matkovic (Achilles soreness) are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Pelicans vs. Warriors: Injury Report, Game Preview 12/7/2026",
+     "u": "https://www.nba.com/pelicans/news/pelicans-vs-warriors-injury-report-game-preview-12-7-2026"
+    },
+    {
+     "t": "Warriors' Restriction Plan For Steph Curry vs Pelicans Revealed",
+     "u": "https://heavy.com/sports/nba/golden-state-warriors/restriction-plan-steph-curry-pelicans-revealed/"
+    }
+   ],
+   "summary": "Stephen Curry is questionable but on track to return from a month-long oblique tear, with Steve Kerr capping him around 30 minutes if he plays. Golden State remain without Jimmy Butler, Moses Moody, Gary Payton II and Kristaps Porzingis. New Orleans, who won the first meeting 115-94, miss Bennedict Mathurin and Karlo Matkovic."
   },
   "nfl_2026_13_BUF_NE": {
    "at": "2026-12-06T17:06:32Z",
@@ -2554,7 +2593,7 @@
    "summary": "Tee Higgins was a surprise inactive for Cincinnati with his hamstring, while Joe Burrow, questionable with his ankle, was expected to play. LB Demetrius Knight Jr. is out. Shedeur Sanders starts for Cleveland with Deshaun Watson out for the season; the Browns ruled out DE Derek Barnett and WR Malachi Corley."
   },
   "nfl_2026_13_DAL_SEA": {
-   "at": "2026-12-07T00:03:47Z",
+   "at": "2026-12-08T00:05:00Z",
    "game": "DAL @ SEA",
    "items": [
     {
@@ -2565,15 +2604,6 @@
      "text": "Mike Macdonald says Sam Darnold stays the starter; backup Drew Lock (elbow) went on IR and Nick Mullens was signed.",
      "total": 0,
      "type": "other"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/cowboys-suffer-season-ending-injury-174112033.html",
-     "team": "DAL",
-     "text": "Guard T.J. Bass is likely out for the regular season after knee surgery; right guard Tyler Booker (high ankle) is still recovering.",
-     "total": 0,
-     "type": "loss"
     },
     {
      "at": "2026-12-02T12:00:00Z",
@@ -2594,35 +2624,39 @@
      "type": "return"
     },
     {
-     "at": "2026-12-05T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-inactives-no-surprises-for-cowboys-seahawks",
      "team": "DAL",
-     "text": "Out: G T.J. Bass, TE Jake Ferguson, WRs KaVontae Turpin and Jonathan Mingo, DT L.T. Overton. RG Tyler Booker questionable.",
+     "text": "OLB Malachi Lawrence was activated from injured reserve Monday after missing four games with an ankle injury and is active.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-08T00:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-inactives-no-surprises-for-cowboys-seahawks",
+     "team": "DAL",
+     "text": "Inactive: TE Jake Ferguson, WRs KaVontae Turpin and Jonathan Mingo. RG Tyler Booker is active after missing two games.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-05T12:00:00Z",
+     "at": "2026-12-08T00:00:00Z",
      "impact": 0,
-     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+     "src": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-inactives-no-surprises-for-cowboys-seahawks",
      "team": "SEA",
-     "text": "WR Cooper Kupp (hip) was limited Saturday after missing Friday's practice; he carries no game status.",
+     "text": "Inactive: RT Abe Lucas, RG Anthony Bradford, DE Jarran Reed, RB Jadarian Price. Nick Mullens is the emergency third QB.",
      "total": 0,
      "type": "injury"
-    },
-    {
-     "at": "2026-12-05T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
-     "team": "SEA",
-     "text": "Out: G Anthony Bradford (needs knee surgery, done for the season), T Abraham Lucas, DT Jarran Reed, RB Jadarian Price (season-ending).",
-     "total": 0,
-     "type": "loss"
     }
    ],
    "lg": "nfl",
    "sources": [
+    {
+     "t": "Monday Night Football inactives: No surprises for Cowboys, Seahawks",
+     "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-inactives-no-surprises-for-cowboys-seahawks"
+    },
     {
      "t": "Week 13 Injury Report: Seahawks vs. Cowboys",
      "u": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
@@ -2638,21 +2672,9 @@
     {
      "t": "Seahawks' Thursday injury report raises offensive line concerns",
      "u": "https://nfcwest.co/article/post-seahawks-thursday-injury-report-raises-offensive-line-concerns"
-    },
-    {
-     "t": "Seahawks Get Concerning Cooper Kupp Injury Update Before Cowboys Game",
-     "u": "https://heavy.com/sports/nfl/seattle-seahawks/cooper-kupp-injury-cowboys/"
-    },
-    {
-     "t": "Cowboys injury report: Booker possibly returning vs. Seattle; Turpin out with toe issue",
-     "u": "https://sports.yahoo.com/nfl/articles/cowboys-injury-report-booker-possibly-221457483.html"
-    },
-    {
-     "t": "Week 13 NFL injury news, live updates",
-     "u": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html"
     }
    ],
-   "summary": "Both teams try to bounce back on Monday night. Seattle stays with Sam Darnold and expects LG Quenton Nelson back after three missed games, but lost guard Anthony Bradford for the season and T Abraham Lucas is out again. Dallas are without guard T.J. Bass and TE Jake Ferguson, with RG Tyler Booker questionable."
+   "summary": "Both teams try to bounce back on Monday night. Seattle stays with Sam Darnold and gets LG Quenton Nelson back after three missed games, but are without RT Abe Lucas, RG Anthony Bradford and DE Jarran Reed. Dallas activated OLB Malachi Lawrence from IR and RG Tyler Booker is active, while TE Jake Ferguson and WR KaVontae Turpin sit."
   },
   "nfl_2026_13_DET_ATL": {
    "at": "2026-12-06T17:06:32Z",
@@ -3322,11 +3344,56 @@
     }
    ],
    "summary": "Washington arrive on a three-game winning run and activated WR Dyami Brown from injured reserve, though WRs Antonio Williams and Luke McCaffrey and CB Amik Robertson are out. Tennessee activated starting G Fernando Carmona, out since September, and put WR Chimere Dike on IR ahead of season-ending shoulder surgery; three offensive linemen are out."
+  },
+  "nfl_2026_14_MIN_NE": {
+   "at": "2026-12-08T00:05:00Z",
+   "game": "MIN @ NE",
+   "items": [
+    {
+     "at": "2026-11-20T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
+     "team": "NE",
+     "text": "Drake Maye (fractured right fibula, Nov. 15) could miss the rest of the regular season; Tommy DeVito starts, rookie Behren Morton backs up.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/",
+     "team": "MIN",
+     "text": "Estimated Monday report: EDGE Andrew Van Ginkel (shoulder) and CB Isaiah Rodgers (quad) did not practise.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-07T12:00:00Z",
+     "impact": 0,
+     "src": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/",
+     "team": "MIN",
+     "text": "LB Blake Cashman (back) improved to limited; LT Christian Darrisaw, LG Joe Huber and WR Jordan Addison were also limited.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Vikings Injury Report: Monday brings improved news for one starter",
+     "u": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/"
+    },
+    {
+     "t": "Drake Maye Injury Update: Big News for Vikings vs. Patriots",
+     "u": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/"
+    }
+   ],
+   "summary": "Kirk Cousins and Minnesota visit New England on a short week for Thursday night. The Patriots keep going with Tommy DeVito while Drake Maye recovers from a fractured fibula. Minnesota's estimated Monday report had LB Blake Cashman improving to limited, but EDGE Andrew Van Ginkel and CB Isaiah Rodgers did not practise."
   }
  },
  "meta": {
-  "at": "2026-12-07T00:04:30Z",
-  "games": 2,
-  "note": "Evening run: HOU @ PIT inactives and DAL @ SEA final injury report."
+  "at": "2026-12-08T00:06:00Z",
+  "games": 5,
+  "note": "Evening run: DAL @ SEA inactives, MIN @ NE first look, three Monday NBA games."
  }
 }
