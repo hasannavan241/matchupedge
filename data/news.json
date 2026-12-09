@@ -3100,33 +3100,42 @@
    "summary": "Washington arrive on a three-game winning run and activated WR Dyami Brown from injured reserve, though WRs Antonio Williams and Luke McCaffrey and CB Amik Robertson are out. Tennessee activated starting G Fernando Carmona, out since September, and put WR Chimere Dike on IR ahead of season-ending shoulder surgery; three offensive linemen are out."
   },
   "nfl_2026_14_MIN_NE": {
-   "at": "2026-12-08T00:05:00Z",
+   "at": "2026-12-09T00:10:00Z",
    "game": "MIN @ NE",
    "items": [
     {
-     "at": "2026-11-20T12:00:00Z",
+     "at": "2026-12-08T12:00:00Z",
      "impact": 0,
-     "src": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
+     "src": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
      "team": "NE",
-     "text": "Drake Maye (fractured right fibula, Nov. 15) could miss the rest of the regular season; Tommy DeVito starts, rookie Behren Morton backs up.",
+     "text": "Drake Maye (fractured right fibula) did not practise again; Tommy DeVito (chest, full Tuesday) starts at quarterback.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-07T12:00:00Z",
+     "at": "2026-12-08T12:00:00Z",
      "impact": 0,
-     "src": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/",
+     "src": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
      "team": "MIN",
-     "text": "Estimated Monday report: EDGE Andrew Van Ginkel (shoulder) and CB Isaiah Rodgers (quad) did not practise.",
+     "text": "EDGE Andrew Van Ginkel (shoulder), CB Isaiah Rodgers (thigh) and WR Myles Price (groin) did not practise Tuesday.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-07T12:00:00Z",
+     "at": "2026-12-08T12:00:00Z",
      "impact": 0,
-     "src": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/",
+     "src": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
      "team": "MIN",
-     "text": "LB Blake Cashman (back) improved to limited; LT Christian Darrisaw, LG Joe Huber and WR Jordan Addison were also limited.",
+     "text": "LB Blake Cashman (back) limited; LT Christian Darrisaw, LG Joe Huber and WR Jordan Addison were full participants Tuesday.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+     "team": "NE",
+     "text": "DT Christian Barmore, CB Carlton Davis III, WR DeMario Douglas and RT Morgan Moses were limited Tuesday.",
      "total": 0,
      "type": "injury"
     }
@@ -3134,20 +3143,24 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Vikings Injury Report: Monday brings improved news for one starter",
-     "u": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/"
+     "t": "Week 14 Injury Report: Patriots vs. Vikings",
+     "u": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"
+    },
+    {
+     "t": "Vikings list three players as out for Thursday's game against Patriots",
+     "u": "https://sportsnewsreport.com/stories/vikings-list-three-players-as-out-for-thursdays-game-against-patriots-mxdwz82c-x6hf"
     },
     {
      "t": "Drake Maye Injury Update: Big News for Vikings vs. Patriots",
      "u": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/"
     }
    ],
-   "summary": "Kirk Cousins and Minnesota visit New England on a short week for Thursday night. The Patriots keep going with Tommy DeVito while Drake Maye recovers from a fractured fibula. Minnesota's estimated Monday report had LB Blake Cashman improving to limited, but EDGE Andrew Van Ginkel and CB Isaiah Rodgers did not practise."
+   "summary": "Kirk Cousins and Minnesota visit New England on a short week for Thursday night. The Patriots stay with Tommy DeVito, a full participant Tuesday, while Drake Maye recovers from a fractured fibula. Minnesota's EDGE Andrew Van Ginkel and CB Isaiah Rodgers again sat out Tuesday; Blake Cashman was limited, while Darrisaw, Huber and Addison were full."
   }
  },
  "meta": {
-  "at": "2026-12-08T17:16:00Z",
-  "games": 2,
-  "note": "Midday run: two NBA Cup semifinals (BOS @ ATL, SA @ MEM); MIN @ NE not yet due."
+  "at": "2026-12-09T00:12:00Z",
+  "games": 1,
+  "note": "Evening run: MIN @ NE refreshed with Tuesday practice report; SA @ MEM not yet due; no EPL within 72h."
  }
 }
