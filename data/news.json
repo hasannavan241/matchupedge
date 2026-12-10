@@ -1,5 +1,41 @@
 {
  "docs": {
+  "epl_401878741": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "Sunderland v Nottm Forest",
+   "items": [
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.vavel.com/en/football/2026/12/05/premier-league/1282234-oliver-glasner-set-to-make-two-enforced-changes-to-forest-spine-for-brighton-test.html",
+     "team": "Nottm Forest",
+     "text": "Liam Delap available again after serving a one-match ban against Brighton.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-05T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.vavel.com/en/football/2026/12/05/premier-league/1282234-oliver-glasner-set-to-make-two-enforced-changes-to-forest-spine-for-brighton-test.html",
+     "team": "Nottm Forest",
+     "text": "James McAtee out for about four weeks with a hamstring injury.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Oliver Glasner set to make two enforced changes to Forest spine for Brighton test",
+     "u": "https://www.vavel.com/en/football/2026/12/05/premier-league/1282234-oliver-glasner-set-to-make-two-enforced-changes-to-forest-spine-for-brighton-test.html"
+    },
+    {
+     "t": "Sunderland vs Nottingham Forest (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/premier-league/sunderland-vs-nottingham-forest_game_264435.html"
+    }
+   ],
+   "summary": "Sunderland come off a 1-0 derby win at Newcastle. Forest, held 0-0 by Brighton, get top scorer Liam Delap back from a one-match ban but remain without James McAtee, out for about four weeks with a hamstring injury."
+  },
   "epl_401878742": {
    "at": "2026-12-10T00:09:07Z",
    "game": "Man City v Chelsea",
@@ -126,6 +162,110 @@
     }
    ],
    "summary": "Newcastle travel to Ipswich short at right-back: Tino Livramento hurt his hamstring against Sunderland (not a serious tear, but likely out into January) and Amar Dedic is suspended, so 20-year-old Lewis Miley is expected to fill in. No Ipswich team news yet."
+  },
+  "epl_401878745": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "Brighton v Everton",
+   "items": [
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.uefa.com/uefaconferenceleague/clubs/2601105--brighton/matches/",
+     "team": "Brighton",
+     "text": "Host Monaco in the Conference League on Thursday, three days before Everton.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/dunk-mitoma-tzimas-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-monaco-and-everton-9488747",
+     "team": "Brighton",
+     "text": "Chema Andres suspended after his fifth booking.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/dunk-mitoma-tzimas-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-monaco-and-everton-9488747",
+     "team": "Brighton",
+     "text": "Matt O'Riley (ankle/foot), hurt against Craiova, likely to miss out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/dunk-mitoma-tzimas-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-monaco-and-everton-9488747",
+     "team": "Brighton",
+     "text": "Lewis Dunk (groin/hip) looks promising to return after missing three games.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-06T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/dunk-mitoma-tzimas-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-monaco-and-everton-9488747",
+     "team": "Brighton",
+     "text": "Kaoru Mitoma, Evan Ferguson and Malick Yalcouye still out, January targeted.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Dunk, Mitoma, Tzimas - Brighton injury list in full ahead of Monaco and Everton",
+     "u": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/dunk-mitoma-tzimas-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-monaco-and-everton-9488747"
+    },
+    {
+     "t": "Brighton matches - UEFA Conference League",
+     "u": "https://www.uefa.com/uefaconferenceleague/clubs/2601105--brighton/matches/"
+    }
+   ],
+   "summary": "Brighton host Monaco in the Conference League on Thursday, three days before Everton. Chema Andres is suspended and Matt O'Riley is likely out, but captain Lewis Dunk looks set to return after missing three games. Mitoma, Ferguson and Yalcouye are not expected back until January."
+  },
+  "epl_401878746": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "Arsenal v Bournemouth",
+   "items": [
+    {
+     "at": "2026-12-09T12:00:00Z",
+     "impact": -0.15,
+     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/",
+     "team": "Arsenal",
+     "text": "Bukayo Saka out with a thigh problem.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-09T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/",
+     "team": "Arsenal",
+     "text": "Martin Zubimendi out with a thigh problem.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-09T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/",
+     "team": "Bournemouth",
+     "text": "Juanlu Sanchez, Alex Toth and Julian Araujo injured.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Match preview: Arsenal vs Bournemouth 13-12-26 Premier League (Squawka)",
+     "u": "https://www.squawka.com/ca/news/premier-league/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/"
+    }
+   ],
+   "summary": "Arsenal have drawn four league games running and are without Bukayo Saka and Martin Zubimendi, both with thigh problems. Bournemouth arrive after a home defeat by Hull and a goalless draw with Brighton, missing Juanlu Sanchez, Alex Toth and Julian Araujo."
   },
   "epl_401878747": {
    "at": "2026-12-05T17:07:07Z",
@@ -293,6 +433,47 @@
     }
    ],
    "summary": "A west London derby with Fulham 16th, a point above the drop, but hard to beat under Alvaro Arbeloa: seven draws and no league defeat by more than a goal. Fulham are without Josh King (ankle, a month or more) and Oscar Bobb, and Hugo Larsson went off injured last weekend. No Brentford team news yet."
+  },
+  "epl_401879208": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "Coventry v Aston Villa",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-aston-villa-13-12-26-premier-league/",
+     "team": "Coventry",
+     "text": "Forwards Taiwo Awoniyi and Haji Wright out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-aston-villa-13-12-26-premier-league/",
+     "team": "Coventry",
+     "text": "Josh Eccles, Luke Woolfenden and Aurele Amenda out; Caleb Yirenkyi a doubt.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-aston-villa-13-12-26-premier-league/",
+     "team": "Aston Villa",
+     "text": "Amadou Onana and Tyrone Mings out; Matteo Ruggeri a doubt.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Match preview: Coventry City vs Aston Villa 13-12-26 Premier League (Squawka)",
+     "u": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-aston-villa-13-12-26-premier-league/"
+    }
+   ],
+   "summary": "Coventry are without forwards Taiwo Awoniyi and Haji Wright plus Josh Eccles, Luke Woolfenden and Aurele Amenda, with Caleb Yirenkyi a doubt. Villa, unbeaten in five league games but with four draws, miss Amadou Onana and Tyrone Mings; Matteo Ruggeri is a doubt."
   },
   "epl_401879209": {
    "at": "2026-12-05T17:07:07Z",
@@ -903,93 +1084,6 @@
    ],
    "summary": "An NBA Cup quarterfinal in Portland. The Blazers have ruled out Damian Lillard (calf) and are without Shaedon Sharpe and Vit Krejci. Memphis are short too: Jerami Grant, Cameron Boozer, Scotty Pippen Jr., GG Jackson and Richie Saunders are all out."
   },
-  "nba_401910086": {
-   "at": "2026-12-03T17:12:00Z",
-   "game": "WSH @ MIA",
-   "items": [
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://www.espn.com/nba/preview/_/gameId/401910086",
-     "team": "WSH",
-     "text": "Justin Champagnie and Jamir Watkins are out; Felix Okpara is suspended.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Wizards vs. Heat preview - ESPN",
-     "u": "https://www.espn.com/nba/preview/_/gameId/401910086"
-    }
-   ],
-   "summary": "Miami (13-7) has won three straight and shares the Southeast lead; Washington (7-14) has lost three in a row. Giannis Antetokounmpo and Bam Adebayo carry the Heat, while Anthony Davis and Trae Young lead a young Wizards side without Justin Champagnie and Jamir Watkins."
-  },
-  "nba_401910087": {
-   "at": "2026-12-03T17:12:00Z",
-   "game": "CLE @ CHI",
-   "items": [
-    {
-     "at": "2026-12-03T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.com/nba/preview/_/gameId/401910087",
-     "team": "CLE",
-     "text": "James Harden (illness) is now listed out, joining Evan Mobley (toe) on the sideline.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-03T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.com/nba/preview/_/gameId/401910087",
-     "team": "CHI",
-     "text": "Norman Powell (hamstring), Caleb Wilson (hand) and Leonard Miller (hamstring) are out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Cavaliers vs. Bulls preview - ESPN",
-     "u": "https://www.espn.com/nba/preview/_/gameId/401910087"
-    }
-   ],
-   "summary": "Chicago (8-12) brings a four-game win streak; Cleveland (9-12) has lost four straight and is 2-7 on the road. The Cavaliers are without Evan Mobley and now list James Harden out with an illness, leaving Donovan Mitchell to carry the load. The Bulls are missing Norman Powell and Caleb Wilson."
-  },
-  "nba_401910089": {
-   "at": "2026-12-03T17:12:00Z",
-   "game": "UTAH @ POR",
-   "items": [
-    {
-     "at": "2026-12-03T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.com/nba/preview/_/gameId/401910089",
-     "team": "UTAH",
-     "text": "Lauri Markkanen (wrist) and Jaren Jackson Jr. (knee) are out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-03T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.com/nba/preview/_/gameId/401910089",
-     "team": "POR",
-     "text": "Damian Lillard (calf), Shaedon Sharpe (meniscus) and Robert Williams III (illness) are out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "Jazz vs. Trail Blazers preview - ESPN",
-     "u": "https://www.espn.com/nba/preview/_/gameId/401910089"
-    }
-   ],
-   "summary": "Portland (14-7) hosts Utah (5-17), which has won two straight but is 3-14 against winning teams. Both sides are short-handed: the Jazz are without Lauri Markkanen and Jaren Jackson Jr., the Blazers without Damian Lillard, Shaedon Sharpe and Robert Williams III. Deni Avdija leads Portland; Keyonte George leads Utah."
-  },
   "nba_401937079": {
    "at": "2026-12-08T17:15:00Z",
    "game": "BOS @ ATL",
@@ -1447,6 +1541,552 @@
     }
    ],
    "summary": "Stephen Curry is questionable but on track to return from a month-long oblique tear, with Steve Kerr capping him around 30 minutes if he plays. Golden State remain without Jimmy Butler, Moses Moody, Gary Payton II and Kristaps Porzingis. New Orleans, who won the first meeting 115-94, miss Bennedict Mathurin and Karlo Matkovic."
+  },
+  "nba_401937107": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "NY @ CHA",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "NY",
+     "text": "OG Anunoby doubtful (right hamstring tightness).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "NY",
+     "text": "Jordan Clarkson out (right plantar fasciitis).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "CHA",
+     "text": "Kon Knueppel out (left hamstring strain).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "New York visit Charlotte with Jalen Brunson and Karl-Anthony Towns off the injury report. OG Anunoby is doubtful with hamstring tightness and Jordan Clarkson is out. Charlotte are without rookie Kon Knueppel (hamstring), with Brandon Miller and Coby White available."
+  },
+  "nba_401937108": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "CHI @ ORL",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "ORL",
+     "text": "Paolo Banchero out (right high ankle sprain).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "ORL",
+     "text": "Jonathan Isaac (knee management), Noah Penda (hamstring) and Izaiyah Nelson out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "CHI",
+     "text": "Josh Giddey probable (right hamstring tightness); Caleb Wilson out (hand fracture).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Orlando play again without Paolo Banchero (right high ankle sprain), Jonathan Isaac and Noah Penda. Chicago's Josh Giddey is probable through hamstring soreness; rookie Caleb Wilson is out with a fractured hand."
+  },
+  "nba_401937109": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "IND @ WSH",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0.7,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "IND",
+     "text": "Johnny Furphy out, still in return-to-competition reconditioning.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "IND",
+     "text": "Ben Sheppard (meniscus surgery) and Quenton Jackson (foot fracture) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "WSH",
+     "text": "Justin Champagnie (foot surgery), Jamir Watkins (ACL) and Tristan Vukcevic (hip) out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Indiana have Tyrese Haliburton and Pascal Siakam off the report but are without Ben Sheppard, Quenton Jackson and Johnny Furphy, who is still reconditioning. Washington have Anthony Davis and Trae Young; Justin Champagnie, Jamir Watkins and Tristan Vukcevic are out."
+  },
+  "nba_401937110": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "NO @ BKN",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "NO",
+     "text": "Bennedict Mathurin questionable (left plantar fasciitis).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "BKN",
+     "text": "Nolan Traore (hamstring) and Moritz Wagner (knee management) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "BKN",
+     "text": "Ben Saraf and Drake Powell out on G League assignment.",
+     "total": 0,
+     "type": "other"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Zion Williamson is off New Orleans' report; Bennedict Mathurin is questionable with plantar fasciitis. Brooklyn are without Nolan Traore and Moritz Wagner, and send Ben Saraf and Drake Powell to the G League."
+  },
+  "nba_401937111": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "CLE @ MIA",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "CLE",
+     "text": "Evan Mobley probable (left great toe sprain), expected to play.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "MIA",
+     "text": "Giannis Antetokounmpo questionable (left toe soreness).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "MIA",
+     "text": "Klay Thompson questionable (left ankle sprain).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "CLE",
+     "text": "Craig Porter Jr. (illness) and Nae'Qwan Tomlin (back) out; Meleek Thomas questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Cleveland expect Evan Mobley back: he is probable with a toe sprain. Miami list Giannis Antetokounmpo (toe soreness) and Klay Thompson (ankle) as questionable, so the Heat's biggest piece is a game-time call."
+  },
+  "nba_401937112": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "TOR @ MIL",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "TOR",
+     "text": "Kawhi Leonard listed out (G League assignment).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "TOR",
+     "text": "RJ Barrett questionable (return-to-competition reconditioning).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "MIL",
+     "text": "Myles Turner out (right MCL sprain).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Toronto are again without Kawhi Leonard and Trayce Jackson-Davis; RJ Barrett is questionable as he reconditions. Scottie Barnes is off the report. Milwaukee miss Myles Turner (MCL sprain)."
+  },
+  "nba_401937113": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "OKC @ PHX",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "OKC",
+     "text": "Chet Holmgren (knee) and Jalen Williams (ankle surgery) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "OKC",
+     "text": "Cason Wallace, Thomas Sorber and Jaylin Williams (back spasms) also out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "PHX",
+     "text": "Mark Williams out (left shoulder surgery).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Shai Gilgeous-Alexander is off Oklahoma City's report, but Chet Holmgren, Jalen Williams, Cason Wallace, Thomas Sorber and Jaylin Williams are all out. Phoenix have Devin Booker and miss Mark Williams (shoulder surgery)."
+  },
+  "nba_401937114": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "DEN @ GS",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "GS",
+     "text": "Jimmy Butler III out (right ACL repair).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "GS",
+     "text": "Kristaps Porzingis out, not with the team; Moses Moody out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "GS",
+     "text": "Gary Payton II questionable (left knee swelling).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "DEN",
+     "text": "Spencer Jones out (left thumb sprain).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Denver arrive nearly whole, with only Spencer Jones out. Stephen Curry is off Golden State's report, but Jimmy Butler (ACL), Moses Moody and Kristaps Porzingis (not with team) are out and Gary Payton II is questionable."
+  },
+  "nba_401937115": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "UTAH @ LAL",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "LAL",
+     "text": "Luka Doncic out (right calf contusion).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/articles/big-surprise-jazz-lakers-injury-062953839.html",
+     "team": "UTAH",
+     "text": "Lauri Markkanen questionable (hand fracture) but reported very likely to play.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "UTAH",
+     "text": "Jaren Jackson Jr. (MCL tear), Josh Green and Svi Mykhailiuk out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    },
+    {
+     "t": "Big surprise on the Jazz and Lakers injury reports",
+     "u": "https://sports.yahoo.com/nba/articles/big-surprise-jazz-lakers-injury-062953839.html"
+    }
+   ],
+   "summary": "The Lakers are without Luka Doncic (calf contusion). Utah's Lauri Markkanen is questionable with a hand fracture but very likely to play, while Jaren Jackson Jr. (MCL), Josh Green and Svi Mykhailiuk stay out."
+  },
+  "nba_401937116": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "MIN @ SAC",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "MIN",
+     "text": "Anthony Edwards (knee arthroscopy) and LaMelo Ball (ankle) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "MIN",
+     "text": "Joan Beringer and Terrence Shannon Jr. questionable (knee).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "SAC",
+     "text": "Zach LaVine out (right knee pain).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Minnesota are without Anthony Edwards (knee arthroscopy), LaMelo Ball, Donte DiVincenzo and Jaylen Clark, with Joan Beringer and Terrence Shannon Jr. questionable. Sacramento miss Zach LaVine and Ben Simmons."
+  },
+  "nba_401937117": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "HOU @ LAC",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "HOU",
+     "text": "No Rockets players on the injury report.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "LAC",
+     "text": "Bradley Beal (knee management) and Jordan Miller (rotator cuff) out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Houston list nobody on their injury report. The Clippers are without Bradley Beal (knee management) and Jordan Miller, with Yanic Konan Niederhauser questionable; Brandon Ingram is off the report."
+  },
+  "nba_401938680": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "DET @ PHI",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "DET",
+     "text": "Cade Cunningham out (right knee tendinopathy).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "DET",
+     "text": "Jalen Duren (hamstring, ankle) and Paul Reed (ankle) out, leaving Detroit thin up front.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "PHI",
+     "text": "Jaylen Brown out (left hamstring management); Dean Wade and Ariel Hukporti also out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Detroit arrive badly short: Cade Cunningham (knee tendinopathy), Jalen Duren, Paul Reed, Javonte Green and Taurean Prince are all out. Philadelphia rest Jaylen Brown (hamstring management) but Joel Embiid, LeBron James and Tyrese Maxey are all off the report."
+  },
+  "nba_401938765": {
+   "at": "2026-12-10T17:05:38Z",
+   "game": "POR @ DAL",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "POR",
+     "text": "Damian Lillard (calf management), Jrue Holiday (shoulder) and Shaedon Sharpe (meniscus) out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "POR",
+     "text": "Yang Hansen out on G League assignment.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10",
+     "team": "DAL",
+     "text": "P.J. Washington (illness) and Walter Clayton Jr. (knee) questionable; Dereck Lively II out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: Doncic, Giannis listed on Thursday, December 10",
+     "u": "https://www.talkbasket.net/233206-nba-injury-report-doncic-giannis-listed-on-thursday-december-10"
+    }
+   ],
+   "summary": "Portland are depleted: Damian Lillard (calf management), Jrue Holiday, Shaedon Sharpe and Vit Krejci are out, leaving Deni Avdija and Ja Morant to carry it. Dallas have Cooper Flagg and Kyrie Irving; P.J. Washington is questionable with illness."
   },
   "nfl_2026_13_BUF_NE": {
    "at": "2026-12-06T17:06:32Z",
@@ -2780,7 +3420,7 @@
    "summary": "Sean McVay says Matthew Stafford's shoulder is fine and needed no tests. The Rams remain without Puka Nacua and Davante Adams; Myles Garrett (hamstring) and Kyren Williams (toe) sat Wednesday, though Garrett is expected to play. San Francisco held out Deebo Samuel, Mike Evans and G Dominick Puni."
   },
   "nfl_2026_14_MIN_NE": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-10T17:05:38Z",
    "game": "MIN @ NE",
    "items": [
     {
@@ -2811,13 +3451,13 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.patriots.com/team/injury-report/",
+     "src": "https://www.patriots.com/news/3-to-watch-patriots-look-to-stay-hot-on-thursday-night-football",
      "team": "NE",
-     "text": "DT Christian Barmore, CB Carlton Davis III and RT Morgan Moses upgraded to full practice Wednesday; no game status.",
+     "text": "DT Christian Barmore and CB Carlton Davis III expected back after full practices.",
      "total": 0,
-     "type": "injury"
+     "type": "return"
     }
    ],
    "lg": "nfl",
@@ -2833,9 +3473,13 @@
     {
      "t": "Vikings at Patriots Injury Report, Week 14",
      "u": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"
+    },
+    {
+     "t": "3 to watch: Patriots look to stay hot on Thursday Night Football",
+     "u": "https://www.patriots.com/news/3-to-watch-patriots-look-to-stay-hot-on-thursday-night-football"
     }
    ],
-   "summary": "Kirk Cousins and Minnesota visit New England for Thursday night. Drake Maye (fibula) is out, so Tommy DeVito starts again. Minnesota ruled out EDGE Andrew Van Ginkel (season-ending shoulder surgery), CB Isaiah Rodgers and WR Myles Price; Blake Cashman is questionable after a full Wednesday. Every limited Patriot practised fully Wednesday."
+   "summary": "Kirk Cousins (3-1 since his return) and the 9-3 Vikings visit New England on Thursday night. Drake Maye (fibula) is out, so Tommy DeVito starts. Minnesota ruled out Andrew Van Ginkel, Isaiah Rodgers and Myles Price; Blake Cashman is questionable. The Patriots, on a two-game win streak, expect Christian Barmore and Carlton Davis III back."
   },
   "nfl_2026_14_NO_CAR": {
    "at": "2026-12-10T00:09:07Z",
@@ -3023,8 +3667,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-10T00:10:00Z",
+  "at": "2026-12-10T17:05:38Z",
   "games": 18,
-  "note": "Evening run: 14 NFL Week 14 games (Wednesday reports) and 4 Saturday EPL matches; no NBA game within 16h."
+  "note": "MIN@NE refreshed, Thursday's 13 NBA games and 4 Sunday EPL matches."
  }
 }
