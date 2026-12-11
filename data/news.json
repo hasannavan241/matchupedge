@@ -104,7 +104,7 @@
    "summary": "Enzo Maresca's City, with two wins in 11 in all competitions, host Xabi Alonso's Chelsea four days after losing 2-1 at Barcelona. Mateo Kovacic is a doubt. Chelsea have won two straight league games and had no midweek match; Emmanuel Emegha has filled in for the absent Joao Pedro, and Reece James remains out."
   },
   "epl_401878743": {
-   "at": "2026-12-11T00:07:37Z",
+   "at": "2026-12-11T17:04:03Z",
    "game": "Liverpool v Leeds",
    "items": [
     {
@@ -151,6 +151,15 @@
      "text": "Noah Okafor a doubt with a calf knock; Farke does not expect a major injury.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-12-08T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-andoni-iraola-ryan-gravenberch-cody-gakpo-champions-league-porto-9493702",
+     "team": "Liverpool",
+     "text": "Cody Gakpo (muscle) back in training this week after missing the Chelsea defeat; Gravenberch still not training.",
+     "total": 0,
+     "type": "return"
     }
    ],
    "lg": "epl",
@@ -162,12 +171,16 @@
     {
      "t": "Liverpool 1-2 Porto match report",
      "u": "https://www.espn.co.uk/football/report/_/gameId/401915369"
+    },
+    {
+     "t": "Andoni Iraola fitness update on star pair ahead of Leeds United visit to Liverpool",
+     "u": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-andoni-iraola-ryan-gravenberch-cody-gakpo-champions-league-porto-9493702"
     }
    ],
    "summary": "Liverpool host in-form Leeds three days after a Champions League home defeat to Porto, and short in midfield: Alexis Mac Allister and Bradley Barcola are suspended and Ryan Gravenberch is out. Virgil van Dijk (knee swelling) is a doubt. Leeds, with four wins in five, may be without Noah Okafor (calf)."
   },
   "epl_401878744": {
-   "at": "2026-12-11T00:07:37Z",
+   "at": "2026-12-11T17:04:03Z",
    "game": "Ipswich v Newcastle",
    "items": [
     {
@@ -438,7 +451,7 @@
    "summary": "A Tyne-Wear derby at St James' Park. Matthias Jaissle's Newcastle will decide late on Joelinton. Sunderland, who lost at Liverpool on Wednesday, are badly stretched: Granit Xhaka, Enzo Le Fée, Dan Ballard and Romaine Mundle are out, Thomas Meunier is suspended, and Brian Brobbey, Habib Diarra and Omar Alderete are doubts."
   },
   "epl_401879206": {
-   "at": "2026-12-11T00:07:37Z",
+   "at": "2026-12-11T17:04:03Z",
    "game": "Fulham v Brentford",
    "items": [
     {
@@ -1217,6 +1230,60 @@
     }
    ],
    "summary": "An NBA Cup quarterfinal in Portland. The Blazers have ruled out Damian Lillard (calf) and are without Shaedon Sharpe and Vit Krejci. Memphis are short too: Jerami Grant, Cameron Boozer, Scotty Pippen Jr., GG Jackson and Richie Saunders are all out."
+  },
+  "nba_401909456": {
+   "at": "2026-12-11T17:04:03Z",
+   "game": "SA @ BOS",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-dylan-harper-questionable-for-nba-cup-final-spurs-lose-keldon-johnson-to-multi-week-injury-180627965.html",
+     "team": "SA",
+     "text": "Victor Wembanyama (knee) questionable for the final.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-dylan-harper-questionable-for-nba-cup-final-spurs-lose-keldon-johnson-to-multi-week-injury-180627965.html",
+     "team": "SA",
+     "text": "Dylan Harper (ankle) questionable after leaving the semifinal; X-rays negative.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-dylan-harper-questionable-for-nba-cup-final-spurs-lose-keldon-johnson-to-multi-week-injury-180627965.html",
+     "team": "SA",
+     "text": "Keldon Johnson (hamstring) out for several weeks after getting hurt in the semifinal.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-11T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.bostonglobe.com/2026/12/11/sports/celtics-spurs-nba-cup-final-preview/",
+     "team": "",
+     "text": "NBA Cup championship game: Boston's first Cup final; San Antonio lost last year's to the Knicks.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "Victor Wembanyama, Dylan Harper questionable for NBA Cup final; Spurs lose Keldon Johnson to multi-week injury",
+     "u": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-dylan-harper-questionable-for-nba-cup-final-spurs-lose-keldon-johnson-to-multi-week-injury-180627965.html"
+    },
+    {
+     "t": "Celtics-Spurs preview: Boston brings a four-game win streak into NBA Cup title game",
+     "u": "https://www.bostonglobe.com/2026/12/11/sports/celtics-spurs-nba-cup-final-preview/"
+    }
+   ],
+   "summary": "The NBA Cup final. San Antonio, back in the title game after losing last year's to the Knicks, may be without Victor Wembanyama (knee) and Dylan Harper (ankle), both questionable, and has lost Keldon Johnson for several weeks. Boston, in its first Cup final, has won four straight since losing in San Antonio on Nov. 29."
   },
   "nba_401937079": {
    "at": "2026-12-08T17:15:00Z",
@@ -3641,6 +3708,65 @@
    ],
    "summary": "The Giants (7-4-1) visit Seattle (7-5) with J.J. McCarthy off the injury report and every listed Giant practising Thursday, including RB Cam Skattebo (calf) and CB Colton Hood (concussion) in limited work. Seattle's guards Quenton Nelson and Anthony Bradford and RT Abraham Lucas are on the injury list."
   },
+  "nfl_2026_14_PIT_JAX": {
+   "at": "2026-12-11T17:04:03Z",
+   "game": "PIT @ JAX",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/",
+     "team": "PIT",
+     "text": "Mason Rudolph starts again after the Steelers moved on from Aaron Rodgers; 2-0 in his starts since.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/",
+     "team": "JAX",
+     "text": "WR Parker Washington (shoulder) limited Thursday after missing two games; RB Bhayshul Tuten (ankle/foot) has also missed games.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/",
+     "team": "JAX",
+     "text": "WR Jakobi Meyers (ankle) and T Cole Van Lanen (knee) limited in practice; TE Brenton Strange (concussion) practiced fully.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/",
+     "team": "PIT",
+     "text": "TE Darnell Washington (knee), TE Robert Tonyan (illness) and CB Brandin Echols (quad) did not practice Thursday; RB Rico Dowdle limited (concussion).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/",
+     "team": "",
+     "text": "Both teams 8-4; Pittsburgh leads the AFC North on a tiebreaker, Jacksonville has lost two of three.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Steelers thriving despite recent upheaval entering clash with Jaguars",
+     "u": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/"
+    }
+   ],
+   "summary": "Two 8-4 teams meet on Monday night. Mason Rudolph has won both starts since Pittsburgh moved on from Aaron Rodgers, and makes his first road start of the season. Jacksonville's passing game has stalled without Parker Washington, with Trevor Lawrence throwing no touchdowns in two games, and Bhayshul Tuten has also missed time."
+  },
   "nfl_2026_14_TB_BAL": {
    "at": "2026-12-11T00:07:37Z",
    "game": "TB @ BAL",
@@ -3733,8 +3859,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-11T00:10:00Z",
-  "games": 19,
-  "note": "Thursday practice reports for NFL Week 14, MIN-NE inactives, and Saturday/Sunday Premier League team news; NBA notes still fresh."
+  "at": "2026-12-11T17:05:00Z",
+  "games": 5,
+  "note": "PIT@JAX and SA@BOS (NBA Cup final) added; three Saturday EPL matches refreshed"
  }
 }
