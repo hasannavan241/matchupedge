@@ -37,7 +37,7 @@
    "summary": "Sunderland come off a 1-0 derby win at Newcastle. Forest, held 0-0 by Brighton, get top scorer Liam Delap back from a one-match ban but remain without James McAtee, out for about four weeks with a hamstring injury."
   },
   "epl_401878742": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "Man City v Chelsea",
    "items": [
     {
@@ -50,20 +50,20 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-07T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": -0.05,
-     "src": "https://uk.sports.yahoo.com/news/man-city-dealt-injury-worry-210639323.html",
+     "src": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-aiming-to-get-man-city-back-on-track-against-former-side-chelsea-2026-12-10",
      "team": "Man City",
-     "text": "Played Barcelona away in the Champions League midweek, four days before Chelsea.",
+     "text": "Lost 2-1 at Barcelona in the Champions League on Tuesday.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-08T12:00:00Z",
-     "impact": -0.1,
-     "src": "https://sports.yahoo.com/soccer/articles/chelsea-handed-early-injury-boost-135400083.html",
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-aiming-to-get-man-city-back-on-track-against-former-side-chelsea-2026-12-10",
      "team": "Chelsea",
-     "text": "Joao Pedro remains sidelined.",
+     "text": "Joao Pedro remains sidelined; Emmanuel Emegha (4 goals in 5) has deputised.",
      "total": 0,
      "type": "injury"
     },
@@ -81,7 +81,7 @@
      "impact": 0,
      "src": "https://sports.yahoo.com/soccer/articles/chelsea-handed-early-injury-boost-135400083.html",
      "team": "Chelsea",
-     "text": "Maxence Lacroix, out since October with a hamstring injury, back in training; likely on the bench.",
+     "text": "Maxence Lacroix, out since October with a hamstring injury, back in training.",
      "total": 0,
      "type": "return"
     }
@@ -89,79 +89,132 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Man City dealt new injury worry ahead of Chelsea clash",
+     "t": "Man City dealt injury worry",
      "u": "https://uk.sports.yahoo.com/news/man-city-dealt-injury-worry-210639323.html"
     },
     {
-     "t": "Chelsea handed early injury boost ahead of Manchester City trip",
+     "t": "Maresca aiming to get Man City back on track against former side Chelsea",
+     "u": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-aiming-to-get-man-city-back-on-track-against-former-side-chelsea-2026-12-10"
+    },
+    {
+     "t": "Chelsea handed early injury boost",
      "u": "https://sports.yahoo.com/soccer/articles/chelsea-handed-early-injury-boost-135400083.html"
     }
    ],
-   "summary": "Enzo Maresca's City host Xabi Alonso's Chelsea four days after a Champions League trip to Barcelona, with Mateo Kovacic racing to be fit after a knock. Chelsea, with no midweek game, remain without Joao Pedro, Reece James, Jorrel Hato and Aaron Anselmino, though Maxence Lacroix is back in training."
+   "summary": "Enzo Maresca's City, with two wins in 11 in all competitions, host Xabi Alonso's Chelsea four days after losing 2-1 at Barcelona. Mateo Kovacic is a doubt. Chelsea have won two straight league games and had no midweek match; Emmanuel Emegha has filled in for the absent Joao Pedro, and Reece James remains out."
   },
   "epl_401878743": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "Liverpool v Leeds",
    "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.18,
+     "src": "https://dave.sport/news/liverpool-v-leeds-preview-team-news/",
+     "team": "Liverpool",
+     "text": "Alexis Mac Allister and Bradley Barcola suspended.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://dave.sport/news/liverpool-v-leeds-preview-team-news/",
+     "team": "Liverpool",
+     "text": "Ryan Gravenberch (heel) out; Hugo Ekitike (Achilles) out until about the end of January.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://dave.sport/news/liverpool-v-leeds-preview-team-news/",
+     "team": "Liverpool",
+     "text": "Virgil van Dijk (knee swelling) a doubt after missing Porto; Iraola: 'We hope so.'",
+     "total": 0,
+     "type": "injury"
+    },
     {
      "at": "2026-12-09T12:00:00Z",
      "impact": -0.03,
      "src": "https://www.espn.co.uk/football/report/_/gameId/401915369",
      "team": "Liverpool",
-     "text": "Lost 2-1 to Porto in the Champions League on Wednesday, though Isak, Szoboszlai and Van Dijk were rested.",
+     "text": "Lost 2-1 at home to Porto in the Champions League on Wednesday, with key starters rested.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.espn.co.uk/football/report/_/gameId/401915369",
-     "team": "Liverpool",
-     "text": "Alexander Isak described as Liverpool's only fit striker.",
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.04,
+     "src": "https://dave.sport/news/liverpool-v-leeds-preview-team-news/",
+     "team": "Leeds",
+     "text": "Noah Okafor a doubt with a calf knock; Farke does not expect a major injury.",
      "total": 0,
-     "type": "other"
+     "type": "injury"
     }
    ],
    "lg": "epl",
    "sources": [
     {
-     "t": "Liverpool 1-2 FC Porto (9 Dec, 2026) - ESPN",
+     "t": "Liverpool v Leeds: Kick-off, TV and Team News Preview",
+     "u": "https://dave.sport/news/liverpool-v-leeds-preview-team-news/"
+    },
+    {
+     "t": "Liverpool 1-2 Porto match report",
      "u": "https://www.espn.co.uk/football/report/_/gameId/401915369"
     }
    ],
-   "summary": "Liverpool host Leeds three days after a 2-1 Champions League home defeat to Porto, in which Andoni Iraola rested Alexander Isak, Dominik Szoboszlai and Virgil van Dijk with Leeds in mind. Isak is described as the club's only fit striker. No Leeds team news yet."
+   "summary": "Liverpool host in-form Leeds three days after a Champions League home defeat to Porto, and short in midfield: Alexis Mac Allister and Bradley Barcola are suspended and Ryan Gravenberch is out. Virgil van Dijk (knee swelling) is a doubt. Leeds, with four wins in five, may be without Noah Okafor (calf)."
   },
   "epl_401878744": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "Ipswich v Newcastle",
    "items": [
     {
      "at": "2026-12-09T12:00:00Z",
      "impact": -0.08,
-     "src": "https://sports.yahoo.com/soccer/articles/good-news-bad-news-made-192639865.html",
+     "src": "https://dave.sport/news/ipswich-v-newcastle-preview-team-news/",
      "team": "Newcastle",
-     "text": "Tino Livramento (hamstring) expected to miss the trip; return could slip into January.",
+     "text": "Tino Livramento (hamstring) out; return could slip into January.",
      "total": 0,
      "type": "injury"
     },
     {
      "at": "2026-12-09T12:00:00Z",
      "impact": -0.06,
-     "src": "https://sports.yahoo.com/soccer/articles/good-news-bad-news-made-192639865.html",
+     "src": "https://dave.sport/news/ipswich-v-newcastle-preview-team-news/",
      "team": "Newcastle",
-     "text": "Amar Dedic suspended; Lewis Miley expected to start at right-back.",
+     "text": "Amar Dedic suspended after his derby red card; Lewis Miley expected at right-back.",
      "total": 0,
      "type": "suspension"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://dave.sport/news/ipswich-v-newcastle-preview-team-news/",
+     "team": "Newcastle",
+     "text": "Joelinton back in contention after a bench appearance against Sunderland.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://dave.sport/news/ipswich-v-newcastle-preview-team-news/",
+     "team": "Ipswich",
+     "text": "Exequiel Palacios (hamstring) reported unavailable; Darnell Furlong (knee) a doubt.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "epl",
    "sources": [
     {
-     "t": "Good News/Bad News on injury front for Newcastle United",
-     "u": "https://sports.yahoo.com/soccer/articles/good-news-bad-news-made-192639865.html"
+     "t": "Ipswich v Newcastle: Kick-off, TV and Team News Preview",
+     "u": "https://dave.sport/news/ipswich-v-newcastle-preview-team-news/"
     }
    ],
-   "summary": "Newcastle travel to Ipswich short at right-back: Tino Livramento hurt his hamstring against Sunderland (not a serious tear, but likely out into January) and Amar Dedic is suspended, so 20-year-old Lewis Miley is expected to fill in. No Ipswich team news yet."
+   "summary": "Ipswich, with one point from their last five, host a Newcastle side short at right-back: Tino Livramento (hamstring) is out and Amar Dedic suspended, so Lewis Miley is expected to fill in. Joelinton is back in contention. Ipswich may be without Exequiel Palacios, with Darnell Furlong a doubt."
   },
   "epl_401878745": {
    "at": "2026-12-10T17:05:38Z",
@@ -385,40 +438,58 @@
    "summary": "A Tyne-Wear derby at St James' Park. Matthias Jaissle's Newcastle will decide late on Joelinton. Sunderland, who lost at Liverpool on Wednesday, are badly stretched: Granit Xhaka, Enzo Le Fée, Dan Ballard and Romaine Mundle are out, Thomas Meunier is suspended, and Brian Brobbey, Habib Diarra and Omar Alderete are doubts."
   },
   "epl_401879206": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "Fulham v Brentford",
    "items": [
     {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://dave.sport/news/fulham-v-brentford-preview-team-news/",
+     "team": "Fulham",
+     "text": "Calvin Bassey suspended after his fifth yellow card.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
      "at": "2026-12-09T12:00:00Z",
      "impact": -0.08,
-     "src": "https://www.brentfordfc.com/en/news/analysis-fulham-v-brentford-premier-league",
+     "src": "https://dave.sport/news/fulham-v-brentford-preview-team-news/",
      "team": "Fulham",
-     "text": "Josh King out for a month to six weeks with an ankle injury suffered at Everton.",
+     "text": "Josh King (ankle) expected to miss a month or more after the Everton game.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": -0.05,
-     "src": "https://www.brentfordfc.com/en/news/analysis-fulham-v-brentford-premier-league",
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://dave.sport/news/fulham-v-brentford-preview-team-news/",
      "team": "Fulham",
-     "text": "Oscar Bobb also out.",
+     "text": "Hugo Larsson and Ryan Sessegnon doubts after injuries at Everton; Arbeloa unsure they will be ready.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": -0.04,
-     "src": "https://www.brentfordfc.com/en/news/analysis-fulham-v-brentford-premier-league",
-     "team": "Fulham",
-     "text": "Hugo Larsson a doubt after going off injured last weekend.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.brentfordfc.com/en/news/analysis-fulham-v-brentford-premier-league",
+     "src": "https://dave.sport/news/fulham-v-brentford-preview-team-news/",
+     "team": "Fulham",
+     "text": "Oscar Bobb (groin surgery), Emile Smith Rowe and Joachim Andersen remain out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://dave.sport/news/fulham-v-brentford-preview-team-news/",
+     "team": "Brentford",
+     "text": "Igor Thiago back from a one-match suspension; he scored against Manchester City.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://dave.sport/news/fulham-v-brentford-preview-team-news/",
      "team": "",
      "text": "West London derby; Fulham sit one point above the relegation zone.",
      "total": 0,
@@ -428,11 +499,74 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Fulham adapting to life under Alvaro Arbeloa",
-     "u": "https://www.brentfordfc.com/en/news/analysis-fulham-v-brentford-premier-league"
+     "t": "Fulham v Brentford: Kick-off, TV and Team News Preview",
+     "u": "https://dave.sport/news/fulham-v-brentford-preview-team-news/"
     }
    ],
-   "summary": "A west London derby with Fulham 16th, a point above the drop, but hard to beat under Alvaro Arbeloa: seven draws and no league defeat by more than a goal. Fulham are without Josh King (ankle, a month or more) and Oscar Bobb, and Hugo Larsson went off injured last weekend. No Brentford team news yet."
+   "summary": "A west London derby: Fulham are 16th, a point above the drop and winless in six, while Brentford are sixth and unbeaten in four. Fulham are without the suspended Calvin Bassey and Josh King, with Hugo Larsson and Ryan Sessegnon doubts. Igor Thiago is back from suspension for Brentford."
+  },
+  "epl_401879207": {
+   "at": "2026-12-11T00:07:37Z",
+   "game": "Crystal Palace v Man United",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.07,
+     "src": "https://centredevils.co.uk/news/crystal-palace-suffer-48m-injury-scare-ahead-of-manchester-united-clash/",
+     "team": "Crystal Palace",
+     "text": "Drew 2-2 at Jagiellonia in the Europa League on Thursday, three days before United.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://centredevils.co.uk/news/crystal-palace-suffer-48m-injury-scare-ahead-of-manchester-united-clash/",
+     "team": "Crystal Palace",
+     "text": "Jorgen Strand Larsen, joint-top league scorer, a doubt after going off injured on Thursday.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/baleba-sesko-rashford-latest-man-united-injury-suspension-list-vs-palace_610845.html",
+     "team": "Man United",
+     "text": "Carlos Baleba (hamstring) out until late January.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.15,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/baleba-sesko-rashford-latest-man-united-injury-suspension-list-vs-palace_610845.html",
+     "team": "Man United",
+     "text": "Benjamin Sesko (shin) and Leny Yoro (hamstring) out, likely into January.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": -0.04,
+     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/baleba-sesko-rashford-latest-man-united-injury-suspension-list-vs-palace_610845.html",
+     "team": "Man United",
+     "text": "Marcus Rashford (hip) and Kobbie Mainoo (illness) minor doubts; Ugarte and Martinez out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Man United injury, suspension list vs. Crystal Palace",
+     "u": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/baleba-sesko-rashford-latest-man-united-injury-suspension-list-vs-palace_610845.html"
+    },
+    {
+     "t": "Crystal Palace suffer injury scare ahead of Manchester United clash",
+     "u": "https://centredevils.co.uk/news/crystal-palace-suffer-48m-injury-scare-ahead-of-manchester-united-clash/"
+    }
+   ],
+   "summary": "Thomas Frank's Palace, still without a league win under him, host Mauricio Pochettino's United three days after a 2-2 Europa League draw in Poland, where joint-top scorer Jorgen Strand Larsen went off injured. United are without Carlos Baleba, Benjamin Sesko and Leny Yoro, with Marcus Rashford and Kobbie Mainoo doubts."
   },
   "epl_401879208": {
    "at": "2026-12-10T17:05:38Z",
@@ -2626,82 +2760,6 @@
    ],
    "summary": "Jacksonville arrive short-handed: RB Bhayshul Tuten, WR Parker Washington and TE Brenton Strange are out, and LT Walker Little is done for the season. Chicago ruled out TE Colston Loveland, and RT Darnell Wright is questionable after hurting his calf in Thursday's practice; CB Kyler Gordon is also questionable."
   },
-  "nfl_2026_13_KC_LA": {
-   "at": "2026-12-04T00:10:00Z",
-   "game": "KC @ LA",
-   "items": [
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0.3,
-     "src": "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-final-183000114.html",
-     "team": "KC",
-     "text": "RB Kenneth Walker III (groin) is off the final injury report and returns for the first time since Week 9.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-final-183000114.html",
-     "team": "KC",
-     "text": "Ruled out: RG Trey Smith, RT Jaylon Moore, WR Jalen Royals and DT Omarr Norman-Lott (all ankle/knee).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-final-183000114.html",
-     "team": "KC",
-     "text": "Backup RT Joshua Ezeudu (foot) and rookie DT Peter Woods are questionable; Fred Johnson would start at tackle.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0.3,
-     "src": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football",
-     "team": "LA",
-     "text": "LG Steve Avila (hamstring) cleared after missing time since Week 8; McVay says he will be back and ready.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-12-02T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football",
-     "team": "LA",
-     "text": "C Coleman Shelton (hamstring) ruled out; Beaux Limmer starts at center. Davante Adams not activated from IR.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-11-28T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nfl.com/news/rams-targeting-week-13-return-for-davante-adams-puka-nacua-out-extended-period-of-time",
-     "team": "LA",
-     "text": "WR Puka Nacua is out for an extended period after knee surgery.",
-     "total": 0,
-     "type": "loss"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Chiefs-Rams Week 13 Final Injury Report: 4 Chiefs ruled out",
-     "u": "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-final-183000114.html"
-    },
-    {
-     "t": "Rams Injury Report, Week 13 vs. Chiefs: Coleman Shelton ruled out, Steve Avila good to go",
-     "u": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football"
-    },
-    {
-     "t": "Rams targeting Week 13 return for Davante Adams; Puka Nacua out extended period",
-     "u": "https://www.nfl.com/news/rams-targeting-week-13-return-for-davante-adams-puka-nacua-out-extended-period-of-time"
-    }
-   ],
-   "summary": "Patrick Mahomes' Chiefs visit Matthew Stafford's Rams on Thursday night. Kenneth Walker III is off the injury report and returns after a three-game absence, but KC have ruled out RG Trey Smith and RT Jaylon Moore. The Rams get LG Steve Avila back but are without C Coleman Shelton, Puka Nacua and Davante Adams."
-  },
   "nfl_2026_13_LAC_TB": {
    "at": "2026-12-06T17:06:32Z",
    "game": "LAC @ TB",
@@ -3002,17 +3060,26 @@
    "summary": "Washington arrive on a three-game winning run and activated WR Dyami Brown from injured reserve, though WRs Antonio Williams and Luke McCaffrey and CB Amik Robertson are out. Tennessee activated starting G Fernando Carmona, out since September, and put WR Chimere Dike on IR ahead of season-ending shoulder surgery; three offensive linemen are out."
   },
   "nfl_2026_14_ATL_CLE": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "ATL @ CLE",
    "items": [
     {
-     "at": "2026-12-07T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.tsn.ca/nfl/article/falcons-rule-out-qb-penix-with-shoulder-injury-for-week-14-n1-50715286/",
+     "src": "https://www.atlantafalcons.com/news/falcons-injury-report-kyle-pitts-non-participant-week-14-thursday",
      "team": "ATL",
-     "text": "Michael Penix Jr. (left shoulder) ruled out; Andy Dalton expected to start.",
+     "text": "Michael Penix Jr. (left shoulder) on injured reserve; Andy Dalton starts, Daniel Jones the backup.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.atlantafalcons.com/news/falcons-injury-report-kyle-pitts-non-participant-week-14-thursday",
+     "team": "ATL",
+     "text": "TE Kyle Pitts (foot) and DL Gervon Dexter (knee) downgraded to did not practise Thursday.",
+     "total": 0,
+     "type": "injury"
     },
     {
      "at": "2026-12-09T12:00:00Z",
@@ -3036,117 +3103,113 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Falcons rule out QB Penix for Week 14",
-     "u": "https://www.tsn.ca/nfl/article/falcons-rule-out-qb-penix-with-shoulder-injury-for-week-14-n1-50715286/"
+     "t": "NFL injury report: starting QBs ruled out, Gibbs uncertainty",
+     "u": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more"
     },
     {
-     "t": "NFL Injury Report: Starting QBs Ruled Out",
-     "u": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more"
+     "t": "Falcons injury report: Kyle Pitts a non-participant Thursday",
+     "u": "https://www.atlantafalcons.com/news/falcons-injury-report-kyle-pitts-non-participant-week-14-thursday"
     }
    ],
-   "summary": "Atlanta turns to Andy Dalton with Michael Penix Jr. out with a left shoulder injury; the Falcons have used five quarterbacks this season and signed Daniel Jones to the practice squad. Cleveland's Shedeur Sanders starts with Deshaun Watson done for the year, and the Browns lost LB Carson Schwesinger for the season."
+   "summary": "Atlanta turns to Andy Dalton with Michael Penix Jr. on injured reserve, and TE Kyle Pitts (foot) was downgraded to no practice Thursday along with DL Gervon Dexter. Cleveland's Shedeur Sanders starts with Deshaun Watson done for the year, and the Browns lost LB Carson Schwesinger for the season."
   },
   "nfl_2026_14_BUF_GB": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "BUF @ GB",
    "items": [
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026",
+     "src": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026",
      "team": "BUF",
-     "text": "OLB Greg Rousseau (knee) did not practise; T Dion Dawkins absent for personal reasons.",
+     "text": "OLB Greg Rousseau (knee) did not practise Wednesday or Thursday.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026",
-     "team": "GB",
-     "text": "EDGE Micah Parsons (knee), RB Josh Jacobs and WR Christian Watson limited; G Aaron Banks and EDGE Lukas Van Ness sat out.",
+     "src": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026",
+     "team": "BUF",
+     "text": "LT Dion Dawkins back to full practice Thursday after a personal absence.",
      "total": 0,
-     "type": "injury"
+     "type": "other"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026",
+     "src": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026",
      "team": "GB",
-     "text": "C Jacob Monk, DT Jonathan Ford and EDGE Collin Oliver designated to return from injured reserve; not yet activated.",
+     "text": "EDGE Micah Parsons (knee), RB Josh Jacobs and WR Christian Watson limited Thursday.",
      "total": 0,
-     "type": "return"
+     "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
-     "t": "Packers-Bills Injury Report, Dec. 9",
-     "u": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026"
+     "t": "Packers-Bills Injury Report",
+     "u": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026"
     }
    ],
-   "summary": "Buffalo's Greg Rousseau (knee) missed Wednesday's practice and LT Dion Dawkins was away for personal reasons. Green Bay's walkthrough had Micah Parsons, Josh Jacobs and Christian Watson limited and G Aaron Banks and EDGE Lukas Van Ness out; C Jacob Monk is among three Packers in their return window."
+   "summary": "Buffalo's Greg Rousseau (knee) missed practice again Thursday, while LT Dion Dawkins returned to full work after a personal absence. Green Bay's Micah Parsons, Josh Jacobs and Christian Watson were all limited; C Jacob Monk is among three Packers in their return window."
   },
   "nfl_2026_14_CHI_MIA": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "CHI @ MIA",
    "items": [
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0.3,
-     "src": "https://www.bleachernation.com/bears/2026/12/09/bears-injury-report-47/",
+     "src": "https://www.bleachernation.com/bears/2026/12/10/bears-injury-report-48/",
      "team": "CHI",
-     "text": "CB Kyler Gordon (shoulder), out since Week 9, would have been full in Wednesday's walkthrough and is nearing a return.",
+     "text": "CB Kyler Gordon (shoulder), out since Week 9, full in practice for a second straight day.",
      "total": 0,
      "type": "return"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.forbes.com/sites/mikebarner/2026/12/09/fantasy-football-week-14-injuries-brock-bowers-matthew-stafford-and-more/",
+     "src": "https://www.bleachernation.com/bears/2026/12/10/bears-injury-report-48/",
      "team": "CHI",
-     "text": "Caleb Williams (right middle finger) off the injury report and expected to play without limits.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.bleachernation.com/bears/2026/12/09/bears-injury-report-47/",
-     "team": "CHI",
-     "text": "TE Colston Loveland (knee) did not practise; RB D'Andre Swift (knee) limited; CB Tyrique Stevenson released.",
+     "text": "TE Colston Loveland (knee) did not practise; RB D'Andre Swift (knee) limited.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-08T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
+     "src": "https://www.bleachernation.com/bears/2026/12/10/dolphins-injury-report-2/",
      "team": "MIA",
-     "text": "Kyle McCord starts; Malik Willis (groin, IR) had his 21-day practice window opened.",
+     "text": "QB Malik Willis limited Thursday and uncertain; Kyle McCord starts again if he cannot play.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.bleachernation.com/bears/2026/12/10/dolphins-injury-report-2/",
+     "team": "MIA",
+     "text": "RB Ollie Gordon II (ankle) and RT Austin Jackson did not practise Thursday.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
-     "t": "Bears Injury Report: Caleb Williams Clear, Kyler Gordon Trending Up",
-     "u": "https://www.bleachernation.com/bears/2026/12/09/bears-injury-report-47/"
+     "t": "Week 14 Bears Injury Report: More Good News For Kyler Gordon",
+     "u": "https://www.bleachernation.com/bears/2026/12/10/bears-injury-report-48/"
     },
     {
-     "t": "Fantasy Football Week 14 Injuries",
-     "u": "https://www.forbes.com/sites/mikebarner/2026/12/09/fantasy-football-week-14-injuries-brock-bowers-matthew-stafford-and-more/"
-    },
-    {
-     "t": "NFL Week 14 Injury Report",
-     "u": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
+     "t": "Miami Dolphins Week 14 Injury Report: Malik Willis Update",
+     "u": "https://www.bleachernation.com/bears/2026/12/10/dolphins-injury-report-2/"
     }
    ],
-   "summary": "Caleb Williams plays through a finger injury and is off the report. Chicago's CB Kyler Gordon, out since Week 9, practised fully and is nearing a return, while TE Colston Loveland (knee) remains out and CB Tyrique Stevenson was cut. Miami stays with Kyle McCord as Malik Willis's return window opened."
+   "summary": "Chicago's CB Kyler Gordon, out since Week 9 with a shoulder injury, practised fully for a second day and looks set to return, while TE Colston Loveland (knee) sat again. Caleb Williams is off the report. Miami's Malik Willis was limited Thursday and is uncertain; Kyle McCord would start again if he cannot go."
   },
   "nfl_2026_14_DEN_NYJ": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "DEN @ NYJ",
    "items": [
     {
@@ -3159,20 +3222,20 @@
      "type": "return"
     },
     {
-     "at": "2026-12-08T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.si.com/nfl/jets/onsi/breaking-down-jets-week-14-injury-report-bailey-s-outlook-ir-returns-more-updates-coming-out-of-bye-01m995qa1vnz",
+     "src": "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-thursday-12-10-2026",
      "team": "NYJ",
-     "text": "EDGE David Bailey (knee) off the injury report; WR Omar Cooper Jr. (ankle) uncertain.",
+     "text": "WR Omar Cooper Jr. full again; DL Harrison Phillips and LB Jamien Sherwood limited; OL Blake Freeland out of practice.",
      "total": 0,
-     "type": "other"
+     "type": "injury"
     },
     {
      "at": "2026-12-08T12:00:00Z",
      "impact": 0,
      "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
      "team": "DEN",
-     "text": "Broncos reported no fantasy-relevant injuries after their Week 13 win.",
+     "text": "Broncos reported no significant injuries after their Week 13 win.",
      "total": 0,
      "type": "other"
     }
@@ -3180,35 +3243,39 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Breaking Down Jets' Week 14 Injury Report",
+     "t": "Breaking down Jets Week 14 injury report",
      "u": "https://www.si.com/nfl/jets/onsi/breaking-down-jets-week-14-injury-report-bailey-s-outlook-ir-returns-more-updates-coming-out-of-bye-01m995qa1vnz"
     },
     {
-     "t": "NFL Week 14 Injury Report",
+     "t": "Jets vs. Broncos Week 14 Injury Report - Thursday",
+     "u": "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-thursday-12-10-2026"
+    },
+    {
+     "t": "NFL Week 14 injury report: Penix out, Gibbs ankle, Higgins hamstring",
      "u": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
     }
    ],
-   "summary": "The Jets come off their bye on a two-game win streak and about as healthy as they have been all season. EDGE David Bailey is off the injury report, and DL David Onyemata, out 10 games after core muscle surgery, was expected to be activated. Denver reported no significant new injuries after its Week 13 win."
+   "summary": "The Jets come off their bye on a two-game win streak and about as healthy as they have been all season. DL David Onyemata, out 10 games after core muscle surgery, was expected to return, and WR Omar Cooper Jr. practised fully again. Denver reported no significant new injuries."
   },
   "nfl_2026_14_HOU_WAS": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "HOU @ WAS",
    "items": [
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
+     "src": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday",
      "team": "WAS",
-     "text": "QB Jayden Daniels (ankle, left hand, left elbow) limited Wednesday; tests showed no structural ankle damage.",
+     "text": "QB Jayden Daniels full in practice Thursday and says he will play with no limitations.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
+     "src": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday",
      "team": "WAS",
-     "text": "LB Frankie Luvu (illness), G Sam Cosmi (knee) and CB Amik Robertson (ankle) did not practise Wednesday.",
+     "text": "LB Jordan Magee (ankle) out; LB Frankie Luvu and CB Amik Robertson back to limited practice.",
      "total": 0,
      "type": "injury"
     },
@@ -3217,7 +3284,7 @@
      "impact": 0,
      "src": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more",
      "team": "HOU",
-     "text": "RB David Montgomery out for the season (foot); DE Danielle Hunter (hamstring) and T Aireontae Ersery (groin) hurting.",
+     "text": "RB David Montgomery out for the season (foot); DE Danielle Hunter (hamstring) and LT Aireontae Ersery (groin) hurting.",
      "total": 0,
      "type": "injury"
     }
@@ -3225,22 +3292,18 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Commanders vs. Texans Week 14 injury report",
-     "u": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report"
-    },
-    {
-     "t": "NFL Injury Report: Starting QBs Ruled Out",
+     "t": "NFL injury report: starting QBs ruled out, Gibbs uncertainty",
      "u": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more"
     },
     {
-     "t": "NFL Week 14 injuries",
-     "u": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
+     "t": "Injury reports full participation for Jayden Daniels on Thursday",
+     "u": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday"
     }
    ],
-   "summary": "Jayden Daniels was limited Wednesday with ankle, hand and elbow injuries after clean tests, and aims to play. Washington also held out LB Frankie Luvu, G Sam Cosmi and CB Amik Robertson. Houston lost RB David Montgomery for the season and is managing Danielle Hunter's hamstring and LT Aireontae Ersery's grade 2 groin strain."
+   "summary": "Jayden Daniels practised fully Thursday and says he will play with no limitations despite ankle, hand and elbow injuries. Washington's Frankie Luvu and Amik Robertson returned to limited work, while LB Jordan Magee was ruled out. Houston lost RB David Montgomery for the season and is managing Danielle Hunter and LT Aireontae Ersery."
   },
   "nfl_2026_14_IND_PHI": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "IND @ PHI",
    "items": [
     {
@@ -3255,63 +3318,63 @@
     {
      "at": "2026-12-09T12:00:00Z",
      "impact": 0,
-     "src": "https://insidetheiggles.com/eagles-first-injury-report-joe-milton-surprise-devonta-smith-still-not-100",
+     "src": "https://www.phillyvoice.com/eagles-colts-week-14-injury-report-analysis/",
      "team": "PHI",
-     "text": "TE Dallas Goedert (shoulder) unlikely; CB Riq Woolen (quad) and LB Jeremiah Trotter Jr. (concussion) did not practise.",
+     "text": "Joe Milton III (quad, full practice) starts again with Jalen Hurts on IR for the season.",
      "total": 0,
-     "type": "injury"
+     "type": "other"
     },
     {
      "at": "2026-12-09T12:00:00Z",
      "impact": 0,
-     "src": "https://insidetheiggles.com/eagles-first-injury-report-joe-milton-surprise-devonta-smith-still-not-100",
+     "src": "https://www.phillyvoice.com/eagles-colts-week-14-injury-report-analysis/",
      "team": "PHI",
-     "text": "QB Joe Milton III (quad) added to the report but was a full participant; he has started four straight.",
+     "text": "TE Dallas Goedert expected to miss another game; CBs Riq Woolen, Jonathan Jones, Kelee Ringo and LB Jeremiah Trotter Jr. sat.",
      "total": 0,
-     "type": "other"
+     "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
-     "t": "Eagles first injury report: Joe Milton surprise",
-     "u": "https://insidetheiggles.com/eagles-first-injury-report-joe-milton-surprise-devonta-smith-still-not-100"
+     "t": "Steichen reveals Anthony Richardson decision",
+     "u": "https://heavy.com/sports/nfl/indianapolis-colts/steichen-reveals-anthony-richardson-decision-starter/"
     },
     {
-     "t": "Colts HC Shane Steichen Reveals Anthony Richardson Decision",
-     "u": "https://heavy.com/sports/nfl/indianapolis-colts/steichen-reveals-anthony-richardson-decision-starter/"
+     "t": "Eagles-Colts Week 14 injury report, with analysis",
+     "u": "https://www.phillyvoice.com/eagles-colts-week-14-injury-report-analysis/"
     }
    ],
-   "summary": "Anthony Richardson is Indianapolis's starter for the rest of the year, Shane Steichen said. Philadelphia's Joe Milton III makes a fifth straight start after a full practice despite a quad listing. The Eagles' defence is thin: Riq Woolen and LB Jeremiah Trotter Jr. (concussion) sat out Wednesday, and TE Dallas Goedert is unlikely to play."
+   "summary": "Anthony Richardson is Indianapolis's starter for the rest of the year, Shane Steichen said. Philadelphia's Joe Milton III makes a fifth straight start with Jalen Hurts out for the season. The Eagles' secondary is thin: Riq Woolen and two other cornerbacks sat early in the week, and TE Dallas Goedert is expected to miss another game."
   },
   "nfl_2026_14_KC_CIN": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "KC @ CIN",
    "items": [
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
      "src": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals",
      "team": "CIN",
-     "text": "QB Joe Burrow (ankle, ribs) limited Wednesday; the rib injury is new.",
+     "text": "QB Joe Burrow (ankle, ribs) upgraded to full practice Thursday.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
      "src": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals",
      "team": "CIN",
-     "text": "WR Tee Higgins (hamstring) limited; he has missed the last two games.",
+     "text": "WR Tee Higgins (hamstring), who missed two games, full on Thursday.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
      "src": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals",
      "team": "KC",
-     "text": "CB L'Jarius Sneed designated to return from injured reserve and limited Wednesday; not yet activated.",
+     "text": "CB L'Jarius Sneed limited again in his return window from injured reserve; not yet activated.",
      "total": 0,
      "type": "return"
     },
@@ -3332,232 +3395,239 @@
      "u": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals"
     },
     {
-     "t": "NFL Week 14 injuries: Gibbs, Burrow, Skattebo",
+     "t": "NFL Week 14 injuries: Gibbs, Burrow, Skattebo and more",
      "u": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
     }
    ],
-   "summary": "Joe Burrow was limited Wednesday with a new rib designation on top of his ankle, after Zac Taylor had expected a full practice. Tee Higgins (hamstring) was also limited after missing two games. For Kansas City, Mahomes and Rashee Rice practised fully, CB L'Jarius Sneed opened his return window, and Tyreek Hill was suspended for the rest of the season."
+   "summary": "Joe Burrow (ankle, ribs) and Tee Higgins (hamstring) were upgraded to full practice Thursday, so both look set to play. Kansas City's Patrick Mahomes and Rashee Rice were full again, CB L'Jarius Sneed remains in his return window, and Tyreek Hill is suspended for the rest of the season."
   },
   "nfl_2026_14_LAC_LV": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "LAC @ LV",
    "items": [
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.forbes.com/sites/mikebarner/2026/12/09/fantasy-football-week-14-injuries-brock-bowers-matthew-stafford-and-more/",
+     "src": "https://sports.yahoo.com/nfl/articles/raiders-thursday-week-14-injury-230325559.html",
      "team": "LV",
-     "text": "TE Brock Bowers (ankle) expected to return after missing two games plus the bye.",
+     "text": "TE Brock Bowers (ankle) limited again; Klint Kubiak expects him to play after two missed games.",
      "total": 0,
      "type": "return"
     },
     {
-     "at": "2026-12-08T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
-     "team": "LAC",
-     "text": "RB Kimani Vidal (knee) expected to miss multiple weeks.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Fantasy Football Week 14 Injuries",
-     "u": "https://www.forbes.com/sites/mikebarner/2026/12/09/fantasy-football-week-14-injuries-brock-bowers-matthew-stafford-and-more/"
-    },
-    {
-     "t": "NFL Week 14 Injury Report",
-     "u": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
-    }
-   ],
-   "summary": "Las Vegas comes off its bye expecting TE Brock Bowers back after he missed two games with an ankle injury, with Maxx Crosby also expected to play. Justin Herbert was cleared from his concussion last week, while the Chargers are without RB Kimani Vidal for multiple weeks."
-  },
-  "nfl_2026_14_LA_SF": {
-   "at": "2026-12-10T00:09:07Z",
-   "game": "LA @ SF",
-   "items": [
-    {
-     "at": "2026-12-07T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/full-list-injury-updates-rams-195404127.html",
-     "team": "LA",
-     "text": "McVay: Matthew Stafford's shoulder is fine, no further tests, practice workload unchanged.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://nfcwest.co/article/post-rams-49ers-injury-report-garrett-williams-miss-wednesday-practice",
-     "team": "LA",
-     "text": "Myles Garrett (hamstring) and Kyren Williams (toe) missed Wednesday; McVay expects Garrett to play. Davante Adams out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://nfcwest.co/article/post-rams-49ers-injury-report-garrett-williams-miss-wednesday-practice",
-     "team": "SF",
-     "text": "WR Deebo Samuel (shoulder), WR Mike Evans and G Dominick Puni did not practise Wednesday.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Full list of injury updates for Rams ahead of Week 14",
-     "u": "https://sports.yahoo.com/nfl/articles/full-list-injury-updates-rams-195404127.html"
-    },
-    {
-     "t": "Rams-49ers injury report: Garrett, Williams miss Wednesday",
-     "u": "https://nfcwest.co/article/post-rams-49ers-injury-report-garrett-williams-miss-wednesday-practice"
-    }
-   ],
-   "summary": "Sean McVay says Matthew Stafford's shoulder is fine and needed no tests. The Rams remain without Puka Nacua and Davante Adams; Myles Garrett (hamstring) and Kyren Williams (toe) sat Wednesday, though Garrett is expected to play. San Francisco held out Deebo Samuel, Mike Evans and G Dominick Puni."
-  },
-  "nfl_2026_14_MIN_NE": {
-   "at": "2026-12-10T17:05:38Z",
-   "game": "MIN @ NE",
-   "items": [
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.patriots.com/team/injury-report/",
-     "team": "NE",
-     "text": "Drake Maye (fibula) ruled out; Tommy DeVito, a full participant all week, starts at quarterback.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.minnesotasportsfan.com/minnesota-vikings/final-injury-report-week-14-patriots-cashman-rodgers-price/",
-     "team": "MIN",
-     "text": "Ruled out: EDGE Andrew Van Ginkel (shoulder, season-ending surgery), CB Isaiah Rodgers (thigh), WR Myles Price (groin).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.patriots.com/team/injury-report/",
-     "team": "MIN",
-     "text": "LB Blake Cashman (back) questionable after a full practice Wednesday; he missed the last two games.",
+     "src": "https://sports.yahoo.com/nfl/articles/raiders-thursday-week-14-injury-230325559.html",
+     "team": "LV",
+     "text": "DE Maxx Crosby (back) back to limited practice; DT JJ Pegues and CB Darrell Luter Jr. did not practise.",
      "total": 0,
      "type": "injury"
     },
     {
      "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.patriots.com/news/3-to-watch-patriots-look-to-stay-hot-on-thursday-night-football",
-     "team": "NE",
-     "text": "DT Christian Barmore and CB Carlton Davis III expected back after full practices.",
+     "src": "https://sports.yahoo.com/nfl/articles/raiders-thursday-week-14-injury-230325559.html",
+     "team": "LAC",
+     "text": "WR Tre' Harris and TE David Njoku returned to practice; RB Kimani Vidal and LB Daiyan Henley sat.",
      "total": 0,
-     "type": "return"
+     "type": "injury"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
-     "t": "Official Patriots Injury Report",
-     "u": "https://www.patriots.com/team/injury-report/"
-    },
-    {
-     "t": "MN Vikings Rule Out Three Players, List Captain as Questionable",
-     "u": "https://www.minnesotasportsfan.com/minnesota-vikings/final-injury-report-week-14-patriots-cashman-rodgers-price/"
-    },
-    {
-     "t": "Vikings at Patriots Injury Report, Week 14",
-     "u": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"
-    },
-    {
-     "t": "3 to watch: Patriots look to stay hot on Thursday Night Football",
-     "u": "https://www.patriots.com/news/3-to-watch-patriots-look-to-stay-hot-on-thursday-night-football"
+     "t": "Raiders Thursday Week 14 injury report vs Chargers",
+     "u": "https://sports.yahoo.com/nfl/articles/raiders-thursday-week-14-injury-230325559.html"
     }
    ],
-   "summary": "Kirk Cousins (3-1 since his return) and the 9-3 Vikings visit New England on Thursday night. Drake Maye (fibula) is out, so Tommy DeVito starts. Minnesota ruled out Andrew Van Ginkel, Isaiah Rodgers and Myles Price; Blake Cashman is questionable. The Patriots, on a two-game win streak, expect Christian Barmore and Carlton Davis III back."
+   "summary": "Las Vegas comes off its bye expecting TE Brock Bowers back after two missed games; he and Maxx Crosby (back) were limited Thursday. The Chargers got WR Tre' Harris and TE David Njoku back at practice, but RB Kimani Vidal and LB Daiyan Henley sat."
   },
-  "nfl_2026_14_NO_CAR": {
-   "at": "2026-12-10T00:09:07Z",
-   "game": "NO @ CAR",
+  "nfl_2026_14_LA_SF": {
+   "at": "2026-12-11T00:07:37Z",
+   "game": "LA @ SF",
    "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/sean-mcvay-coach-speak-put-230326687.html",
+     "team": "LA",
+     "text": "Myles Garrett (both hamstrings) vows to play; McVay expects him to. Status set Friday.",
+     "total": 0,
+     "type": "injury"
+    },
     {
      "at": "2026-12-09T12:00:00Z",
      "impact": 0,
-     "src": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more",
-     "team": "NO",
-     "text": "Tyler Shough (right shoulder AC sprain) out at least a few more weeks; Spencer Rattler starts.",
+     "src": "https://sports.yahoo.com/nfl/articles/sean-mcvay-coach-speak-put-230326687.html",
+     "team": "LA",
+     "text": "WRs Puka Nacua and Davante Adams remain out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.49erswebzone.com/articles/206046-injury-report-samuel-returns-starters/",
+     "team": "SF",
+     "text": "WR Deebo Samuel (shoulder) limited Thursday; WR Mike Evans (Achilles) and G Dominick Puni did not practise.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "49ers vs. Rams injury report: Deebo Samuel returns",
+     "u": "https://www.49erswebzone.com/articles/206046-injury-report-samuel-returns-starters/"
+    },
+    {
+     "t": "Sean McVay's coach-speak put to test with Myles Garrett update",
+     "u": "https://sports.yahoo.com/nfl/articles/sean-mcvay-coach-speak-put-230326687.html"
+    }
+   ],
+   "summary": "Myles Garrett tweaked both hamstrings against Kansas City but says he will play, and Sean McVay expects him to. The Rams remain without Puka Nacua and Davante Adams. San Francisco's Deebo Samuel returned to limited practice, while Mike Evans (Achilles) and G Dominick Puni sat again."
+  },
+  "nfl_2026_14_MIN_NE": {
+   "at": "2026-12-11T00:07:37Z",
+   "game": "MIN @ NE",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.patriots.com/news/inactives-analysis-dt-christian-barmore-cb-carlton-davis-iii-return-for-patriots-vs-vikings-on-thursday-night-football",
+     "team": "NE",
+     "text": "QB Drake Maye (fibula) inactive; Tommy DeVito makes his third straight start.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.panthers.com/news/ikem-ekwonu-grateful-to-be-back-to-take-part-in-a-special-season",
-     "team": "CAR",
-     "text": "LT Ikem Ekwonu back at practice from a torn patellar tendon; to be activated before season's end, not yet expected to play.",
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://www.patriots.com/news/inactives-analysis-dt-christian-barmore-cb-carlton-davis-iii-return-for-patriots-vs-vikings-on-thursday-night-football",
+     "team": "NE",
+     "text": "CB Carlton Davis III (knee) active after missing three games.",
      "total": 0,
      "type": "return"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday",
-     "team": "CAR",
-     "text": "TE Darren Waller (knee) and LB Patrick Jones (ankle) did not practise; QB Bryce Young (foot) full.",
+     "src": "https://www.patriots.com/news/inactives-analysis-dt-christian-barmore-cb-carlton-davis-iii-return-for-patriots-vs-vikings-on-thursday-night-football",
+     "team": "NE",
+     "text": "DT Christian Barmore back after one missed game; rookie WR Kyle Williams a healthy scratch.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday",
-     "team": "NO",
-     "text": "CB Martin Emerson Jr. (shin) and WR Barion Brown (knee) did not practise Wednesday.",
+     "src": "https://www.vikings.com/news/inactives-patriots-week-14-2026",
+     "team": "MIN",
+     "text": "Inactive: EDGE Andrew Van Ginkel (season-ending surgery), CB Isaiah Rodgers, WR Myles Price, S Jakobe Thomas.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.vikings.com/news/inactives-patriots-week-14-2026",
+     "team": "MIN",
+     "text": "LB Blake Cashman active after missing the past two games.",
+     "total": 0,
+     "type": "return"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
-     "t": "Saints Wednesday Injury Report: Week 14 vs. Panthers",
-     "u": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
+     "t": "Inactives Analysis: Barmore, Davis III return for Patriots vs. Vikings",
+     "u": "https://www.patriots.com/news/inactives-analysis-dt-christian-barmore-cb-carlton-davis-iii-return-for-patriots-vs-vikings-on-thursday-night-football"
     },
     {
-     "t": "Ikem Ekwonu grateful to be back",
-     "u": "https://www.panthers.com/news/ikem-ekwonu-grateful-to-be-back-to-take-part-in-a-special-season"
-    },
-    {
-     "t": "NFL Injury Report: Starting QBs Ruled Out",
-     "u": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more"
+     "t": "Vikings at Patriots Inactives for Week 14 of 2026",
+     "u": "https://www.vikings.com/news/inactives-patriots-week-14-2026"
     }
    ],
-   "summary": "Spencer Rattler starts again for New Orleans with Tyler Shough (shoulder AC sprain) out for weeks. Bryce Young practised fully through a foot issue. Carolina's Ikem Ekwonu returned to practice after a torn patellar tendon but is not expected back yet; TE Darren Waller and LB Patrick Jones sat out Wednesday."
+   "summary": "Kirk Cousins and the 9-3 Vikings visit New England on Thursday night. Drake Maye (fibula) is inactive, so Tommy DeVito makes a third straight start. Minnesota gets LB Blake Cashman back but is without Andrew Van Ginkel and Isaiah Rodgers. The Patriots, winners of two straight, welcome back DT Christian Barmore and CB Carlton Davis III."
+  },
+  "nfl_2026_14_NO_CAR": {
+   "at": "2026-12-11T00:07:37Z",
+   "game": "NO @ CAR",
+   "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+     "team": "NO",
+     "text": "Tyler Shough (right shoulder) missed practice again; Spencer Rattler starts.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+     "team": "NO",
+     "text": "CB Martin Emerson Jr. (shin), WR Barion Brown and RB CJ Donaldson (knees) did not practise Thursday.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+     "team": "CAR",
+     "text": "LB Patrick Jones (ankle) out of practice again; TE Darren Waller, LB Devin Lloyd, Gs Hunt and Lewis limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+     "team": "CAR",
+     "text": "LT Ikem Ekwonu limited in practice as he works back from a torn patellar tendon; not yet activated.",
+     "total": 0,
+     "type": "return"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Saints Thursday Injury Report: 2026 Week 14 vs. Carolina Panthers",
+     "u": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday"
+    }
+   ],
+   "summary": "Spencer Rattler starts again for New Orleans with Tyler Shough (shoulder) out. Bryce Young practised fully again through a foot issue. Carolina's LB Patrick Jones missed a second day, while TE Darren Waller, LB Devin Lloyd and guards Robert Hunt and Damien Lewis were limited. Saints CB Martin Emerson Jr. sat again."
   },
   "nfl_2026_14_NYG_SEA": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "NYG @ SEA",
    "items": [
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-seahawks-week-14",
+     "src": "https://www.si.com/nfl/giants/onsi/giants-injury-report-cam-skattebo-colton-hood-thursday-week-14-01m9gwbq6csm",
      "team": "NYG",
-     "text": "RB Cam Skattebo (calf) and CB Colton Hood (concussion) did not practise Wednesday.",
+     "text": "RB Cam Skattebo (calf) and CB Colton Hood (concussion) returned to limited practice Thursday.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-seahawks-week-14",
+     "src": "https://www.si.com/nfl/giants/onsi/giants-injury-report-cam-skattebo-colton-hood-thursday-week-14-01m9gwbq6csm",
      "team": "NYG",
-     "text": "WR Malik Nabers (heel), OLB Abdul Carter (neck) and RT Jermaine Eluemunor (ankle) limited Wednesday.",
+     "text": "WR Malik Nabers (heel), OLB Abdul Carter (neck) and RT Jermaine Eluemunor (ankle) limited again.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nfl/giants/onsi/giants-injury-report-cam-skattebo-colton-hood-thursday-week-14-01m9gwbq6csm",
+     "team": "SEA",
+     "text": "LB Ernest Jones, RT Abraham Lucas and G Quenton Nelson limited or out of practice early in the week.",
      "total": 0,
      "type": "injury"
     }
@@ -3565,18 +3635,14 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Injury Report: Statuses for Giants vs. Seahawks",
-     "u": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-seahawks-week-14"
-    },
-    {
-     "t": "NFL Week 14 injuries",
-     "u": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
+     "t": "Giants get encouraging injury news as every listed player practices Thursday",
+     "u": "https://www.si.com/nfl/giants/onsi/giants-injury-report-cam-skattebo-colton-hood-thursday-week-14-01m9gwbq6csm"
     }
    ],
-   "summary": "The Giants (7-4-1) visit Seattle (7-5) with J.J. McCarthy off the injury report. RB Cam Skattebo (calf) and CB Colton Hood (concussion) did not practise Wednesday, and Malik Nabers (heel) and Abdul Carter (neck) were limited."
+   "summary": "The Giants (7-4-1) visit Seattle (7-5) with J.J. McCarthy off the injury report and every listed Giant practising Thursday, including RB Cam Skattebo (calf) and CB Colton Hood (concussion) in limited work. Seattle's guards Quenton Nelson and Anthony Bradford and RT Abraham Lucas are on the injury list."
   },
   "nfl_2026_14_TB_BAL": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "TB @ BAL",
    "items": [
     {
@@ -3589,20 +3655,20 @@
      "type": "other"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-9-week-14-2026",
+     "src": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-10-week-14",
      "team": "BAL",
-     "text": "OLB Trey Hendrickson (elbow) and WR Rashod Bateman (illness) did not practise Wednesday; DT Nnamdi Madubuike limited.",
+     "text": "OLB Trey Hendrickson (elbow) and WR Rashod Bateman (illness) missed practice Wednesday and Thursday; DT Nnamdi Madubuike limited.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-9-week-14-2026",
+     "src": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-10-week-14",
      "team": "TB",
-     "text": "WR Chris Godwin Jr. (shoulder), S Antoine Winfield Jr. (ankle) and G Cody Mauch (knee) did not practise Wednesday.",
+     "text": "S Antoine Winfield Jr. (ankle) did not practise Thursday; WR Chris Godwin Jr. and G Cody Mauch limited.",
      "total": 0,
      "type": "injury"
     }
@@ -3610,20 +3676,29 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Buccaneers-Ravens Injury Report Dec. 9",
-     "u": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-9-week-14-2026"
+     "t": "Buccaneers-Ravens Injury Report Dec. 10",
+     "u": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-10-week-14"
     },
     {
-     "t": "NFL Injury Report: Starting QBs Ruled Out",
+     "t": "NFL injury report: starting QBs ruled out, Gibbs uncertainty",
      "u": "https://essentiallysports.com/nfl-active-news-nfl-injury-report-starting-qbs-ruled-out-lions-face-jahmyr-gibbs-uncertainty-more"
     }
    ],
-   "summary": "Baltimore stays with Jacoby Brissett while Lamar Jackson recovers from thumb surgery on injured reserve. The Ravens' pass rush is in question: Trey Hendrickson (elbow) sat out Wednesday along with WR Rashod Bateman. Tampa Bay held out WR Chris Godwin Jr., S Antoine Winfield Jr. and G Cody Mauch."
+   "summary": "Baltimore stays with Jacoby Brissett while Lamar Jackson recovers from thumb surgery on injured reserve. The Ravens' pass rush is in doubt: Trey Hendrickson (elbow) missed practice again Thursday, as did WR Rashod Bateman. Tampa Bay's S Antoine Winfield Jr. sat again, while Chris Godwin Jr. and G Cody Mauch were limited."
   },
   "nfl_2026_14_TEN_DET": {
-   "at": "2026-12-10T00:09:07Z",
+   "at": "2026-12-11T00:07:37Z",
    "game": "TEN @ DET",
    "items": [
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.detroitlions.com/news/lions-vs-titans-practice-report-dec-10-gibbs-sewell-moore",
+     "team": "DET",
+     "text": "RB Jahmyr Gibbs (ankle) did not practise Wednesday or Thursday.",
+     "total": 0,
+     "type": "injury"
+    },
     {
      "at": "2026-12-07T12:00:00Z",
      "impact": 0,
@@ -3634,20 +3709,11 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-09T12:00:00Z",
+     "at": "2026-12-10T12:00:00Z",
      "impact": 0,
-     "src": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
+     "src": "https://www.detroitlions.com/news/lions-vs-titans-practice-report-dec-10-gibbs-sewell-moore",
      "team": "DET",
-     "text": "RB Jahmyr Gibbs (low ankle sprain) did not practise Wednesday; day-to-day.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-09T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
-     "team": "DET",
-     "text": "RB Isiah Pacheco practised fully and could return from injured reserve if Gibbs sits.",
+     "text": "RB Isiah Pacheco (back) full in practice again; could be activated from injured reserve if Gibbs sits.",
      "total": 0,
      "type": "other"
     }
@@ -3655,20 +3721,20 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Lions OT Sewell has chance to return in six weeks",
-     "u": "https://www.tsn.ca/nfl/article/lions-ot-sewell-knee-has-chance-to-return-in-six-weeks-rb-gibbs-ankle-sore-n1-50715988/"
+     "t": "Titans vs. Lions practice report: Thursday, Dec. 10",
+     "u": "https://www.detroitlions.com/news/lions-vs-titans-practice-report-dec-10-gibbs-sewell-moore"
     },
     {
-     "t": "NFL Week 14 injuries: Gibbs, Burrow, Skattebo",
-     "u": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
+     "t": "Lions OT Sewell has chance to return in six weeks",
+     "u": "https://www.tsn.ca/nfl/article/lions-ot-sewell-knee-has-chance-to-return-in-six-weeks-rb-gibbs-ankle-sore-n1-50715988/"
     }
    ],
-   "summary": "Detroit lost RT Penei Sewell to an MCL sprain that could keep him out until the postseason, and Jahmyr Gibbs (low ankle sprain) did not practise Wednesday, though Dan Campbell said he feels better. If Gibbs sits, Isiah Pacheco, a full participant, could come off injured reserve. Aidan Hutchinson remains out for the season."
+   "summary": "Detroit is without RT Penei Sewell (MCL sprain), and Jahmyr Gibbs (low ankle sprain) missed a second straight practice Thursday. Isiah Pacheco practised fully again and could come off injured reserve if Gibbs sits. Aidan Hutchinson remains out for the season."
   }
  },
  "meta": {
-  "at": "2026-12-10T17:05:38Z",
-  "games": 18,
-  "note": "MIN@NE refreshed, Thursday's 13 NBA games and 4 Sunday EPL matches."
+  "at": "2026-12-11T00:10:00Z",
+  "games": 19,
+  "note": "Thursday practice reports for NFL Week 14, MIN-NE inactives, and Saturday/Sunday Premier League team news; NBA notes still fresh."
  }
 }
