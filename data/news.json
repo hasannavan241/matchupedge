@@ -347,15 +347,15 @@
    "summary": "Arsenal, winless in four league games, are still without Bukayo Saka, who Mikel Arteta says is a week or ten days from training. Martin Zubimendi should be available. Bournemouth arrive missing Juanlu Sanchez, Alex Toth and Julian Araujo."
   },
   "epl_401879205": {
-   "at": "2026-12-13T00:04:21Z",
+   "at": "2026-12-14T00:10:00Z",
    "game": "Hull City v Tottenham",
    "items": [
     {
      "at": "2026-12-11T12:00:00Z",
      "impact": -0.12,
-     "src": "https://thefalse9.com/2026/12/hull-city-news-today-11-december-2026.html",
+     "src": "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-on-the-chances-of-joe-gelhardt-returning-for-hull-city-to-face-spurs-9499287",
      "team": "Hull City",
-     "text": "Elliot Stroud (calf), Matt Targett (ankle) and Hidemasa Morita (groin) out for at least a month.",
+     "text": "Elliot Stroud (calf), Matt Targett (ankle) and Hidemasa Morita (groin) out for about another month.",
      "total": 0,
      "type": "injury"
     },
@@ -371,9 +371,9 @@
     {
      "at": "2026-12-11T12:00:00Z",
      "impact": 0,
-     "src": "https://thefalse9.com/2026/12/hull-city-news-today-11-december-2026.html",
+     "src": "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-on-the-chances-of-joe-gelhardt-returning-for-hull-city-to-face-spurs-9499287",
      "team": "Hull City",
-     "text": "Joe Gelhardt in contention after missing four matches with a thigh injury.",
+     "text": "Joe Gelhardt expected back in full training after missing four matches with a thigh injury.",
      "total": 0,
      "type": "return"
     },
@@ -382,7 +382,7 @@
      "impact": 0,
      "src": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/super-six-for-spurs-as-de-zerbi-issues-injury-update-before-hull_610922.html",
      "team": "Tottenham",
-     "text": "Mathys Tel available; Van de Ven, Maddison and Tonali have no big problems.",
+     "text": "Mathys Tel available after an Achilles injury; Van de Ven, Maddison and Tonali have no big problems.",
      "total": 0,
      "type": "return"
     },
@@ -396,17 +396,34 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-11T12:00:00Z",
-     "impact": -0.03,
-     "src": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/",
+     "at": "2026-12-12T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-on-the-chances-of-joe-gelhardt-returning-for-hull-city-to-face-spurs-9499287",
      "team": "Hull City",
-     "text": "Iroegbunam, Matazo and Vaz also on the injury list.",
+     "text": "Tim Iroegbunam out long-term after hamstring surgery; Jakirovic reports no new injuries.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-10T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.soccernews.com/de-zerbi-reveals-injury-return-dates-for-spurs-attacking-trio/409835/",
+     "team": "Tottenham",
+     "text": "Wilson Odobert and Xavi Simons still out with knee injuries from last season.",
      "total": 0,
      "type": "injury"
     }
    ],
    "lg": "epl",
    "sources": [
+    {
+     "t": "Sergej Jakirovic on the chances of Joe Gelhardt returning to face Spurs",
+     "u": "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-on-the-chances-of-joe-gelhardt-returning-for-hull-city-to-face-spurs-9499287"
+    },
+    {
+     "t": "De Zerbi reveals injury return dates for Spurs attacking trio",
+     "u": "https://www.soccernews.com/de-zerbi-reveals-injury-return-dates-for-spurs-attacking-trio/409835/"
+    },
     {
      "t": "Hull City News Today (11 December)",
      "u": "https://thefalse9.com/2026/12/hull-city-news-today-11-december-2026.html"
@@ -2071,104 +2088,6 @@
    ],
    "summary": "Both teams try to bounce back on Monday night. Seattle stays with Sam Darnold and gets LG Quenton Nelson back after three missed games, but are without RT Abe Lucas, RG Anthony Bradford and DE Jarran Reed. Dallas activated OLB Malachi Lawrence from IR and RG Tyler Booker is active, while TE Jake Ferguson and WR KaVontae Turpin sit."
   },
-  "nfl_2026_13_HOU_PIT": {
-   "at": "2026-12-07T00:03:47Z",
-   "game": "HOU @ PIT",
-   "items": [
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/",
-     "team": "PIT",
-     "text": "Aaron Rodgers was released; Mason Rudolph starts at QB, with Will Howard (no NFL snaps) now his backup.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-01T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/",
-     "team": "PIT",
-     "text": "Rodgers left amid tension with McCarthy over changing plays at the line; McCarthy says the offense will shift toward the run.",
-     "total": 0,
-     "type": "drama"
-    },
-    {
-     "at": "2026-12-04T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.wpxi.com/news/local/steelers-are-still-adjusting-new-normal-after-aaron-rodgers-exit-surging-houston-visits/R35DNMEMTVDZFIYTLM5C2BDVUM/",
-     "team": "HOU",
-     "text": "DE Will Anderson, the NFL sack leader, is expected to play after an eye injury.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-06T12:00:00Z",
-     "impact": 0,
-     "src": "https://steelersdepot.com/2026/12/steelers-vs-texans-inactives-for-week-13/",
-     "team": "PIT",
-     "text": "Inactive: OLB Jack Sawyer (knee), CB Brandin Echols (quad). Pittman Jr. and Freiermuth are not on the inactive list.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-06T12:00:00Z",
-     "impact": 0,
-     "src": "https://steelersdepot.com/2026/12/steelers-vs-texans-inactives-for-week-13/",
-     "team": "PIT",
-     "text": "Rookie G Gennings Dunker, activated from IR after missing one game, is active for his first game of the season.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-06T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
-     "team": "HOU",
-     "text": "Inactive: DE Danielle Hunter, WRs Boutte and Remigio, LB Hansen, and OL Braden Smith, Wyatt Teller and Blake Fisher.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-06T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
-     "team": "HOU",
-     "text": "WRs Marvin Harrison Jr. and Tank Dell, both questionable, are not on the inactive list.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-04T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.wpxi.com/news/local/steelers-are-still-adjusting-new-normal-after-aaron-rodgers-exit-surging-houston-visits/R35DNMEMTVDZFIYTLM5C2BDVUM/",
-     "team": "HOU",
-     "text": "DE Will Anderson, the NFL sack leader, is expected to play after an eye injury.",
-     "total": 0,
-     "type": "other"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Texans Inactives: Week 13 at Pittsburgh Steelers",
-     "u": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers"
-    },
-    {
-     "t": "Steelers Vs Texans: Inactives For Week 13",
-     "u": "https://steelersdepot.com/2026/12/steelers-vs-texans-inactives-for-week-13/"
-    },
-    {
-     "t": "Steelers offense under Mason Rudolph",
-     "u": "https://www.post-gazette.com/sports/steelers/steelers-offense-mason-rudolph-BJSM2N6WDJE2LPRNW3XDCZMKLE/"
-    },
-    {
-     "t": "Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits",
-     "u": "https://www.wpxi.com/news/local/steelers-are-still-adjusting-new-normal-after-aaron-rodgers-exit-surging-houston-visits/R35DNMEMTVDZFIYTLM5C2BDVUM/"
-    }
-   ],
-   "summary": "Mason Rudolph starts for Pittsburgh after Aaron Rodgers' release, with Mike McCarthy leaning on the run. The Steelers are without EDGE Jack Sawyer and CB Brandin Echols. Houston are missing Danielle Hunter and three offensive linemen, Braden Smith, Wyatt Teller and Blake Fisher, but Marvin Harrison Jr. and Tank Dell are not inactive."
-  },
   "nfl_2026_14_ATL_CLE": {
    "at": "2026-12-13T17:06:06Z",
    "game": "ATL @ CLE",
@@ -2232,24 +2151,42 @@
    "summary": "Andy Dalton starts for Atlanta with Michael Penix Jr. on injured reserve, and TE Kyle Pitts is active. Cleveland's Shedeur Sanders plays without RB Quinshon Judkins (concussion); WR Isaiah Bond is a healthy scratch."
   },
   "nfl_2026_14_BUF_GB": {
-   "at": "2026-12-13T17:06:06Z",
+   "at": "2026-12-14T00:10:00Z",
    "game": "BUF @ GB",
    "items": [
+    {
+     "at": "2026-12-14T00:00:00Z",
+     "impact": 0,
+     "src": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
+     "team": "GB",
+     "text": "Inactive: G Aaron Banks, WR Skyy Moore, CB Benjamin St-Juste, RB MarShawn Lloyd. C Sean Rhyan active.",
+     "total": 0,
+     "type": "injury"
+    },
     {
      "at": "2026-12-13T12:00:00Z",
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html",
      "team": "GB",
-     "text": "RB Josh Jacobs (finger, ankle) cleared to play; WR Skyy Moore out, guards Banks and Rhyan questionable.",
+     "text": "RB Josh Jacobs (finger, ankle) cleared to play.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-11T12:00:00Z",
+     "at": "2026-12-14T00:00:00Z",
      "impact": 0,
-     "src": "https://lombardiave.com/packers-vs-bills-final-injury-report-greg-rousseau-01m9kea5j2x0",
+     "src": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
+     "team": "GB",
+     "text": "DT Jonathan Ford, recently activated off injured reserve, is active.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-14T00:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/bills-release-inactives-for-snf-vs-packers",
      "team": "BUF",
-     "text": "OLB Greg Rousseau (knee) ruled out, Buffalo's only player with a game status.",
+     "text": "OLB Greg Rousseau (knee) inactive as expected; Bills otherwise mostly healthy.",
      "total": 0,
      "type": "injury"
     },
@@ -2258,23 +2195,36 @@
      "impact": 0,
      "src": null,
      "team": "BUF",
-     "text": "LT Dion Dawkins back to full practice after a personal absence.",
+     "text": "LT Dion Dawkins back after a personal absence.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-12-13T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/bills-release-inactives-for-snf-vs-packers",
+     "team": "BUF",
+     "text": "Buffalo holds a one-game lead over Denver for the AFC's No. 1 seed.",
+     "total": 0,
+     "type": "motivation"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
-     "t": "bills defense gets bad news 141833431.html",
-     "u": "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html"
+     "t": "Packers-Bills Week 14 inactives",
+     "u": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026"
     },
     {
-     "t": "packers vs bills final injury report greg rousseau 01m9kea5j2x0",
-     "u": "https://lombardiave.com/packers-vs-bills-final-injury-report-greg-rousseau-01m9kea5j2x0"
+     "t": "Bills release inactives for SNF vs. Packers",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/bills-release-inactives-for-snf-vs-packers"
+    },
+    {
+     "t": "Bills defense gets bad news",
+     "u": "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html"
     }
    ],
-   "summary": "Green Bay's Josh Jacobs is good to go despite finger and ankle injuries. Buffalo is without edge rusher Greg Rousseau but has LT Dion Dawkins back after a personal absence."
+   "summary": "Buffalo arrives nearly at full strength, missing only edge rusher Greg Rousseau among its regulars, as it tries to hold a one-game lead for the AFC's top seed. Green Bay has Josh Jacobs and center Sean Rhyan active but is without guard Aaron Banks and WR Skyy Moore."
   },
   "nfl_2026_14_CHI_MIA": {
    "at": "2026-12-13T17:06:06Z",
@@ -2854,7 +2804,7 @@
    "summary": "J.J. McCarthy starts for the Giants, who say WR Malik Nabers will play through a finger injury and get RB Cam Skattebo back from a calf injury. Seattle rules out RT Abraham Lucas and CB Nehemiah Pritchett, while G Quenton Nelson will play."
   },
   "nfl_2026_14_PIT_JAX": {
-   "at": "2026-12-13T17:06:06Z",
+   "at": "2026-12-14T00:10:00Z",
    "game": "PIT @ JAX",
    "items": [
     {
@@ -2894,11 +2844,11 @@
      "type": "motivation"
     },
     {
-     "at": "2026-12-11T12:00:00Z",
+     "at": "2026-12-13T12:00:00Z",
      "impact": 0,
-     "src": "https://www.steelers.com/news/week-14-injury-report-jaguars",
+     "src": "https://www.steelers.com/team/injury-report/week/reg-14",
      "team": "PIT",
-     "text": "CB Brandin Echols (quad) and LB Jack Sawyer (knee) missed Friday; TE Darnell Washington and RB Rico Dowdle full. Watt and Heyward rested.",
+     "text": "CBs Brandin Echols and Donte Kent and LB Jack Sawyer ruled out; RB Rico Dowdle questionable (concussion, illness).",
      "total": 0,
      "type": "injury"
     }
@@ -2906,19 +2856,19 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "jaguars rule parker washington jk dobbins play",
+     "t": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
      "u": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play"
     },
     {
-     "t": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/",
+     "t": "Steelers thriving despite recent upheaval",
      "u": "https://www.thebig1050.com/2026/12/10/steelers-thriving-despite-recent-upheaval-entering-clash-with-jaguars/"
     },
     {
-     "t": "week 14 injury report jaguars",
-     "u": "https://www.steelers.com/news/week-14-injury-report-jaguars"
+     "t": "Steelers Week 14 injury report",
+     "u": "https://www.steelers.com/team/injury-report/week/reg-14"
     }
    ],
-   "summary": "Two 8-4 teams meet Monday night. Mason Rudolph makes his first road start since Pittsburgh moved on from Aaron Rodgers. Jacksonville rules out leading receiver Parker Washington for a third straight game, lists Bhayshul Tuten as questionable and will play newly signed RB J.K. Dobbins."
+   "summary": "Two 8-4 teams meet Monday night. Mason Rudolph makes his first road start since Pittsburgh moved on from Aaron Rodgers, with RB Rico Dowdle questionable and two corners out. Jacksonville rules out leading receiver Parker Washington for a third straight game, lists Bhayshul Tuten as questionable and will play newly signed RB J.K. Dobbins."
   },
   "nfl_2026_14_TB_BAL": {
    "at": "2026-12-13T17:06:06Z",
@@ -3025,8 +2975,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-13T17:06:06Z",
-  "games": 21,
-  "note": "Week 14 Sunday inactives for 9 early NFL games, updates for 5 later NFL games, 6 NBA games and Palace v United."
+  "at": "2026-12-14T00:12:00Z",
+  "games": 3,
+  "note": "BUF@GB inactives, PIT@JAX injury report, Hull v Spurs team news refreshed."
  }
 }
