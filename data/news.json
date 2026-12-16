@@ -3265,6 +3265,60 @@
    ],
    "summary": "Detroit is without RB Jahmyr Gibbs, inactive with an ankle sprain, and RT Penei Sewell; the Lions activated Isiah Pacheco from injured reserve to share carries with Sione Vaki. Tennessee plays without LT Dan Moore Jr., so James Hudson III starts."
   },
+  "nfl_2026_15_SEA_PHI": {
+   "at": "2026-12-16T00:10:00Z",
+   "game": "SEA @ PHI",
+   "items": [
+    {
+     "at": "2026-12-15T19:28:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/breaking-news/article/eagles-qb-joe-milton-will-remain-the-starter-in-week-15-head-coach-nick-sirianni-confirms-192634989.html",
+     "team": "PHI",
+     "text": "Sirianni confirms Joe Milton III stays the starter despite being pulled at Indianapolis; Jalen Hurts is out for the season (blood clots).",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-15T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.yardbarker.com/nfl/articles/seattle_seahawks_week_15_preview_at_eagles_4_truths_and_1_lie_before_saturdays_game/s1_17615_44716390",
+     "team": "SEA",
+     "text": "Safety Ty Okada likely to miss time with what Macdonald called a bone fracture in his knee.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-15T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.yardbarker.com/nfl/articles/seattle_seahawks_week_15_preview_at_eagles_4_truths_and_1_lie_before_saturdays_game/s1_17615_44716390",
+     "team": "SEA",
+     "text": "CB Nehemiah Pritchett (hamstring) has missed three straight games; Irvin Charles in concussion protocol but may play.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-15T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.yardbarker.com/nfl/articles/seattle_seahawks_week_15_preview_at_eagles_4_truths_and_1_lie_before_saturdays_game/s1_17615_44716390",
+     "team": "SEA",
+     "text": "Seattle holds the NFC No. 7 seed, one game ahead of the Rams and Packers.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Eagles QB Joe Milton will remain the starter in Week 15, head coach Nick Sirianni confirms",
+     "u": "https://sports.yahoo.com/nfl/breaking-news/article/eagles-qb-joe-milton-will-remain-the-starter-in-week-15-head-coach-nick-sirianni-confirms-192634989.html"
+    },
+    {
+     "t": "Seattle Seahawks Week 15 Preview at Eagles: 4 Truths and 1 Lie Before Saturday's Game",
+     "u": "https://www.yardbarker.com/nfl/articles/seattle_seahawks_week_15_preview_at_eagles_4_truths_and_1_lie_before_saturdays_game/s1_17615_44716390"
+    }
+   ],
+   "summary": "Seattle (8-5) arrives holding the NFC's No. 7 seed by one game after two straight blowout wins. Philadelphia (4-9) is coming off a 27-0 loss at Indianapolis and stays with Joe Milton III at quarterback, with Jalen Hurts out for the season. Seattle's secondary is thinned, with safety Ty Okada hurt."
+  },
   "nfl_2026_15_SF_LAC": {
    "at": "2026-12-15T17:03:58Z",
    "game": "SF @ LAC",
@@ -3356,8 +3410,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-15T17:03:58Z",
-  "games": 3,
-  "note": "SF@LAC injury estimates; SA@CLE and DEN@POR injury lists, no adjustments"
+  "at": "2026-12-16T00:10:00Z",
+  "games": 1,
+  "note": "Evening run: SEA @ PHI added; other games not yet due."
  }
 }
