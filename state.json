@@ -1,0 +1,239 @@
+{
+ "inputs": "b716cfd1d49f",
+ "live": {
+  "inj_n": 196,
+  "inj_at": "2026-12-19T15:47:53Z",
+  "nba_inj_n": 116,
+  "nba_inj_at": "2026-12-19T15:47:53Z",
+  "qb_n": 32,
+  "qb_at": "2026-12-19T15:47:53Z",
+  "wx_n": 10,
+  "epl_dates": 56,
+  "epl_at": "2026-12-19T15:47:53Z",
+  "errors": []
+ },
+ "refit": false,
+ "season": 2026,
+ "week": 15,
+ "games": 15,
+ "players": 282,
+ "built": "2026-12-19T15:47:56Z",
+ "kickoffs": [
+  "2026-12-19T22:00:00Z",
+  "2026-12-20T01:20:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T18:00:00Z",
+  "2026-12-20T21:05:00Z",
+  "2026-12-20T21:25:00Z",
+  "2026-12-20T21:25:00Z",
+  "2026-12-21T01:20:00Z",
+  "2026-12-22T01:15:00Z"
+ ],
+ "made": "2026-12-19 09:47 CT",
+ "ts": "2026-12-19T15:47:56Z",
+ "fingerprint": {
+  "games": "8362a0076068",
+  "players": "ed5a6be85d24"
+ },
+ "record": {
+  "saved": 160,
+  "graded": 144,
+  "won": 103,
+  "lost": 41
+ },
+ "nba": {
+  "season": 2027,
+  "dates": [
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "games": 14,
+  "players": 261,
+  "tips": [
+   "2026-12-19T23:00:00Z",
+   "2026-12-20T00:00:00Z",
+   "2026-12-20T01:00:00Z",
+   "2026-12-20T02:00:00Z",
+   "2026-12-20T20:00:00Z",
+   "2026-12-20T20:30:00Z",
+   "2026-12-20T21:00:00Z",
+   "2026-12-20T23:00:00Z",
+   "2026-12-20T23:00:00Z",
+   "2026-12-21T00:00:00Z",
+   "2026-12-21T00:00:00Z",
+   "2026-12-21T01:00:00Z",
+   "2026-12-21T01:00:00Z",
+   "2026-12-21T03:00:00Z"
+  ],
+  "inj_n": 116,
+  "fingerprint": {
+   "games": "6c7e6bec7fd4",
+   "players": "93fe6736cdc8"
+  },
+  "record": {
+   "saved": 425,
+   "graded": 411,
+   "won": 262,
+   "lost": 149
+  }
+ },
+ "epl": {
+  "season": 2026,
+  "dates": [
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21"
+  ],
+  "games": 6,
+  "src": "espn",
+  "kickoffs": [
+   "2026-12-19T17:30:00Z",
+   "2026-12-20T14:00:00Z",
+   "2026-12-20T14:00:00Z",
+   "2026-12-20T14:00:00Z",
+   "2026-12-20T16:30:00Z",
+   "2026-12-21T20:00:00Z"
+  ],
+  "fingerprint": {
+   "games": "71a3cc24998f"
+  },
+  "record": {
+   "saved": 83,
+   "graded": 74,
+   "won": 34,
+   "lost": 40
+  }
+ },
+ "ok": true,
+ "at": "2026-12-19T15:47:50Z",
+ "took": 71,
+ "steps": [
+  [
+   "download",
+   1.9,
+   "season 2026",
+   true
+  ],
+  [
+   "nba download",
+   0.3,
+   "season 2027",
+   true
+  ],
+  [
+   "epl download",
+   0.7,
+   "season 2026-27",
+   true
+  ],
+  [
+   "live inputs",
+   2.9,
+   "196 NFL injury listings, 116 NBA, depth charts for 32 teams, 10 forecasts, EPL scoreboard for 56 dates",
+   true
+  ],
+  [
+   "epl players",
+   0.5,
+   "2025-26 complete (380 matches); 2026-27: 151 matches (0 new); teamsheets for 0 of 1 matches starting soon",
+   true
+  ],
+  [
+   "model",
+   0.1,
+   "model is current: fitted on 3771 games through 2026_15_SF_LAC",
+   true
+  ],
+  [
+   "grade",
+   0.0,
+   "0 newly graded",
+   true
+  ],
+  [
+   "build",
+   30.6,
+   "season 2026 week 15: 15 games, 282 players (picks 8362a0076068, players ed5a6be85d24)",
+   true
+  ],
+  [
+   "check",
+   13.0,
+   "page ok",
+   true
+  ],
+  [
+   "save picks",
+   0.0,
+   "0 picks saved or changed; 160 on record, 103-41 graded",
+   true
+  ],
+  [
+   "nba model",
+   0.1,
+   "model is current: fitted on 15890 games through 2026-12-18",
+   true
+  ],
+  [
+   "nba grade",
+   0.1,
+   "0 newly graded",
+   true
+  ],
+  [
+   "nba build",
+   6.2,
+   "14 games on 2026-12-19 and 2026-12-20, 261 players, 116 listed injured (picks 6c7e6bec7fd4, players 93fe6736cdc8)",
+   true
+  ],
+  [
+   "nba check",
+   6.7,
+   "nba page ok",
+   true
+  ],
+  [
+   "nba save picks",
+   0.0,
+   "0 picks saved or changed; 425 on record, 262-149 graded",
+   true
+  ],
+  [
+   "epl model",
+   0.9,
+   "model is current: fitted on 24141 matches through 2026-12-19",
+   true
+  ],
+  [
+   "epl grade",
+   0.0,
+   "0 newly graded",
+   true
+  ],
+  [
+   "epl build",
+   2.5,
+   "6 matches on 2026-12-19, 2026-12-20, 2026-12-21 from the espn schedule (picks 71a3cc24998f)",
+   true
+  ],
+  [
+   "epl check",
+   4.4,
+   "epl page ok",
+   true
+  ],
+  [
+   "epl save picks",
+   0.0,
+   "0 picks saved or changed; 83 on record, 34-40 graded",
+   true
+  ]
+ ],
+ "errors": []
+}
