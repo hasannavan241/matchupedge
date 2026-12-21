@@ -484,7 +484,7 @@
    "summary": "Sixth-placed Leeds, fresh from a 0-0 draw at Liverpool, host 16th-placed Fulham, winless in five. Fulham are without the suspended Calvin Bassey and a long injury list. Leeds miss Aaronson, Joseph and Okafor; Calvert-Lewin, Gudmundsson and Justin are doubts after knocks, while Anton Stach is back in training."
   },
   "epl_401879202": {
-   "at": "2026-12-20T00:04:35Z",
+   "at": "2026-12-21T00:03:50Z",
    "game": "Chelsea v Aston Villa",
    "items": [
     {
@@ -2862,82 +2862,6 @@
    ],
    "summary": "Indiana is without Tyrese Haliburton for an extended stretch after he re-aggravated his left hamstring. The Clippers held out Aaron Gordon for a reason unrelated to injury on Friday, Bradley Beal has yet to debut, and Brandon Ingram and Isaiah Jackson are day to day with head contusions."
   },
-  "nfl_2026_14_BUF_GB": {
-   "at": "2026-12-14T00:10:00Z",
-   "game": "BUF @ GB",
-   "items": [
-    {
-     "at": "2026-12-14T00:00:00Z",
-     "impact": 0,
-     "src": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
-     "team": "GB",
-     "text": "Inactive: G Aaron Banks, WR Skyy Moore, CB Benjamin St-Juste, RB MarShawn Lloyd. C Sean Rhyan active.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-13T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html",
-     "team": "GB",
-     "text": "RB Josh Jacobs (finger, ankle) cleared to play.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-14T00:00:00Z",
-     "impact": 0,
-     "src": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
-     "team": "GB",
-     "text": "DT Jonathan Ford, recently activated off injured reserve, is active.",
-     "total": 0,
-     "type": "return"
-    },
-    {
-     "at": "2026-12-14T00:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/bills-release-inactives-for-snf-vs-packers",
-     "team": "BUF",
-     "text": "OLB Greg Rousseau (knee) inactive as expected; Bills otherwise mostly healthy.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-10T12:00:00Z",
-     "impact": 0,
-     "src": null,
-     "team": "BUF",
-     "text": "LT Dion Dawkins back after a personal absence.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-13T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/bills-release-inactives-for-snf-vs-packers",
-     "team": "BUF",
-     "text": "Buffalo holds a one-game lead over Denver for the AFC's No. 1 seed.",
-     "total": 0,
-     "type": "motivation"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Packers-Bills Week 14 inactives",
-     "u": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026"
-    },
-    {
-     "t": "Bills release inactives for SNF vs. Packers",
-     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/bills-release-inactives-for-snf-vs-packers"
-    },
-    {
-     "t": "Bills defense gets bad news",
-     "u": "https://sports.yahoo.com/nfl/articles/bills-defense-gets-bad-news-141833431.html"
-    }
-   ],
-   "summary": "Buffalo arrives nearly at full strength, missing only edge rusher Greg Rousseau among its regulars, as it tries to hold a one-game lead for the AFC's top seed. Green Bay has Josh Jacobs and center Sean Rhyan active but is without guard Aaron Banks and WR Skyy Moore."
-  },
   "nfl_2026_14_PIT_JAX": {
    "at": "2026-12-15T00:10:00Z",
    "game": "PIT @ JAX",
@@ -3487,7 +3411,7 @@
    "summary": "Denver, closing in on a playoff berth, visits Las Vegas and rookie Fernando Mendoza. The Broncos ruled out only OLB Jonathon Cooper (ankle). TE Brock Bowers has no game status for the Raiders; WR Jack Bech, G Trey Zuhn, DT JJ Pegues and CB Darrell Luter Jr. are questionable."
   },
   "nfl_2026_15_DET_MIN": {
-   "at": "2026-12-20T17:20:00Z",
+   "at": "2026-12-21T00:03:50Z",
    "game": "DET @ MIN",
    "items": [
     {
@@ -3527,11 +3451,11 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-18T12:00:00Z",
+     "at": "2026-12-21T00:00:00Z",
      "impact": 0,
-     "src": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+     "src": "https://heavy.com/sports/nfl/minnesota-vikings/tj-hockenson-injury-update-lions/",
      "team": "MIN",
-     "text": "Edge Andrew Van Ginkel on IR. TE T.J. Hockenson (chest/illness) questionable is the only Vikings designation.",
+     "text": "Edge Andrew Van Ginkel on IR. TE T.J. Hockenson (chest/illness) was questionable but is active.",
      "total": 0,
      "type": "injury"
     }
@@ -3553,9 +3477,13 @@
     {
      "t": "Final Vikings Against Lions Injury Report for Week 15 of 2026",
      "u": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season"
+    },
+    {
+     "t": "Vikings' T.J. Hockenson Officially Active vs. Lions",
+     "u": "https://heavy.com/sports/nfl/minnesota-vikings/tj-hockenson-injury-update-lions/"
     }
    ],
-   "summary": "A Sunday night NFC North clash with playoff stakes: Kirk Cousins and the Vikings can clinch a postseason spot with a win. Detroit's line is depleted, with Penei Sewell on IR and Blake Miller out, and RB Isiah Pacheco is out, though Jahmyr Gibbs returns. Minnesota lost Andrew Van Ginkel to IR; T.J. Hockenson is questionable."
+   "summary": "A Sunday night NFC North clash with playoff stakes: Kirk Cousins and the Vikings can clinch a postseason spot with a win. Detroit's line is depleted, with Penei Sewell on IR and Blake Miller out, and RB Isiah Pacheco is out, though Jahmyr Gibbs returns. Minnesota lost Andrew Van Ginkel to IR; T.J. Hockenson is active despite chest and illness issues."
   },
   "nfl_2026_15_IND_TEN": {
    "at": "2026-12-20T17:20:00Z",
@@ -3778,24 +3706,33 @@
    "summary": "Miami activated QB Malik Willis from injured reserve on Saturday, and he is expected to start against his former team after missing five games, with Kyle McCord as the fallback. Green Bay ruled out DTs Karl Brooks (now on IR) and Warren Brinson, CB Brandon Cisse and edge Collin Oliver, and is without TE Tucker Kraft. Josh Jacobs is good to go."
   },
   "nfl_2026_15_NE_KC": {
-   "at": "2026-12-20T17:20:00Z",
+   "at": "2026-12-21T00:03:50Z",
    "game": "NE @ KC",
    "items": [
     {
-     "at": "2026-12-14T12:00:00Z",
+     "at": "2026-12-20T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/tommy-devito-clears-air-status-004335689.html",
+     "src": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs",
      "team": "NE",
-     "text": "Drake Maye (fibula) out a fourth straight game; Tommy DeVito (ribs) has said he expects to play.",
+     "text": "Drake Maye (fibula) ruled out for a fourth straight game; Tommy DeVito (chest/ribs) is questionable and expected to start.",
      "total": 0,
      "type": "other"
     },
     {
-     "at": "2026-12-14T12:00:00Z",
+     "at": "2026-12-20T12:00:00Z",
      "impact": 0,
-     "src": "https://www.profootballrumors.com/2026/12/patriots-qb-drake-maye-to-miss-week-15-tommy-devito-expected-to-play",
+     "src": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs",
      "team": "NE",
-     "text": "Rookie OL Caleb Lomu hurt his knee and could go on injured reserve.",
+     "text": "RB TreVeyon Henderson (illness) moved to out Saturday; rookie T Caleb Lomu (knee) also out. WR DeMario Douglas questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-20T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs",
+     "team": "KC",
+     "text": "No Chiefs ruled out; OL Jaylon Moore and CB L'Jarius Sneed among five listed questionable.",
      "total": 0,
      "type": "injury"
     },
@@ -3812,6 +3749,10 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "Week 15 Injury Report: Patriots at Chiefs",
+     "u": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs"
+    },
+    {
      "t": "Patriots QB Drake Maye To Miss Week 15; Tommy DeVito Expected To Play",
      "u": "https://www.profootballrumors.com/2026/12/patriots-qb-drake-maye-to-miss-week-15-tommy-devito-expected-to-play"
     },
@@ -3824,7 +3765,7 @@
      "u": "https://sports.yahoo.com/nfl/articles/tommy-devito-clears-air-status-004335689.html"
     }
    ],
-   "summary": "New England (7-6), just outside the playoff picture, visits 9-4 Kansas City on Monday night. Drake Maye (fractured fibula) misses a fourth straight game, so Tommy DeVito, 2-1 as a starter, is expected to play through a rib injury. Rookie lineman Caleb Lomu hurt his knee and could go on injured reserve."
+   "summary": "New England (7-6), just outside the playoff picture, visits 9-4 Kansas City on Monday night. Drake Maye (fibula) misses a fourth straight game, so Tommy DeVito is expected to start despite a chest injury that has him questionable. The Patriots also lose RB TreVeyon Henderson to illness; Kansas City has no one ruled out."
   },
   "nfl_2026_15_NO_TB": {
    "at": "2026-12-20T17:20:00Z",
@@ -4077,8 +4018,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-20T17:25:00Z",
-  "games": 23,
-  "note": "Week 15 NFL refresh with active-list news; 10 NBA games added from team injury reports."
+  "at": "2026-12-21T00:15:00Z",
+  "games": 3,
+  "note": "Updated DET@MIN (Hockenson active), NE@KC (Henderson out), Chelsea v Villa; NBA docs still fresh."
  }
 }
