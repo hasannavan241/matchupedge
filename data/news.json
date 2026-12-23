@@ -1,5 +1,109 @@
 {
  "docs": {
+  "epl_401878731": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "Tottenham v Bournemouth",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html",
+     "team": "Tottenham",
+     "text": "Tosin Adarabioyo (calf) is out for 10 to 15 days, De Zerbi said.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html",
+     "team": "Tottenham",
+     "text": "Savio (hamstring) has missed five league games and stays out; no surgery needed.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html",
+     "team": "Tottenham",
+     "text": "Luca Williams-Barnett is available again after being rested for fatigue at Liverpool.",
+     "total": 0,
+     "type": "return"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Tottenham vs Bournemouth: Roberto De Zerbi reveals Spurs fitness boost in four-man injury update",
+     "u": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html"
+    },
+    {
+     "t": "Which Premier League players are banned for Boxing Day? - ESPN",
+     "u": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day"
+    }
+   ],
+   "summary": "Spurs, beaten 2-1 at Liverpool, get Luca Williams-Barnett back but remain without Tosin Adarabioyo (calf), Savio, Mudryk and long-term absentees Odobert and Simons. Bournemouth have no players suspended."
+  },
+  "epl_401878734": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "Fulham v Brighton",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+     "team": "Fulham",
+     "text": "Shea Charles is suspended after his fifth yellow card.",
+     "total": 0,
+     "type": "suspension"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Which Premier League players are banned for Boxing Day? - ESPN",
+     "u": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day"
+    }
+   ],
+   "summary": "Fulham are without midfielder Shea Charles, who is suspended. Brighton have no players banned. Managers' pre-match news is still to come."
+  },
+  "epl_401878737": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "Aston Villa v Leeds",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+     "team": "Aston Villa",
+     "text": "Joao Gomes is suspended after a second-yellow red card at Chelsea.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+     "team": "Leeds",
+     "text": "Captain Ethan Ampadu is banned after his fifth booking of the season.",
+     "total": 0,
+     "type": "suspension"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Which Premier League players are banned for Boxing Day? - ESPN",
+     "u": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day"
+    },
+    {
+     "t": "Chelsea 0-2 Aston Villa: Alysson scores twice but escapes red card as Joao Gomes sent off",
+     "u": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors"
+    }
+   ],
+   "summary": "Both sides lose a key midfielder to suspension. Villa's Joao Gomes was sent off in the 2-0 win at Chelsea and misses out, while Alysson's red was downgraded so he is available. Leeds captain Ethan Ampadu is banned after reaching five bookings."
+  },
   "epl_401878738": {
    "at": "2026-12-19T17:06:15Z",
    "game": "Sunderland v Crystal Palace",
@@ -201,6 +305,70 @@
     }
    ],
    "summary": "Bournemouth, 11th, have lost four straight league games and played a Carabao Cup quarter-final at Liverpool on Wednesday. Marco Rose says the side must not lose its identity during the winless run. Coventry, 15th, have lost two in a row, including 6-0 at Aston Villa, and are without Haji Wright, Josh Eccles and Luke Woolfenden."
+  },
+  "epl_401879196": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "Ipswich v Brentford",
+   "items": [
+    {
+     "at": "2026-12-20T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://thefalse9.com/2026/12/ipswich-news-today-23-december-2026.html",
+     "team": "Ipswich",
+     "text": "Gary O'Neil sacked on 20 Dec after a 4-0 loss at Brighton; Ipswich close to appointing Anthony Barry.",
+     "total": 0,
+     "type": "coach"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": -0.15,
+     "src": "https://thefalse9.com/2026/12/ipswich-news-today-23-december-2026.html",
+     "team": "Brentford",
+     "text": "Goalkeeper Caoimhin Kelleher is banned after a straight red vs Newcastle; Hakon Valdimarsson expected to start.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://thefalse9.com/2026/12/ipswich-news-today-23-december-2026.html",
+     "team": "Ipswich",
+     "text": "Darnell Furlong (knee) and Exequiel Palacios (hamstring) are out; Leif Davis and Jaden Philogene are ill.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Ipswich Town News Today: Anthony Barry Close, Goalkeeper Targets and Kelleher Ban (23 December)",
+     "u": "https://thefalse9.com/2026/12/ipswich-news-today-23-december-2026.html"
+    }
+   ],
+   "summary": "Ipswich sacked Gary O'Neil after a 4-0 loss at Brighton and are close to appointing Anthony Barry. Brentford lose goalkeeper Caoimhin Kelleher to a red-card ban, so Hakon Valdimarsson is expected in goal. Ipswich miss Furlong and Palacios; Davis and Philogene have illness."
+  },
+  "epl_401879197": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "Everton v Sunderland",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+     "team": "Everton",
+     "text": "James Garner is suspended after his fifth yellow card.",
+     "total": 0,
+     "type": "suspension"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Which Premier League players are banned for Boxing Day? - ESPN",
+     "u": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day"
+    }
+   ],
+   "summary": "Everton will be without midfielder James Garner, who is suspended after his fifth booking. Sunderland have no players banned. Managers' pre-match news is still to come."
   },
   "epl_401879198": {
    "at": "2026-12-19T17:06:15Z",
@@ -664,434 +832,6 @@
     }
    ],
    "summary": "Bottom-three Man United visit the Emirates on Sunday. Mauricio Pochettino is still without Yoro, Baleba, Sesko and Ugarte, and Cunha, De Ligt and Lisandro Martinez are being assessed; Ayden Heaven is fit and Rashford and Mainoo are back in contention. Arteta says Bukayo Saka will train 'pretty soon' but gave no date."
-  },
-  "nba_401910117": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "WSH @ BOS",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "BOS",
-     "text": "Derrick White doubtful (rest); Payton Pritchard probable (personal reasons).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "WSH",
-     "text": "Alex Sarr questionable (left foot inflammation); Champagnie and Vukcevic out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    },
-    {
-     "t": "Boston plays Washington, seeks 7th straight win",
-     "u": "https://www.foxsports.com/articles/nba/boston-plays-washington-seeks-7th-straight-win"
-    }
-   ],
-   "summary": "Boston, second in the East, hosts Washington again two nights after their last meeting. Derrick White is doubtful for rest and Payton Pritchard is probable after missing time for personal reasons. Washington is without Justin Champagnie and Tristan Vukcevic, and Alex Sarr is questionable with foot inflammation."
-  },
-  "nba_401910118": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "LAC @ CHA",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "CHA",
-     "text": "Kon Knueppel out (left hamstring strain).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "LAC",
-     "text": "Bradley Beal out (right knee, load management); Jordan Miller out (shoulder surgery).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Charlotte hosts the Clippers without rookie Kon Knueppel (hamstring). The Clippers rest Bradley Beal (knee, load management) and are without Jordan Miller after shoulder surgery; Brandon Ingram and Darius Garland are not on the report."
-  },
-  "nba_401910119": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "PHX @ DET",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "DET",
-     "text": "Cade Cunningham out (right knee tendinopathy); Jalen Duren questionable (hamstring, ankle).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "PHX",
-     "text": "Mark Williams and Collin Gillespie out; Luke Kennard doubtful (neck/back sprain).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Detroit is short-handed: Cade Cunningham (knee tendinopathy), Paul Reed and Javonte Green are out and Jalen Duren is questionable with hamstring and ankle sprains. Phoenix is without Mark Williams, Collin Gillespie and Koa Peat, with Luke Kennard doubtful; Devin Booker is not listed."
-  },
-  "nba_401910120": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "GS @ IND",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "GS",
-     "text": "Stephen Curry is not on the official injury report for this game.",
-     "total": 0,
-     "type": "other"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "GS",
-     "text": "Kristaps Porzingis out (not with team); Draymond Green questionable (shoulder).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "IND",
-     "text": "Tyrese Haliburton questionable (right calf tightness); Quenton Jackson out (Jones fracture).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Golden State visits Indiana without Jimmy Butler (ACL), Moses Moody and Kristaps Porzingis, who is not with the team. Stephen Curry is not on the official report, and Draymond Green is questionable with a shoulder impingement. Tyrese Haliburton is questionable with calf tightness."
-  },
-  "nba_401910121": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "CLE @ ORL",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "ORL",
-     "text": "Paolo Banchero (high ankle sprain) and Franz Wagner (ankle sprain) are out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Orlando is without both Paolo Banchero (high ankle sprain) and Franz Wagner (ankle sprain), plus Jonathan Isaac. Cleveland had not yet filed its report Wednesday morning."
-  },
-  "nba_401910122": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "DAL @ BKN",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "DAL",
-     "text": "Kyrie Irving questionable (left thumb splint); P.J. Washington doubtful (finger sprain).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "BKN",
-     "text": "Nolan Traore (hamstring) out; Day'Ron Sharpe probable (knee soreness).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Dallas brings Cooper Flagg to Brooklyn, but Kyrie Irving is questionable with a thumb splint and P.J. Washington is doubtful with a finger sprain; Dereck Lively II remains out. Brooklyn is without Nolan Traore and Moritz Wagner, and Day'Ron Sharpe is probable."
-  },
-  "nba_401910123": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "SA @ TOR",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "TOR",
-     "text": "Kawhi Leonard out (left knee, load management); Collin Murray-Boyles questionable (shin).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-10T12:00:00Z",
-     "impact": 0,
-     "src": "https://bleacherreport.com/articles/25543812-victor-wembanyama-injury-update-latest-spurs-stars-knee-status-nba-cup-final-vs-celtics",
-     "team": "SA",
-     "text": "Victor Wembanyama had a left knee contusion before the NBA Cup final; Spurs report not yet filed.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    },
-    {
-     "t": "Victor Wembanyama injury update ahead of NBA Cup final vs Celtics",
-     "u": "https://bleacherreport.com/articles/25543812-victor-wembanyama-injury-update-latest-spurs-stars-knee-status-nba-cup-final-vs-celtics"
-    }
-   ],
-   "summary": "Toronto rests Kawhi Leonard (knee, load management) and is without Trayce Jackson-Davis; Collin Murray-Boyles is questionable. San Antonio had not filed its report Wednesday morning; Victor Wembanyama was dealing with a knee contusion before the NBA Cup final."
-  },
-  "nba_401910124": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "UTAH @ CHI",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "UTAH",
-     "text": "Darryn Peterson out (right adductor strain); Josh Green out (ankle).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "CHI",
-     "text": "Caleb Wilson out (right metacarpal fracture).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Utah visits Chicago without rookie Darryn Peterson (adductor) and Josh Green; Lauri Markkanen and Jaren Jackson Jr. are not listed. Chicago is without Caleb Wilson (hand fracture), and Leonard Miller is questionable with illness."
-  },
-  "nba_401910125": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "MIA @ MEM",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "MEM",
-     "text": "Ty Jerome (hamstring), Cameron Boozer (ankle), GG Jackson and Karim Lopez are out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "MIA",
-     "text": "Pelle Larsson available (ankle sprain); Nikola Jovic questionable (elbow).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Miami has Giannis Antetokounmpo and Bam Adebayo, and Pelle Larsson is available despite an ankle sprain; Nikola Jovic is questionable. Memphis is thin, missing Ty Jerome, Cameron Boozer, GG Jackson and Karim Lopez."
-  },
-  "nba_401910126": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "NY @ NO",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "NY",
-     "text": "Miles McBride, Jordan Clarkson and Mohamed Diawara are out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "NO",
-     "text": "Bennedict Mathurin out (plantar fasciitis); Zion Williamson not listed.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "New York's core of Jalen Brunson, Karl-Anthony Towns and OG Anunoby is off the report; Miles McBride and Jordan Clarkson are out. New Orleans has Zion Williamson but is without Bennedict Mathurin."
-  },
-  "nba_401910127": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "SAC @ OKC",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "OKC",
-     "text": "Chet Holmgren, Jalen Williams and Cason Wallace out; Isaiah Hartenstein questionable (back).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "SAC",
-     "text": "Keegan Murray questionable (ankle, load management); Ben Simmons out.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Oklahoma City is without Chet Holmgren, Jalen Williams and Cason Wallace, and Isaiah Hartenstein is questionable with back spasms; Shai Gilgeous-Alexander is not listed. Sacramento's Keegan Murray is questionable for load management."
-  },
-  "nba_401910128": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "MIL @ HOU",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "HOU",
-     "text": "Alperen Sengun questionable (illness).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16",
-     "team": "MIL",
-     "text": "Myles Turner (MCL sprain) and Jaime Jaquez Jr. (ankle) out; Kyle Kuzma probable.",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ],
-   "summary": "Houston's Alperen Sengun is questionable with an illness. Milwaukee is without Myles Turner (MCL sprain) and Jaime Jaquez Jr., while Kyle Kuzma is probable."
-  },
-  "nba_401910129": {
-   "at": "2026-12-16T17:06:00Z",
-   "game": "LAL @ MIN",
-   "items": [
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nba/articles/lakers-vs-timberwolves-injury-report-131119888.html",
-     "team": "LAL",
-     "text": "Luka Doncic questionable (right calf contusion).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-16T13:15:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nba/articles/lakers-vs-timberwolves-injury-report-131119888.html",
-     "team": "MIN",
-     "text": "Anthony Edwards out (right knee arthroscopy); Donte DiVincenzo out (Achilles).",
-     "total": 0,
-     "type": "injury"
-    }
-   ],
-   "lg": "nba",
-   "sources": [
-    {
-     "t": "NBA injury report: Doncic, Irving listed on Wednesday, December 16",
-     "u": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    },
-    {
-     "t": "Lakers vs. Timberwolves Injury Report: 3 Players Ruled Out",
-     "u": "https://sports.yahoo.com/nba/articles/lakers-vs-timberwolves-injury-report-131119888.html"
-    }
-   ],
-   "summary": "Minnesota remains without Anthony Edwards after knee arthroscopy and Donte DiVincenzo. The Lakers' Luka Doncic is questionable with a right calf contusion, the key swing for this game; Bronny James is out ill."
   },
   "nba_401910130": {
    "at": "2026-12-17T17:07:00Z",
@@ -2708,6 +2448,435 @@
    ],
    "summary": "Golden State lists five players as questionable, including Stephen Curry (elbow) and Draymond Green (abdominal), with a game against the Clippers on Wednesday. Butler, Moody and Porzingis are out. Dallas is without Kyrie Irving, P.J. Washington and Dereck Lively II, leaning on Cooper Flagg."
   },
+  "nba_401910172": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "DET @ ATL",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "ATL",
+     "text": "Jalen Johnson (ankle), CJ McCollum (calf) and Aaron Wiggins (Achilles) are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Atlanta is short-handed: Jalen Johnson, CJ McCollum and Aaron Wiggins are out. Detroit's report had not been filed; the site has Cade Cunningham and Jalen Duren out."
+  },
+  "nba_401910173": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "CHA @ ORL",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "ORL",
+     "text": "Paolo Banchero (ankle) and Franz Wagner (ankle) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "CHA",
+     "text": "Kon Knueppel (hamstring) and Moussa Diabate (concussion-like symptoms) are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Orlando is without both Paolo Banchero (high ankle sprain) and Franz Wagner (ankle). Charlotte is missing Kon Knueppel (hamstring) and Moussa Diabate (concussion-like symptoms)."
+  },
+  "nba_401910174": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "CLE @ WSH",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "CLE",
+     "text": "Peyton Watson (low back) and Jaylon Tyson (ankle) are questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Cleveland has its core of Mitchell, Harden, Mobley and Allen available; Peyton Watson (back) and Jaylon Tyson (ankle) are questionable. Washington's report had not been filed."
+  },
+  "nba_401910175": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "POR @ BOS",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "POR",
+     "text": "Ja Morant is doubtful (nasal fracture); Damian Lillard and Shaedon Sharpe are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "BOS",
+     "text": "Neemias Queta (knee bone bruise) is probable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Portland is missing Damian Lillard (calf) and Shaedon Sharpe (knee), and Ja Morant is doubtful with a nasal fracture. Boston is close to full strength; Neemias Queta is probable."
+  },
+  "nba_401910176": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "SA @ BKN",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "SA",
+     "text": "De'Aaron Fox and Keldon Johnson (hamstrings) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "BKN",
+     "text": "Day'Ron Sharpe (hip) is questionable; Nolan Traore is out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "San Antonio plays without De'Aaron Fox and Keldon Johnson (both hamstring), but Victor Wembanyama is not on the report. Brooklyn's Day'Ron Sharpe is questionable with a hip impingement."
+  },
+  "nba_401910177": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "CHI @ MIA",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "CHI",
+     "text": "Jalen Smith (calf) is out; Caleb Wilson (hand fracture) is doubtful.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Miami is healthy, with Andrew Wiggins available through back spasms. Chicago is without Jalen Smith (calf), and Caleb Wilson is doubtful with a hand fracture."
+  },
+  "nba_401910178": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "UTAH @ NY",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "NY",
+     "text": "Jalen Brunson (wrist) is questionable; Clarkson, McBride and Shamet are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "UTAH",
+     "text": "Darryn Peterson (adductor) and Josh Green (ankle) are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "New York's Jalen Brunson is questionable with a sore wrist, and the Knicks are missing bench pieces Clarkson, McBride and Shamet. Utah is without rookie Darryn Peterson (adductor)."
+  },
+  "nba_401910179": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "HOU @ PHI",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "PHI",
+     "text": "LeBron James (back) and Joel Embiid (ankle) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "HOU",
+     "text": "Jabari Smith Jr. (ankle) is out; Tari Eason and Marcus Smart are questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    },
+    {
+     "t": "LeBron James, Joel Embiid out as Houston also deals with key health issues",
+     "u": "https://sports.yahoo.com/nba/articles/lebron-james-joel-embiid-houston-155605929.html"
+    }
+   ],
+   "summary": "Philadelphia is without both LeBron James (back) and Joel Embiid (ankle). Houston is missing Jabari Smith Jr. (ankle), with Tari Eason and Marcus Smart questionable."
+  },
+  "nba_401910180": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "TOR @ MEM",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "MEM",
+     "text": "Ty Jerome (hamstring) is out; Jaylen Wells doubtful and Cedric Coward questionable (neck).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Memphis is thin: Ty Jerome, GG Jackson and others are out, Jaylen Wells is doubtful and Cedric Coward questionable with neck soreness. Toronto's report had not been filed; the site has Kawhi Leonard and Scottie Barnes out."
+  },
+  "nba_401910181": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "MIN @ MIL",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nba/articles/struggling-bucks-sack-suspended-exec-001816358.html",
+     "team": "MIL",
+     "text": "Bucks fired GM Jon Horst after an NBA suspension and loss of two first-round picks; team on an 8-game skid.",
+     "total": 0,
+     "type": "drama"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "MIL",
+     "text": "Myles Turner (MCL) and Jaime Jaquez Jr. (ankle) are out; Tyler Herro (back) is questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "MIN",
+     "text": "Anthony Edwards (knee arthroscopy) is out; Bones Hyland is questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    },
+    {
+     "t": "Struggling Bucks sack suspended exec Horst",
+     "u": "https://sports.yahoo.com/nba/articles/struggling-bucks-sack-suspended-exec-001816358.html"
+    }
+   ],
+   "summary": "Milwaukee (5-26) has lost eight straight and fired GM Jon Horst after a league suspension over a cap violation; coach Taylor Jenkins keeps the owners' support. Myles Turner and Jaime Jaquez Jr. are out, Tyler Herro questionable. Minnesota is without Anthony Edwards."
+  },
+  "nba_401910182": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "OKC @ NO",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "NO",
+     "text": "Bennedict Mathurin (plantar fasciitis) is out; Karlo Matkovic is questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Oklahoma City is missing Chet Holmgren, Jalen Williams and others, per the site; the Thunder's report had not been filed. New Orleans has Zion Williamson available; Bennedict Mathurin is out."
+  },
+  "nba_401910183": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "IND @ PHX",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "PHX",
+     "text": "Miles Bridges (foot/ankle) and Collin Gillespie (ankle) are questionable; Brooks and Williams out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "IND",
+     "text": "Tyrese Haliburton (hamstring) is out; Ivica Zubac (ankle) is questionable.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Indiana is without Tyrese Haliburton (hamstring), with Ivica Zubac questionable. Phoenix is missing Dillon Brooks and Mark Williams, and Miles Bridges is questionable with a foot/ankle sprain."
+  },
+  "nba_401910184": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "DEN @ LAL",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "DEN",
+     "text": "Trevon Brazile (thumb) is out; no other Nuggets regulars are listed.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    },
+    {
+     "t": "Nuggets visit Lakers on Prime Video, with Los Angeles on a five-game win streak",
+     "u": "https://hoopsnightly.com/games/2026-12-23-den-at-lal"
+    }
+   ],
+   "summary": "A marquee meeting with both teams near full strength: Jokic, Murray and Doncic are all off the report. The Lakers bring a five-game win streak; Denver is missing only Trevon Brazile."
+  },
+  "nba_401910185": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "DAL @ SAC",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "SAC",
+     "text": "Domantas Sabonis (thigh) is questionable; Keegan Murray (ankle) is out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "Sacramento's Domantas Sabonis is questionable with thigh soreness and Keegan Murray is out. Dallas' report had not been filed; the site has Kyrie Irving out."
+  },
+  "nba_401910186": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "GS @ LAC",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23",
+     "team": "LAC",
+     "text": "Bradley Beal (knee), Jordan Miller and Keaton Wagler are out.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nba",
+   "sources": [
+    {
+     "t": "NBA injury report: LeBron, Embiid listed on Wednesday, December 23",
+     "u": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+    }
+   ],
+   "summary": "The Clippers are without Bradley Beal (knee) and Jordan Miller. Golden State's report had not been filed; the site has Stephen Curry day-to-day and Jimmy Butler out."
+  },
   "nfl_2026_15_ATL_WAS": {
    "at": "2026-12-20T17:20:00Z",
    "game": "ATL @ WAS",
@@ -3989,7 +4158,7 @@
    "summary": "Green Bay visits Chicago on Christmas Day on a short week. The Bears' eight-game winning streak ended in Buffalo, and their secondary is thin: Kyler Gordon, Clark Phillips, Elijah Hicks and Dillon Thieneman all missed Tuesday's practice. TE Colston Loveland returned to practice. Josh Jacobs and Christian Watson were limited for Green Bay, which is without TE Tucker Kraft (IR)."
   },
   "nfl_2026_16_HOU_PHI": {
-   "at": "2026-12-22T17:25:00Z",
+   "at": "2026-12-23T17:07:00Z",
    "game": "HOU @ PHI",
    "items": [
     {
@@ -4002,6 +4171,15 @@
      "type": "other"
     },
     {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/",
+     "team": "PHI",
+     "text": "Saquon Barkley (neck) is doubtful after missing Tuesday's practice.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
      "at": null,
      "impact": 0,
      "src": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
@@ -4011,20 +4189,20 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/c-j-stroud-texans-bad-075855954.html",
+     "src": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/",
      "team": "HOU",
-     "text": "Texans (5-9) are effectively eliminated after New England's last-second win and have lost three in a row.",
+     "text": "Will Anderson Jr. (foot) was limited but is probable; Tank Dell (abdomen) also probable.",
      "total": 0,
-     "type": "motivation"
+     "type": "injury"
     },
     {
      "at": "2026-12-22T12:00:00Z",
      "impact": 0,
-     "src": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
-     "team": "PHI",
-     "text": "Eagles (4-10) are well outside the playoff picture.",
+     "src": "https://sports.yahoo.com/nfl/articles/c-j-stroud-texans-bad-075855954.html",
+     "team": "HOU",
+     "text": "Texans (5-9) are effectively eliminated and have lost three in a row.",
      "total": 0,
      "type": "motivation"
     }
@@ -4036,28 +4214,37 @@
      "u": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/"
     },
     {
-     "t": "C.J. Stroud, Texans Get Bad News Before Showdown With Eagles",
-     "u": "https://sports.yahoo.com/nfl/articles/c-j-stroud-texans-bad-075855954.html"
+     "t": "NFL Christmas Injury Report: Watson Probable, Barkley Doubtful",
+     "u": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
     },
     {
-     "t": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start",
-     "u": "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee"
+     "t": "C.J. Stroud, Texans Get Bad News Before Showdown With Eagles",
+     "u": "https://sports.yahoo.com/nfl/articles/c-j-stroud-texans-bad-075855954.html"
     }
    ],
-   "summary": "Two teams out of the playoff race meet on Christmas Eve. Philadelphia (4-10) starts Tanner McKee, Sirianni confirmed, with Joe Milton (high ankle sprain) and Jalen Hurts (blood clots) sidelined. Houston (5-9) has lost three straight and was effectively eliminated last weekend."
+   "summary": "Two teams out of the playoff race meet on Christmas Eve. Philadelphia (4-10) starts Tanner McKee with Joe Milton (high ankle sprain) and Jalen Hurts (blood clots) out, and Saquon Barkley is doubtful with a neck injury. Houston (5-9) has lost three straight; Will Anderson Jr. and Tank Dell are expected to play."
   },
   "nfl_2026_16_LA_SEA": {
-   "at": "2026-12-22T17:25:00Z",
+   "at": "2026-12-23T17:07:00Z",
    "game": "LA @ SEA",
    "items": [
     {
-     "at": "2026-12-21T12:00:00Z",
+     "at": "2026-12-22T12:00:00Z",
      "impact": 0.4,
-     "src": "https://cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window",
+     "src": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
      "team": "LA",
-     "text": "Rams opened Davante Adams' practice window and hope he plays; he hasn't played since Week 6 (hamstring). Not yet confirmed.",
+     "text": "Davante Adams (hamstring) practiced limited after coming off IR; out since Week 6, the Rams hope he plays, maybe on a pitch count.",
      "total": 0,
      "type": "return"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+     "team": "LA",
+     "text": "Myles Garrett (knee) and Byron Young (thigh) did not practice Tuesday.",
+     "total": 0,
+     "type": "injury"
     },
     {
      "at": null,
@@ -4065,6 +4252,15 @@
      "src": "https://cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window",
      "team": "LA",
      "text": "Puka Nacua is on injured reserve for the rest of the season with a knee injury.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+     "team": "SEA",
+     "text": "Zach Charbonnet (concussion), Quenton Nelson (knee) and Josh Jobe (knee) did not practice Tuesday.",
      "total": 0,
      "type": "injury"
     },
@@ -4081,16 +4277,56 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
+     "t": "Week 16 Injury Report: Rams at Seahawks",
+     "u": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
+    },
+    {
+     "t": "Davante Adams injury update: Rams open up WR's practice window",
      "u": "https://cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window"
+    },
+    {
+     "t": "NFL Christmas Injury Report: Watson Probable, Barkley Doubtful",
+     "u": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
     }
    ],
-   "summary": "A Christmas night NFC West game with playoff stakes. The Rams (8-6) sit just behind Seattle and outside the playoff picture. They opened Davante Adams' practice window and hope he returns from a hamstring injury that has kept him out since Week 6; Puka Nacua is out for the season."
+   "summary": "A Christmas night NFC West game with playoff stakes: the Rams (8-6) sit just behind Seattle. Davante Adams, out since Week 6 with a hamstring injury, was limited in practice off injured reserve and the Rams hope he plays, possibly on a pitch count. Myles Garrett and Byron Young missed practice; Seattle's Charbonnet, Nelson and Jobe are questionable."
+  },
+  "nfl_2026_16_WAS_MIN": {
+   "at": "2026-12-23T17:07:00Z",
+   "game": "WAS @ MIN",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.commanders.com/news/commanders-vs-vikings-preview-christmas-road-trip",
+     "team": "WAS",
+     "text": "Kicker Drew Stevens went on injured reserve; Washington signed K Riley Patterson.",
+     "total": 0,
+     "type": "loss"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.commanders.com/news/commanders-vs-vikings-preview-christmas-road-trip",
+     "team": "WAS",
+     "text": "Commanders (6-7-1) lost 22-21 to Atlanta in Week 15.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Commanders vs. Vikings preview",
+     "u": "https://www.commanders.com/news/commanders-vs-vikings-preview-christmas-road-trip"
+    }
+   ],
+   "summary": "Washington (6-7-1) visits Minnesota on Saturday night after a 22-21 loss to Atlanta. Jayden Daniels leads the Commanders and Kirk Cousins the Vikings. Washington put kicker Drew Stevens on injured reserve and signed Riley Patterson. No other major news yet."
   }
  },
  "meta": {
-  "at": "2026-12-23T00:21:00Z",
-  "games": 3,
-  "note": "3 NFL (GB@CHI, BUF@DEN refresh; CIN@IND new); NBA docs current; no EPL match within 72h"
+  "at": "2026-12-23T17:08:00Z",
+  "games": 23,
+  "note": "3 NFL, 15 NBA (Dec 23 slate), 5 EPL Boxing Day; EPL press conferences still to come."
  }
 }
