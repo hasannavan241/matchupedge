@@ -3792,33 +3792,33 @@
    "summary": "NFC West champion San Francisco visits an eliminated Chargers team on Thursday night. Mike Evans (Achilles) and Deebo Samuel (shoulder) are active for the 49ers, but CB Deommodore Lenoir is inactive. The Chargers activated safety Derwin James from injured reserve; he has not played since Sept. 27. LB Daiyan Henley and RB Kimani Vidal are out."
   },
   "nfl_2026_16_BUF_DEN": {
-   "at": "2026-12-22T00:04:19Z",
+   "at": "2026-12-23T00:20:00Z",
    "game": "BUF @ DEN",
    "items": [
     {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.denverbroncos.com/news/injuryreport/injury-report-t-mike-mcglinchey-estimated-as-limited-4-broncos-listed-as-nonparticipants-as-denver-begins-prep-for-week-16-game-vs-bills",
+     "team": "DEN",
+     "text": "LB Alex Singleton and OLB Jonathon Cooper (ankles) were estimated as non-participants Tuesday; RT Mike McGlinchey (ankle) limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.denverbroncos.com/news/injuryreport/injury-report-t-mike-mcglinchey-estimated-as-limited-4-broncos-listed-as-nonparticipants-as-denver-begins-prep-for-week-16-game-vs-bills",
+     "team": "DEN",
+     "text": "S JL Skinner and DL Eyioma Uwazurike (illness) also missed Tuesday's walkthrough.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
      "at": "2026-12-20T12:00:00Z",
      "impact": 0,
-     "src": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections",
+     "src": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/",
      "team": "BUF",
-     "text": "Edge Greg Rousseau (knee) missed a second straight game; Joe Brady is hopeful he plays Friday.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-21T03:52:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/broncos-coach-sean-payton-gives-035237499.html",
-     "team": "DEN",
-     "text": "LB Alex Singleton (ankle) left the Raiders game; Sean Payton would only say \"We'll see.\"",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-20T12:00:00Z",
-     "impact": 0,
-     "src": "https://athlonsports.com/nfl/broncos-alex-singleton-mike-mcglinchey-ankle-injuries-bills",
-     "team": "DEN",
-     "text": "RT Mike McGlinchey also hurt his ankle vs. Las Vegas; OLB Jonathon Cooper was already out.",
+     "text": "Edge Greg Rousseau (knee) has missed two games; Joe Brady is hopeful he plays Friday.",
      "total": 0,
      "type": "injury"
     },
@@ -3830,35 +3830,107 @@
      "text": "The Bills have already clinched the AFC East.",
      "total": 0,
      "type": "motivation"
+    },
+    {
+     "at": "2026-12-20T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/",
+     "team": "DEN",
+     "text": "Denver leads the AFC West and has won eight of its last nine.",
+     "total": 0,
+     "type": "motivation"
     }
    ],
    "lg": "nfl",
    "sources": [
     {
+     "t": "Injury Report: T Mike McGlinchey estimated as limited, 4 Broncos listed as nonparticipants",
+     "u": "https://www.denverbroncos.com/news/injuryreport/injury-report-t-mike-mcglinchey-estimated-as-limited-4-broncos-listed-as-nonparticipants-as-denver-begins-prep-for-week-16-game-vs-bills"
+    },
+    {
+     "t": "Bills hope to get Greg Rousseau back for Christmas Day game in Denver",
+     "u": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/"
+    },
+    {
      "t": "Bills Coaching Notes: Rousseau's status, Brady's play-calling & Leonhard's Denver connections",
      "u": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
-    },
-    {
-     "t": "Broncos Coach Sean Payton Gives Ominous Response to Alex Singleton Injury",
-     "u": "https://sports.yahoo.com/nfl/articles/broncos-coach-sean-payton-gives-035237499.html"
-    },
-    {
-     "t": "Broncos LB Alex Singleton, RT Mike McGlinchey Suffer Ankle Injuries in Win Over Raiders",
-     "u": "https://athlonsports.com/nfl/broncos-alex-singleton-mike-mcglinchey-ankle-injuries-bills"
     }
    ],
-   "summary": "Buffalo, which clinched the AFC East by beating Chicago 34-28, visits Denver on Christmas. Edge Greg Rousseau (knee) has missed two games and Joe Brady is hopeful he plays. Denver edged the Raiders 31-30 but lost LB Alex Singleton and RT Mike McGlinchey to ankle injuries, with OLB Jonathon Cooper already out."
+   "summary": "Buffalo, the AFC East champion after beating Chicago 34-28, visits Denver on Christmas. The Broncos lead the AFC West and have won eight of nine, but LB Alex Singleton and OLB Jonathon Cooper (ankles) missed Tuesday's practice and RT Mike McGlinchey was limited. The Bills hope edge Greg Rousseau (knee) returns after two missed games."
+  },
+  "nfl_2026_16_CIN_IND": {
+   "at": "2026-12-23T00:20:00Z",
+   "game": "CIN @ IND",
+   "items": [
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-soreness-limited-colts-zac-taylor/74773166",
+     "team": "CIN",
+     "text": "QB Joe Burrow has soreness in \"his body\" and will likely be limited in all practices this week.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.bengals.com/news/scouting-report-week-16-2026-indianapolis-colts",
+     "team": "IND",
+     "text": "LB CJ Allen and DT Grover Stewart were placed on injured reserve Tuesday; CB Sauce Gardner (neck) on IR since Dec. 14.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": null,
+     "impact": 0,
+     "src": "https://www.bengals.com/news/scouting-report-week-16-2026-indianapolis-colts",
+     "team": "IND",
+     "text": "Anthony Richardson starts at QB; the Colts released Daniel Jones and turned to him in Week 13.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-soreness-limited-colts-zac-taylor/74773166",
+     "team": "CIN",
+     "text": "The Bengals are trying to hold their place in the AFC playoff race.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Taylor: Burrow dealing with soreness, will be limited in run up to Colts game",
+     "u": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-soreness-limited-colts-zac-taylor/74773166"
+    },
+    {
+     "t": "Bengals Week 16 scouting report: Indianapolis Colts",
+     "u": "https://www.bengals.com/news/scouting-report-week-16-2026-indianapolis-colts"
+    }
+   ],
+   "summary": "Cincinnati visits Indianapolis while fighting for an AFC playoff spot. Zac Taylor said Joe Burrow has general soreness and will likely be limited in practice all week; Joe Flacco is the backup. The 4-10 Colts start Anthony Richardson and just put LB CJ Allen and DT Grover Stewart on injured reserve, with CB Sauce Gardner on IR since Dec. 14."
   },
   "nfl_2026_16_GB_CHI": {
-   "at": "2026-12-22T00:04:19Z",
+   "at": "2026-12-23T00:20:00Z",
    "game": "GB @ CHI",
    "items": [
     {
-     "at": "2026-12-20T12:00:00Z",
+     "at": "2026-12-22T12:00:00Z",
      "impact": 0,
-     "src": "https://www.cbssports.com/fantasy/football/news/bears-kyler-gordon-unlikely-to-play-in-week-16/",
+     "src": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving",
      "team": "CHI",
-     "text": "Secondary depleted: CB Kyler Gordon (hamstring) unlikely; S Dillon Thieneman (concussion), S Elijah Hicks (toe) hurt in Buffalo.",
+     "text": "DBs Kyler Gordon, Clark Phillips, Elijah Hicks and Dillon Thieneman did not practice Tuesday; Ben Johnson doesn't expect Gordon to play.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": 0,
+     "src": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving",
+     "team": "CHI",
+     "text": "TE Colston Loveland (MCL) practiced, limited, for the first time since Thanksgiving; he may still sit Friday.",
      "total": 0,
      "type": "injury"
     },
@@ -3867,18 +3939,18 @@
      "impact": 0,
      "src": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
      "team": "CHI",
-     "text": "LB Devin Bush (torn ACL) is out for the season; CB Clark Phillips III and S Cam Lewis also out last week.",
+     "text": "LB Devin Bush (torn ACL) is out for the season.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-20T12:00:00Z",
+     "at": "2026-12-22T12:00:00Z",
      "impact": 0,
-     "src": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
-     "team": "CHI",
-     "text": "Ben Johnson said the Bears may turn to the practice squad or free agency to fill defensive back spots.",
+     "src": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026",
+     "team": "GB",
+     "text": "RB Josh Jacobs and WR Christian Watson were limited Tuesday; CB Brandon Cisse did not practice.",
      "total": 0,
-     "type": "other"
+     "type": "injury"
     },
     {
      "at": null,
@@ -3902,19 +3974,19 @@
    "lg": "nfl",
    "sources": [
     {
+     "t": "Bears injury report: TE Colston Loveland returns to practice for first time since Thanksgiving",
+     "u": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving"
+    },
+    {
+     "t": "Packers-Bears Injury Report (Dec. 22, 2026)",
+     "u": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+    },
+    {
      "t": "Bears' injury woes in secondary mount as Bills snap eight-game winning streak",
      "u": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills"
-    },
-    {
-     "t": "Bears' Kyler Gordon: Unlikely to play in Week 16",
-     "u": "https://www.cbssports.com/fantasy/football/news/bears-kyler-gordon-unlikely-to-play-in-week-16/"
-    },
-    {
-     "t": "Inbox: The situation matters",
-     "u": "https://packers.com/news/inbox-the-situation-matters-dec-21-2026"
     }
    ],
-   "summary": "Green Bay visits Chicago on Christmas Day on a short week. The Bears had an eight-game winning streak snapped 34-28 in Buffalo and are badly short in the secondary, with Kyler Gordon, Dillon Thieneman and others hurt. The Packers, coming off a home win over Miami, are without TE Tucker Kraft (IR)."
+   "summary": "Green Bay visits Chicago on Christmas Day on a short week. The Bears' eight-game winning streak ended in Buffalo, and their secondary is thin: Kyler Gordon, Clark Phillips, Elijah Hicks and Dillon Thieneman all missed Tuesday's practice. TE Colston Loveland returned to practice. Josh Jacobs and Christian Watson were limited for Green Bay, which is without TE Tucker Kraft (IR)."
   },
   "nfl_2026_16_HOU_PHI": {
    "at": "2026-12-22T17:25:00Z",
@@ -4017,8 +4089,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-22T17:25:00Z",
-  "games": 5,
-  "note": "2 NFL (HOU@PHI refresh, LA@SEA new), 3 NBA for Dec 22; no EPL match within 72h"
+  "at": "2026-12-23T00:21:00Z",
+  "games": 3,
+  "note": "3 NFL (GB@CHI, BUF@DEN refresh; CIN@IND new); NBA docs current; no EPL match within 72h"
  }
 }
