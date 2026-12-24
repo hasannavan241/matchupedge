@@ -20,7 +20,7 @@
     <div class="brand">
       <nav class="sport" aria-label="Sport"><a href="./">NFL</a><a href="nba.html" aria-current="page">NBA</a><a href="epl.html">EPL</a></nav>
       <h1>Matchup <span>Edge</span></h1>
-      <p>NBA picks and player projections built from stats alone: team strength, who is playing tonight, home court, rest and the news. No sportsbooks, no odds.</p>
+      <p>NBA picks and player projections: team strength, who is playing tonight, home court, rest and the news, checked against the betting market. No odds shown.</p>
     </div>
     <div class="fresh" id="fresh"></div>
   </header>
@@ -90,7 +90,8 @@ const FACTORS=[
   {k:'home',label:'Home court',max:200,def:100,tag:'held',note:'Worth '+M.home.toFixed(1)+' points to the home team lately (it has shrunk over the years). Nothing at a neutral site.'},
   {k:'rest',label:'Back-to-backs',max:200,def:100,tag:'held',note:'A team on the second night of a back-to-back did worse: '+Math.abs(C.b2b_h).toFixed(1)+' points for a home team, '+Math.abs(C.b2b_a).toFixed(1)+' for a visitor.'},
   {k:'alt',label:'Altitude',max:200,def:100,tag:'weak',note:'Denver and Utah won by about '+C.alt.toFixed(1)+' points more at home than home court alone explains.'},
-  {k:'news',label:'News',max:100,def:100,tag:'none',tagText:'Can’t be tested',note:'Researched items the stats can’t see: a coaching change, a player back from a long absence. Counted as written, at most '+M.news_cap+' points a team. Injuries are counted under Who is playing.'}
+  {k:'news',label:'News',max:100,def:100,tag:'none',tagText:'Can’t be tested',note:'Researched items the stats can’t see: a coaching change, a player back from a long absence. Counted as written, at most '+M.news_cap+' points a team. Injuries are counted under Who is playing.'},
+  ...(M.blend?[{k:'market',label:'Market check',max:100,def:100,tag:'held',note:'Moves our own margin toward the betting market’s, which counts for '+Math.round(M.blend.w*100)+'% of the final number. In testing it took winners from '+pct1(M.blend.own.win_pct)+'% to '+pct1(M.blend.blend.win_pct)+'%. Set it to 0 to see our own number. Nothing when a game has no line yet.'}]:[])
 ];
 const TAGS={held:['✓','Held up in testing'],weak:['~','Small'],none:['–','No signal']};
 const DEFW=()=>Object.fromEntries(FACTORS.map(f=>[f.k,f.def]));
@@ -100,9 +101,9 @@ const changed=()=>FACTORS.some(f=>S.W[f.k]!==f.def);
 
 function calc(g){
   const x=g.x,w=k=>S.W[k]/100;
-  const full={strength:x.strength,lineup:C.lineup*(x.roster+x.out),home:x.home,rest:C.b2b_h*x.b2b_h+C.b2b_a*x.b2b_a,alt:C.alt*x.alt,news:x.news||0};
+  const full={strength:x.strength,lineup:C.lineup*(x.roster+x.out),home:x.home,rest:C.b2b_h*x.b2b_h+C.b2b_a*x.b2b_a,alt:C.alt*x.alt,news:x.news||0,market:x.market||0};
   const c={};let m=0;FACTORS.forEach(f=>{c[f.k]=w(f.k)*full[f.k];m+=c[f.k]});
-  const t=g.t,pH=Phi(m/M.sd),side=m>=0?'home':'away',p=m>=0?pH:1-pH;
+  const t=g.t,pH=Phi(m/(g.sd||M.sd)),side=m>=0?'home':'away',p=m>=0?pH:1-pH;
   const hs=(t+m)/2,as=(t-m)/2,tie=Math.round(hs)===Math.round(as),sc=v=>tie?v.toFixed(1):String(Math.round(v));
   return{c,full,m,t,pH,side,p,team:g[side],other:g[side==='home'?'away':'home'],hs,as,hsT:sc(hs),asT:sc(as)};
 }
@@ -120,7 +121,8 @@ function whyText(g,r){
     home:()=>`home court (${Math.abs(r.c.home).toFixed(1)})`,
     rest:v=>`${theN(v>0?g.away:g.home)} are on the second night of a back-to-back (${Math.abs(v).toFixed(1)})`,
     alt:v=>`the altitude in ${esc(nm(g.home))} territory (${Math.abs(v).toFixed(1)})`,
-    news:v=>`the news favors ${theN(v>0?g.home:g.away)} (${Math.abs(v).toFixed(1)})`};
+    news:v=>`the news favors ${theN(v>0?g.home:g.away)} (${Math.abs(v).toFixed(1)})`,
+    market:v=>`the betting market is higher on ${theN(v>0?g.home:g.away)} than our stats are (${Math.abs(v).toFixed(1)})`};
   const parts=FACTORS.map(f=>({k:f.k,v:r.c[f.k]})).filter(p=>Math.abs(p.v)>=.3).sort((a,b)=>Math.abs(b.v)-Math.abs(a.v));
   const pro=parts.filter(p=>side*p.v>0).slice(0,3).map(p=>ph[p.k](p.v)),con=parts.filter(p=>side*p.v<0).slice(0,2).map(p=>ph[p.k](p.v));
   const list=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0];
@@ -171,7 +173,7 @@ function gameCard(g){
         <div class="split" style="margin-top:8px" role="img" aria-label="${esc(g.away)} ${pc(1-r.pH)}, ${esc(g.home)} ${pc(r.pH)}"><i class="a" style="width:${((1-r.pH)*100).toFixed(1)}%"></i><i class="h" style="width:${(r.pH*100).toFixed(1)}%"></i></div>
         <div class="fine" style="margin-top:5px">${esc(g.away)} ${pc(1-r.pH)} · ${esc(g.home)} ${pc(r.pH)} · projected total ${f1(r.t)}</div></div>
       <p class="why">${esc(whyText(g,r))}</p></div>
-      <div>${tug(g,r)}<p class="fine" style="margin-top:8px">Each bar is points toward that team. They add up to the projected margin; a margin becomes a win chance on a ${M.sd.toFixed(1)}-point spread of outcomes.</p></div></div>
+      <div>${tug(g,r)}<p class="fine" style="margin-top:8px">Each bar is points toward that team. They add up to the projected margin; a margin becomes a win chance on a ${(g.sd||M.sd).toFixed(1)}-point spread of outcomes.</p></div></div>
     <details class="more" data-k="${k}"${S.open.has(k)?' open':''}><summary>Rotations, who is out, the teams and news</summary>
       <div class="sections">
         <div class="sec">${rotation(g,0)}</div>
@@ -330,11 +332,11 @@ function renderMethod(){
       <p>A game’s projected margin is a sum of factors, each in points toward the home team. <b>Team strength</b>: every team’s point margins, adjusted for who they played, recent games counting most (a game’s weight halves every ${Math.round(M.params.tau*Math.LN2)} days, so last season still counts in the fall). <b>Home court</b>: fitted the same way. <b>Who is playing</b>: every player has a value, his box score per minute added up the way Hollinger’s Game Score does it, over about the last season and a half and shrunk toward a fringe player’s; a lineup is its players’ values weighted by their minutes. Tonight’s lineup against the lineups behind a team’s results moves the margin by ${C.lineup.toFixed(0)} points for each point of game score per minute: a star sitting, a trade, a signing, a player back from injury. <b>Back-to-backs</b> and <b>altitude</b> as fitted. <b>News</b>, researched for each game, counted as written.</p>
       <p>The margin becomes a win chance on a ${M.sd.toFixed(1)}-point spread of outcomes, the width that made the chances come true in testing. The projected total comes from both teams’ scoring and defense.</p>
       <p>Each season of the test was picked with ratings and player values from earlier games only, and with the weights fitted on the seasons before it. What the test cannot see: it knows which players dressed for old games, while a live pick goes on the injury report, where a questionable player is counted by how often his status sits. The first weeks of a season are the hardest: in testing, the first 50 games of a season were picked about 62% right, against 68% after the first month.</p>
-      <p>Nothing here comes from a sportsbook. There are no lines, prices or odds anywhere in the numbers.</p></div>
+      ${M.blend?`<p><b>Market check</b> (since Dec 24, 2026): the point spread from ESPN’s scoreboard counts for ${Math.round(M.blend.w*100)}% of the final margin and our own number for the rest. The numbers at the top of this page and the tables below are our own number alone. On the ${M.blend.games.toLocaleString()} games from ${seasonName(M.blend.first)} to ${seasonName(M.blend.last)}, our own number picked ${pct1(M.blend.own.win_pct)}% of winners with an average miss of ${Number(M.blend.own.mae).toFixed(2)} points; with the market check, ${pct1(M.blend.blend.win_pct)}% and ${Number(M.blend.blend.mae).toFixed(2)}. It helps pick winners. It is not an edge against the spread. The line itself isn’t shown, and player projections and power rankings don’t use it.</p>`:""}</div>
     <div class="two"><div class="card"><div class="gh"><h2>By season</h2></div><div class="scroll"><table><thead><tr><th class="l">Season</th><th>Games</th><th>Winners</th><th>Average miss</th></tr></thead><tbody>${byS.map(b=>`<tr><td class="l">${seasonName(b.season)}</td><td class="num">${b.games.toLocaleString()}</td><td class="num">${pct1(b.win_pct)}%</td><td class="num">${Number(b.mae).toFixed(2)}</td></tr>`).join('')}</tbody></table></div></div>
       <div class="card"><div class="gh"><h2>Were the chances right?</h2></div>${calChart()}</div></div>
     ${recordCard()}${playersTest()}
-    <div class="card prose"><h2>Sources</h2><p>Box scores, schedules and rosters: hoopR (the SportsDataverse), built from ESPN, updated every morning. Injuries: ESPN’s NBA injury list, read at each refresh. News: researched for each game from team sites and news outlets, never from a sportsbook.</p></div>`;
+    <div class="card prose"><h2>Sources</h2><p>Box scores, schedules and rosters: hoopR (the SportsDataverse), built from ESPN, updated every morning. Injuries, and the point spread behind the market check: ESPN, read at each refresh. News: researched for each game from team sites and news outlets, never from a sportsbook.</p></div>`;
 }
 
 /* ---------- page ---------- */
@@ -343,7 +345,7 @@ function renderHead(){
   const inj=D.live.inj_ts==null?'<span class="badge"><i style="background:var(--warn)"></i>No injury list in this build</span>':`<span class="badge"><i${age>6?' style="background:var(--warn)"':''}></i>${D.live.inj_n} injury listings</span>`;
   $('#fresh').innerHTML=`<span class="badge"><i></i>Built ${esc(D.asof)}</span>`+inj+(D.news_meta&&D.news_meta.at?`<span class="badge"><i></i>News ${esc(new Date(D.news_meta.at).toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit',timeZone:'America/Chicago'}))} CT</span>`:'');
   $('#wk').textContent=D.label+' season';
-  $('#foot').innerHTML=`Matchup Edge NBA, ${esc(D.label)}. Stats-only picks for information and entertainment. Built ${esc(D.made)}.`;
+  $('#foot').innerHTML=`Matchup Edge NBA, ${esc(D.label)}. Picks for information and entertainment. Built ${esc(D.made)}.`;
 }
 function render(){renderHead();renderGames();renderPlayers();renderTeams();renderMethod()}
 function show(tab){S.tab=tab;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));document.querySelectorAll('section.tab').forEach(s=>s.hidden=s.id!==tab)}

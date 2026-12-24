@@ -15,7 +15,8 @@ import record as rc
 PATH = os.environ.get("AN_PICKS_NBA") or os.path.join(nd.HERE, "..", "data", "an_picks_nba.json")
 NOTE = ("Matchup Edge: the pick the site showed for each NBA game at its last refresh before tip-off. m: projected margin, "
         "positive toward the home team. p: the chance given to the pick. t: projected total. date: the game's date (Central). "
-        "at: when the pick was last changed. res: final score and whether the pick won.")
+        "own: our own margin before the betting line was blended in, line: that line, positive toward the home team, null when "
+        "there was none (both since 2026-12-24). at: when the pick was last changed. res: final score and whether the pick won.")
 
 
 def load():
@@ -63,8 +64,10 @@ def save(data=None, rec=None, now=None):
             continue
         m = round(float(g["m"]), 1)
         new = {"season": int(data["season"]), "date": g["date"], "ko": g["tip"], "away": g["away"], "home": g["home"], "pick": g["pick"],
-               "m": m, "p": round(float(norm.cdf(abs(float(g["m"])) / sd)), 3), "t": round(float(g["t"]), 1)}
-        if was and all(was.get(k) == new[k] for k in ("ko", "pick", "m", "t")):
+               "m": m, "p": round(float(norm.cdf(abs(float(g["m"])) / float(g.get("sd") or sd))), 3), "t": round(float(g["t"]), 1)}
+        if "own" in g:
+            new.update(own=round(float(g["own"]), 1), line=g.get("line"))
+        if was and all(was.get(k) == new[k] for k in ("ko", "pick", "m", "t", "line") if k in new):
             continue
         rec["games"][g["id"]] = {**new, "at": stamp}
         changed += 1

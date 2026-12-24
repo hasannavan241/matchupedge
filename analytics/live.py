@@ -6,7 +6,8 @@ matches, which the stats files carry weeks late). Writes live.json for build.py,
 
     python3 live.py
 
-No sportsbook is read here or anywhere else on the site: no lines, no prices, no odds.
+The NBA point spread is read from ESPN's scoreboard (nbaLine) and counts in the NBA pick (nba_blend.py); no page shows
+it. Nothing else from a sportsbook is read: the NFL and Premier League pages use no line, price or odds.
 
 A source that fails does not stop the refresh. The last good copy is used while it is fresh enough (AN_LIVE_PREV, else
 the live.json already there): an injury list for 36 hours, a forecast for 24, the depth charts for 7 days. The pages
@@ -32,6 +33,8 @@ ESPN_TEAMS = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams?l
 ESPN_DEPTH = "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{season}/teams/{team}/depthcharts"
 NWS = "https://api.weather.gov"
 ESPN_EPL = "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates={d}"
+ESPN_NBA = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}"
+KEEP_LINE_HOURS = 6     # a line read earlier stands in this long when ESPN can't be read
 EPL_AHEAD_DAYS = 16     # match dates fetched ahead of today
 EPL_REFRESH_DAYS = 2    # a past date whose matches are all final is fetched again only this many days after it
 KEEP_INJ_HOURS, KEEP_WX_HOURS, KEEP_QB_HOURS = 36, 24, 7 * 24
@@ -200,6 +203,50 @@ def espn_epl(old, now, fixture_dates=()):
     return out, fetched, errors
 
 
+def parse_nba_lines(j):
+    """{game id: line} from one ESPN scoreboard answer, for games not started: positive when the home team is favored.
+    ESPN's `spread` is the home team's number (-6.5: home favored by 6.5) and `details` names the favorite ("BOS
+    -6.5"). A game where the two disagree is left out."""
+    out = {}
+    for e in j.get("events") or []:
+        try:
+            c = (e.get("competitions") or [{}])[0]
+            if str(((e.get("status") or {}).get("type") or {}).get("state")) != "pre":
+                continue
+            home = next(x for x in c["competitors"] if x.get("homeAway") == "home")["team"]["abbreviation"].upper()
+            away = next(x for x in c["competitors"] if x.get("homeAway") == "away")["team"]["abbreviation"].upper()
+            o = next(x for x in c.get("odds") or [] if x and x.get("spread") is not None)
+            line, det = -float(o["spread"]), str(o.get("details") or "").upper().split()
+            if det and det[0] in ("EVEN", "PK", "PICK"):
+                ok = line == 0
+            else:
+                ok = len(det) == 2 and abs(abs(float(det[1])) - abs(line)) < 0.01 and det[0] == (home if line > 0 else away)
+            if ok and abs(line) <= 30:
+                out[str(e["id"])] = line + 0.0
+        except (StopIteration, KeyError, TypeError, ValueError, IndexError, AttributeError):
+            continue
+    return out
+
+
+def nba_lines(old, now):
+    """The point spread for the NBA games the page shows (the next two days with games): {game id: [line, when read]}.
+    Returns (lines, errors)."""
+    import pandas as pd
+    import nba_build as nbb
+    import nba_data as nb
+    up, _ = nbb.plan(nb.schedule([nb.current_season(now.date())]), pd.Timestamp(now))
+    ids = {str(g) for g in up.game_id}
+    out = {k: v for k, v in ((old or {}).get("nbaLine") or {}).items() if k in ids and fresh(v[1], KEEP_LINE_HOURS, now)}
+    errors = []
+    for d in sorted(set(up.tip.dt.tz_convert("America/New_York").dt.strftime("%Y%m%d"))):   # ESPN files games by US Eastern day
+        try:
+            got = parse_nba_lines(get_json(ESPN_NBA.format(d=d), tries=2, timeout=30))
+            out.update({k: [v, iso(now)] for k, v in got.items() if k in ids})
+        except Exception as e:
+            errors.append(f"nba lines {d}: {e}")
+    return out, errors
+
+
 def listed(rows):
     """The rows that are injury listings: everything but the players ESPN calls active."""
     return [r for r in rows if str(r[3]).strip().lower() not in ("active", "probable", "")]
@@ -289,7 +336,7 @@ def main(plan=None, now=None):
             old = {}
     old_inj_at = old.get("injAt") or old.get("ts")
     out = {"ts": iso(now), "nflInj": [], "injAt": None, "nbaInj": [], "nbaInjAt": None, "nflQb": {}, "nflQbAt": None, "wx": {}, "wxAt": {},
-           "epl": {}, "eplAt": None, "errors": [], "nflInjMem": {}, "nbaInjMem": {}}
+           "epl": {}, "eplAt": None, "errors": [], "nflInjMem": {}, "nbaInjMem": {}, "nbaLine": {}}
 
     try:
         rows = injuries()
@@ -315,6 +362,12 @@ def main(plan=None, now=None):
         if old.get("nbaInj") and fresh(old.get("nbaInjAt"), KEEP_INJ_HOURS, now):
             out["nbaInj"], out["nbaInjAt"], out["nbaInjMem"] = old["nbaInj"], old["nbaInjAt"], old.get("nbaInjMem") or {}
             out["errors"].append(f"nba injuries kept from {old['nbaInjAt']}")
+
+    try:
+        out["nbaLine"], errs = nba_lines(old, now)
+        out["errors"].extend(errs)
+    except Exception as e:   # the NBA picks then go on our own margin
+        out["errors"].append(f"nba lines: {e}")
 
     season = int(plan[0]["id"][:4]) if plan else nd.current_season()
     try:
@@ -372,7 +425,7 @@ def main(plan=None, now=None):
     os.makedirs(os.path.dirname(LIVE) or ".", exist_ok=True)
     c = lambda v: json.dumps(v, separators=(",", ":"))
     with open(LIVE, "w") as f:   # one player a line, so a copy kept in the repository changes only where the list did
-        f.write("{" + ",\n".join(f"{c(k)}:{c(out[k])}" for k in ("ts", "injAt", "nbaInjAt", "nflQbAt", "eplAt", "errors", "wx", "wxAt", "nflQb"))
+        f.write("{" + ",\n".join(f"{c(k)}:{c(out[k])}" for k in ("ts", "injAt", "nbaInjAt", "nflQbAt", "eplAt", "errors", "wx", "wxAt", "nflQb", "nbaLine"))
                 + "".join(f",\n{c(k)}:[\n" + ",\n".join(c(r) for r in out[k]) + "\n]" for k in ("nflInj", "nbaInj"))
                 + "".join(f",\n{c(k)}:{{\n" + ",\n".join(f"{c(i)}:{c(v)}" for i, v in sorted(out[k].items())) + "\n}" for k in ("nflInjMem", "nbaInjMem"))
                 + ",\n\"epl\":{" + ",\n".join(f"{c(k)}:{c(v)}" for k, v in sorted(out["epl"].items())) + "}}\n")

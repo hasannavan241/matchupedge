@@ -1,0 +1,22 @@
+{
+ "w": 0.75,
+ "sd": 11.9,
+ "first": 2022,
+ "last": 2026,
+ "games": 6152,
+ "own": {
+  "win_pct": 67.6,
+  "mae": 10.73,
+  "logloss": 0.6002
+ },
+ "blend": {
+  "win_pct": 68.5,
+  "mae": 10.49,
+  "logloss": 0.5899
+ },
+ "line": {
+  "win_pct": 68.3,
+  "mae": 10.45,
+  "logloss": 0.5894
+ }
+}

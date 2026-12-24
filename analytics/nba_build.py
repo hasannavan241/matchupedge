@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Builds the NBA page: the next two days of games, their players and the teams, from stats alone.
+"""Builds the NBA page: the next two days of games, their players and the teams, from stats, with the betting line
+blended into the margin (nba_blend.py) and never shown.
 
     python3 nba_build.py data     writes out/nba_data.json
     python3 nba_build.py site     writes out/nba.html from nba_template.html
@@ -18,6 +19,7 @@ from scipy.stats import norm
 
 import nfl_data as nd
 import nba_data as nb
+import nba_blend as bl
 import nba_model as nm
 import nba_players as npl
 import nba_record as nr
@@ -223,6 +225,7 @@ def build_data():
         roster = {int(t): list(dict.fromkeys(d.athlete_id.dropna().astype(int).tolist()[::-1]))[:17] for t, d in last.groupby("team_id")}
         roster_src = "the players in each team's recent box scores"
     live = load_json("AN_LIVE", os.path.join(HERE, "live.json")) or {}
+    blend = bl.load()   # None: every pick goes on our own margin
     inj = injuries(live)
     news = load_json("AN_NEWS", os.path.join(HERE, "..", "data", "news.json")) or {}
     docs = news.get("docs") if isinstance(news.get("docs"), dict) else {}
@@ -249,6 +252,10 @@ def build_data():
         doc = nflb.clean_news(docs.get(f"nba_{g.game_id}"))   # what is counted is what the page shows
         x["news"] = news_points(doc, g.home_abbreviation) - news_points(doc, g.away_abbreviation)
         m = x["strength"] + x["home"] + C["lineup"] * (x["roster"] + x["out"]) + C["b2b_h"] * x["b2b_h"] + C["b2b_a"] * x["b2b_a"] + C["alt"] * x["alt"] + x["news"]
+        own, line = m, bl.line_of(live.get("nbaLine"), g.game_id) if blend else None
+        x["market"] = bl.adjustment(own, line, blend["w"]) if blend else 0.0
+        m += x["market"]
+        gsd = float(blend["sd"]) if line is not None else sd
         t = 2 * rt["mu"] + rt["off"][ih] + rt["off"][ia] + rt["dfn"][ih] + rt["dfn"][ia]
         ct = g.ct
         gid = str(g.game_id)
@@ -273,7 +280,8 @@ def build_data():
         out_games.append({"id": gid, "date": str(ct.date()), "day": ct.strftime("%a"), "ct": ct.strftime("%-I:%M %p"), "tip": g.tip.strftime("%Y-%m-%dT%H:%M:%SZ"),
                           "away": g.away_abbreviation, "home": g.home_abbreviation, "venue": g.venue_full_name if isinstance(g.venue_full_name, str) else "",
                           "neutral": neu, "x": {k: r_(v, 4) for k, v in x.items()}, "m": r_(m, 2), "t": r_(t, 1), "pick": pk,
-                          "p": r_(norm.cdf(abs(m) / sd), 3), "rest": [r_(rest.rest_a.get(g.game_id), 0), r_(rest.rest_h.get(g.game_id), 0)],
+                          "own": r_(own, 2), "line": line, "sd": gsd,
+                          "p": r_(norm.cdf(abs(m) / gsd), 3), "rest": [r_(rest.rest_a.get(g.game_id), 0), r_(rest.rest_h.get(g.game_id), 0)],
                           "lineups": side_rows, "h2h": [[str(z.date.date()), z.home_abbreviation, int(z.home_score), int(z.away_score)] for z in meets.itertuples()][::-1]})
     # teams: strength, offense, defense, pace, records
     fin = S[S.final]
@@ -308,7 +316,7 @@ def build_data():
     news_at = max((str(v.get("at")) for v in shown.values() if v.get("at")), default=None)
     data = {"sport": "nba", "asof": now.tz_convert("America/Chicago").strftime("%a %b %-d, %-I:%M %p CT"), "built": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "made": now.tz_convert("America/Chicago").strftime("%Y-%m-%d %H:%M CT"), "season": season, "label": f"{season - 1}-{str(season)[2:]}",
-            "dates": dates, "model": {"coef": C, "sd": sd, "home": r_(rt["home"], 2), "test": model["test"], "params": P, "news_cap": NEWS_CAP,
+            "dates": dates, "model": {"coef": C, "sd": sd, "home": r_(rt["home"], 2), "test": model["test"], "params": P, "news_cap": NEWS_CAP, "blend": blend,
                                        "fit_games": model["state"]["games"], "sit": SIT},
             "games": out_games, "teams": teams,
             "players": {"players": players, "spread": {k: list(v) for k, v in spread.items()}, "marks": npl.MARKS, "labels": npl.LABEL,
@@ -321,7 +329,10 @@ def build_data():
 
 
 def write_site():
-    data = open(os.path.join(OUT, "nba_data.json")).read()
+    d = json.load(open(os.path.join(OUT, "nba_data.json")))
+    for g in d["games"]:   # the record keeps the line; the page doesn't carry it
+        g.pop("line", None)
+    data = json.dumps(d, separators=(",", ":"))
     tpl = open(os.path.join(HERE, "nba_template.html"), encoding="utf-8").read()
     if "/*DATA*/null" not in tpl:
         sys.exit("nba_template.html has no /*DATA*/null placeholder")

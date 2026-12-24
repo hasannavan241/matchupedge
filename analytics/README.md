@@ -1,7 +1,9 @@
 # The analytics site
 
 Matchup Edge, built from stats alone: NFL, NBA and Premier League game picks, player projections (NFL and NBA)
-and team stats with no sportsbook anywhere. No lines, prices or odds are read, on the pages or behind them. It
+and team stats. One exception to "no sportsbook": since 2026-12-24 the NBA pick blends in the point spread from ESPN's
+scoreboard (`nba_blend.py`: 75% line, 25% our own margin; `live.py` reads it; the page counts it as "Market check" and
+never shows it). The NFL and Premier League picks read no lines, prices or odds, and no page shows any. It
 replaced the odds-based site (`pipeline/`) on 2026-10-06; `SWITCH.md` says what changed and how to undo it. The NBA
 page (`nba.html`) was added on 2026-10-13, before the 2026-27 season, and the Premier League page (`epl.html`) on
 2026-10-17; the three pages link to each other from the switch above the title.

@@ -88,9 +88,9 @@ def main():
         nq = len(o.get("nflQb") or {})
         ne = len(o.get("epl") or {})
         state["live"] = {"inj_n": n, "inj_at": o["injAt"], "nba_inj_n": nn, "nba_inj_at": o["nbaInjAt"], "qb_n": nq, "qb_at": o.get("nflQbAt"),
-                         "wx_n": len(o["wx"]), "epl_dates": ne, "epl_at": o.get("eplAt"), "errors": o["errors"]}
+                         "wx_n": len(o["wx"]), "epl_dates": ne, "epl_at": o.get("eplAt"), "nba_lines_n": len(o.get("nbaLine") or {}), "errors": o["errors"]}
         errors.extend("live " + e for e in o["errors"] if "kept" not in e)
-        return (f"{n} NFL injury listings, {nn} NBA, depth charts for {nq} teams, {len(o['wx'])} forecasts, EPL scoreboard for {ne} dates"
+        return (f"{n} NFL injury listings, {nn} NBA, depth charts for {nq} teams, {len(o['wx'])} forecasts, EPL scoreboard for {ne} dates, {len(o.get('nbaLine') or {})} NBA lines"
                 + (f", {len(o['errors'])} notes" if o["errors"] else ""))
 
     def s_refit():
