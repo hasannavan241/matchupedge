@@ -45,6 +45,114 @@
    ],
    "summary": "Spurs, beaten 2-1 at Liverpool, get Luca Williams-Barnett back but remain without Tosin Adarabioyo (calf), Savio, Mudryk and long-term absentees Odobert and Simons. Bournemouth have no players suspended."
   },
+  "epl_401878732": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "Newcastle v Man City",
+   "items": [
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": -0.12,
+     "src": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html",
+     "team": "Newcastle",
+     "text": "Yoane Wissa is suspended after his fifth yellow card of the season.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html",
+     "team": "Newcastle",
+     "text": "Tino Livramento is out for the Christmas games after limping off in the Sunderland derby.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html",
+     "team": "Newcastle",
+     "text": "Dan Burn (ankle) and Amar Dedic (hamstring) are doubts; Sven Botman expected to be available.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-22T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
+     "team": "Man City",
+     "text": "Mateo Kovacic (ankle) is City's only injury concern; Erling Haaland is fit.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Newcastle injury latest: Burn, Botman, Dedic updates before Man City",
+     "u": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html"
+    },
+    {
+     "t": "Man City XI vs Newcastle: Kovacic only injury worry, Haaland fit for Boxing Day",
+     "u": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html"
+    }
+   ],
+   "summary": "Newcastle host Manchester City on Boxing Day night short-handed: Yoane Wissa is suspended after his fifth booking, Tino Livramento is out until the new year, and Dan Burn (ankle) and Amar Dedic (hamstring) are doubts. City's only worry is Mateo Kovacic (ankle); Erling Haaland is fit after being rested for the Carabao Cup."
+  },
+  "epl_401878733": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "Hull City v Liverpool",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": -0.08,
+     "src": "https://sports.yahoo.com/soccer/articles/van-dijk-araujo-set-miss-142600530.html",
+     "team": "Liverpool",
+     "text": "Ronald Araujo is suspended for the trip to Hull.",
+     "total": 0,
+     "type": "suspension"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": -0.1,
+     "src": "https://sports.yahoo.com/soccer/articles/van-dijk-araujo-set-miss-142600530.html",
+     "team": "Liverpool",
+     "text": "Captain Virgil van Dijk (knee) is doubtful; he has missed two games and not trained most days.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://sports.yahoo.com/soccer/articles/van-dijk-araujo-set-miss-142600530.html",
+     "team": "Liverpool",
+     "text": "Ryan Gravenberch is unlikely to play, Andoni Iraola said.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://dave.sport/news/hull-vs-liverpool-injury-news/",
+     "team": "Hull City",
+     "text": "Targett, Stroud, Morita, Iroegbunam, Matazo and McBurnie are out until the new year; Ryan Giles may return.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "epl",
+   "sources": [
+    {
+     "t": "Van Dijk and Araujo set to miss Hull clash as Liverpool's defensive concerns grow",
+     "u": "https://sports.yahoo.com/soccer/articles/van-dijk-araujo-set-miss-142600530.html"
+    },
+    {
+     "t": "Hull vs Liverpool: essential 26 December injury update",
+     "u": "https://dave.sport/news/hull-vs-liverpool-injury-news/"
+    }
+   ],
+   "summary": "Liverpool travel to Hull on Boxing Day with their defence stretched: Ronald Araujo is suspended and captain Virgil van Dijk (knee) is doubtful after missing two games, so Joe Gomez may partner Jeremy Jacquet. Ryan Gravenberch is unlikely to play. Hull, ninth, have a long list of absentees, including Hidemasa Morita and Ollie McBurnie, though Ryan Giles may return."
+  },
   "epl_401878734": {
    "at": "2026-12-23T17:07:00Z",
    "game": "Fulham v Brighton",
@@ -3960,25 +4068,74 @@
    ],
    "summary": "NFC West champion San Francisco visits an eliminated Chargers team on Thursday night. Mike Evans (Achilles) and Deebo Samuel (shoulder) are active for the 49ers, but CB Deommodore Lenoir is inactive. The Chargers activated safety Derwin James from injured reserve; he has not played since Sept. 27. LB Daiyan Henley and RB Kimani Vidal are out."
   },
-  "nfl_2026_16_BUF_DEN": {
-   "at": "2026-12-23T00:20:00Z",
-   "game": "BUF @ DEN",
+  "nfl_2026_16_ARI_NO": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "ARI @ NO",
    "items": [
     {
      "at": "2026-12-22T12:00:00Z",
      "impact": 0,
-     "src": "https://www.denverbroncos.com/news/injuryreport/injury-report-t-mike-mcglinchey-estimated-as-limited-4-broncos-listed-as-nonparticipants-as-denver-begins-prep-for-week-16-game-vs-bills",
+     "src": "https://arizonasports.com/nfl/arizona-cardinals/report-carson-beck-to-start-in-week-16-vs-saints",
+     "team": "ARI",
+     "text": "Mike LaFleur confirmed rookie Carson Beck starts; Kedon Slovis (abdomen) is day-to-day.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/tyler-shough-shoulder-ruled-out-for-week-16",
+     "team": "NO",
+     "text": "Spencer Rattler starts again; Tyler Shough (shoulder) is ruled out for Week 16.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.thefantasyfootballers.com/news/654522/jeremiyah-love-may-not-return-from-ir-this-season/",
+     "team": "ARI",
+     "text": "RB Jeremiyah Love (ankle) may not be activated from IR before his window closes; OL Hjalte Froholdt is out for the season.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Report: Carson Beck to start in Week 16 vs. Saints",
+     "u": "https://arizonasports.com/nfl/arizona-cardinals/report-carson-beck-to-start-in-week-16-vs-saints"
+    },
+    {
+     "t": "Tyler Shough (shoulder) ruled out for Week 16",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/tyler-shough-shoulder-ruled-out-for-week-16"
+    },
+    {
+     "t": "Jeremiyah Love may not return from IR this season",
+     "u": "https://www.thefantasyfootballers.com/news/654522/jeremiyah-love-may-not-return-from-ir-this-season/"
+    }
+   ],
+   "summary": "Rookie Carson Beck starts for Arizona with Kedon Slovis day-to-day (abdomen), and Spencer Rattler starts again for New Orleans with Tyler Shough (shoulder) ruled out. The Cardinals' line is thin: Hjalte Froholdt is done for the season, and RB Jeremiyah Love may stay on injured reserve."
+  },
+  "nfl_2026_16_BUF_DEN": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "BUF @ DEN",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
      "team": "DEN",
-     "text": "LB Alex Singleton and OLB Jonathon Cooper (ankles) were estimated as non-participants Tuesday; RT Mike McGlinchey (ankle) limited.",
+     "text": "DL D.J. Jones, Malcolm Roach and Tyler Onyedim (illness) did not practice Wednesday.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://www.denverbroncos.com/news/injuryreport/injury-report-t-mike-mcglinchey-estimated-as-limited-4-broncos-listed-as-nonparticipants-as-denver-begins-prep-for-week-16-game-vs-bills",
+     "src": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
      "team": "DEN",
-     "text": "S JL Skinner and DL Eyioma Uwazurike (illness) also missed Tuesday's walkthrough.",
+     "text": "LB Alex Singleton and OLB Jonathon Cooper (ankles) missed a second straight day; RT Mike McGlinchey limited.",
      "total": 0,
      "type": "injury"
     },
@@ -3987,12 +4144,12 @@
      "impact": 0,
      "src": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/",
      "team": "BUF",
-     "text": "Edge Greg Rousseau (knee) has missed two games; Joe Brady is hopeful he plays Friday.",
+     "text": "Edge Greg Rousseau (knee) has missed two games; Joe Brady is hopeful he plays.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-20T12:00:00Z",
+     "at": null,
      "impact": 0,
      "src": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections",
      "team": "BUF",
@@ -4001,7 +4158,7 @@
      "type": "motivation"
     },
     {
-     "at": "2026-12-20T12:00:00Z",
+     "at": null,
      "impact": 0,
      "src": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/",
      "team": "DEN",
@@ -4013,39 +4170,89 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Injury Report: T Mike McGlinchey estimated as limited, 4 Broncos listed as nonparticipants",
-     "u": "https://www.denverbroncos.com/news/injuryreport/injury-report-t-mike-mcglinchey-estimated-as-limited-4-broncos-listed-as-nonparticipants-as-denver-begins-prep-for-week-16-game-vs-bills"
+     "t": "Injury Report: Pair of Broncos return to practice, 5 players do not practice ahead of Week 16 game vs. Bills",
+     "u": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills"
     },
     {
      "t": "Bills hope to get Greg Rousseau back for Christmas Day game in Denver",
      "u": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/"
-    },
-    {
-     "t": "Bills Coaching Notes: Rousseau's status, Brady's play-calling & Leonhard's Denver connections",
-     "u": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
     }
    ],
-   "summary": "Buffalo, the AFC East champion after beating Chicago 34-28, visits Denver on Christmas. The Broncos lead the AFC West and have won eight of nine, but LB Alex Singleton and OLB Jonathon Cooper (ankles) missed Tuesday's practice and RT Mike McGlinchey was limited. The Bills hope edge Greg Rousseau (knee) returns after two missed games."
+   "summary": "AFC East champion Buffalo visits AFC West leader Denver on Christmas. Illness hit the Broncos' defensive line Wednesday, with D.J. Jones, Malcolm Roach and Tyler Onyedim held out, and LB Alex Singleton and OLB Jonathon Cooper (ankles) missed a second day. RT Mike McGlinchey was limited again. The Bills hope edge Greg Rousseau returns after two missed games."
+  },
+  "nfl_2026_16_CAR_PIT": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "CAR @ PIT",
+   "items": [
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.mensjournal.com/sports/steelers-make-starting-qb-change-mason-rudolph-will-howard",
+     "team": "PIT",
+     "text": "Will Howard makes his first NFL start; Mason Rudolph (hamstring) will miss multiple weeks.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": -0.2,
+     "src": "https://www.mensjournal.com/sports/steelers-make-starting-qb-change-mason-rudolph-will-howard",
+     "team": "PIT",
+     "text": "After the tie, RB Jaylen Warren named the 'game plan' and 'culture' as the offense's problems.",
+     "total": 0,
+     "type": "drama"
+    },
+    {
+     "at": "2026-12-21T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.mensjournal.com/sports/steelers-make-starting-qb-change-mason-rudolph-will-howard",
+     "team": "PIT",
+     "text": "The Steelers (8-5-1) are trying to clinch an AFC playoff berth.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Steelers Officially Make Starting QB Change Amid Locker Room Frustrations",
+     "u": "https://www.mensjournal.com/sports/steelers-make-starting-qb-change-mason-rudolph-will-howard"
+    },
+    {
+     "t": "Pelissero: Steelers to start Howard vs. Panthers",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/pelissero-steelers-to-start-howard-vs-panthers"
+    }
+   ],
+   "summary": "Pittsburgh (8-5-1) hosts NFC South champion Carolina with Will Howard making his first NFL start: Mason Rudolph strained a hamstring in the 13-13 tie with Baltimore, and Aaron Rodgers left the team last month. RB Jaylen Warren publicly blamed the game plan and culture, and Mike McCarthy admitted he'd been too conservative but keeps play-calling."
   },
   "nfl_2026_16_CIN_IND": {
-   "at": "2026-12-23T00:20:00Z",
+   "at": "2026-12-24T00:06:00Z",
    "game": "CIN @ IND",
    "items": [
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-soreness-limited-colts-zac-taylor/74773166",
+     "src": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals",
      "team": "CIN",
-     "text": "QB Joe Burrow has soreness in \"his body\" and will likely be limited in all practices this week.",
+     "text": "QB Joe Burrow (ribs) limited Tuesday and Wednesday; RB Chase Brown and DE Boye Mafe also limited.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://www.bengals.com/news/scouting-report-week-16-2026-indianapolis-colts",
+     "src": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals",
      "team": "IND",
-     "text": "LB CJ Allen and DT Grover Stewart were placed on injured reserve Tuesday; CB Sauce Gardner (neck) on IR since Dec. 14.",
+     "text": "CB Justin Walley (concussion) did not practice; LB CJ Allen, DT Grover Stewart and CB Sauce Gardner are on IR.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals",
+     "team": "IND",
+     "text": "LB Akeem Davis-Gaither was designated to return from IR and practiced limited Wednesday.",
      "total": 0,
      "type": "injury"
     },
@@ -4059,7 +4266,7 @@
      "type": "other"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": null,
      "impact": 0,
      "src": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-soreness-limited-colts-zac-taylor/74773166",
      "team": "CIN",
@@ -4071,40 +4278,72 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Taylor: Burrow dealing with soreness, will be limited in run up to Colts game",
-     "u": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-soreness-limited-colts-zac-taylor/74773166"
+     "t": "Week 16 Injury Report: Colts-Bengals",
+     "u": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"
     },
     {
-     "t": "Bengals Week 16 scouting report: Indianapolis Colts",
-     "u": "https://www.bengals.com/news/scouting-report-week-16-2026-indianapolis-colts"
+     "t": "'I feel great.' Bengals QB Joe Burrow addresses injury concerns",
+     "u": "https://sports.yahoo.com/nfl/articles/feel-great-bengals-qb-joe-000824114.html"
     }
    ],
-   "summary": "Cincinnati visits Indianapolis while fighting for an AFC playoff spot. Zac Taylor said Joe Burrow has general soreness and will likely be limited in practice all week; Joe Flacco is the backup. The 4-10 Colts start Anthony Richardson and just put LB CJ Allen and DT Grover Stewart on injured reserve, with CB Sauce Gardner on IR since Dec. 14."
+   "summary": "Cincinnati visits Indianapolis on Saturday while fighting for an AFC playoff spot. Joe Burrow (ribs) was limited again Wednesday, as were RB Chase Brown and DE Boye Mafe; Joe Flacco is the backup. The 4-10 Colts start Anthony Richardson, lost CB Justin Walley to a concussion, and opened LB Akeem Davis-Gaither's practice window off injured reserve."
   },
-  "nfl_2026_16_GB_CHI": {
-   "at": "2026-12-23T00:20:00Z",
-   "game": "GB @ CHI",
+  "nfl_2026_16_CLE_BAL": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "CLE @ BAL",
    "items": [
     {
      "at": "2026-12-22T12:00:00Z",
      "impact": 0,
-     "src": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving",
-     "team": "CHI",
-     "text": "DBs Kyler Gordon, Clark Phillips, Elijah Hicks and Dillon Thieneman did not practice Tuesday; Ben Johnson doesn't expect Gordon to play.",
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/minter-brissett-will-start-against-browns",
+     "team": "BAL",
+     "text": "Jesse Minter confirmed Jacoby Brissett starts; Lamar Jackson (thumb) has no return date yet.",
      "total": 0,
-     "type": "injury"
+     "type": "other"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": null,
      "impact": 0,
-     "src": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving",
+     "src": "https://www.clevelandbrowns.com/news/shedeur-sanders-becomes-starting-quarterback-for-the-browns-ahead-of-week-13",
+     "team": "CLE",
+     "text": "Rookie Shedeur Sanders remains the Browns' starting quarterback.",
+     "total": 0,
+     "type": "other"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Minter: Brissett will start against Browns",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/minter-brissett-will-start-against-browns"
+    }
+   ],
+   "summary": "Baltimore hosts Cleveland with Jacoby Brissett at quarterback: coach Jesse Minter confirmed he starts while Lamar Jackson recovers from a thumb injury. Rookie Shedeur Sanders starts for the Browns."
+  },
+  "nfl_2026_16_GB_CHI": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "GB @ CHI",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0.3,
+     "src": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
      "team": "CHI",
-     "text": "TE Colston Loveland (MCL) practiced, limited, for the first time since Thanksgiving; he may still sit Friday.",
+     "text": "TE Colston Loveland (knee), out since Thanksgiving, was a full participant Wednesday.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+     "team": "CHI",
+     "text": "CB Kyler Gordon (hamstring) missed practice again and is expected to miss the game; S Dillon Thieneman (concussion) practiced fully.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-20T12:00:00Z",
+     "at": null,
      "impact": 0,
      "src": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
      "team": "CHI",
@@ -4113,11 +4352,11 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026",
+     "src": "https://sports.yahoo.com/nfl/articles/chicago-bears-dealt-packers-injury-164534373.html",
      "team": "GB",
-     "text": "RB Josh Jacobs and WR Christian Watson were limited Tuesday; CB Brandon Cisse did not practice.",
+     "text": "Micah Parsons (knee) practiced fully Tuesday and Wednesday after missing one game; Josh Jacobs and Christian Watson limited.",
      "total": 0,
      "type": "injury"
     },
@@ -4131,7 +4370,7 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-20T12:00:00Z",
+     "at": null,
      "impact": 0,
      "src": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
      "team": "CHI",
@@ -4143,66 +4382,75 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Bears injury report: TE Colston Loveland returns to practice for first time since Thanksgiving",
-     "u": "https://chicago.suntimes.com/bears/2026/12/22/bears-injury-report-te-colston-loveland-returns-to-practice-for-first-time-since-thanksgiving"
+     "t": "Packers-Bears Injury Report Dec. 23",
+     "u": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026"
     },
     {
-     "t": "Packers-Bears Injury Report (Dec. 22, 2026)",
-     "u": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+     "t": "Chicago Bears Dealt Packers Injury News As Micah Parsons Return Looms",
+     "u": "https://sports.yahoo.com/nfl/articles/chicago-bears-dealt-packers-injury-164534373.html"
     },
     {
-     "t": "Bears' injury woes in secondary mount as Bills snap eight-game winning streak",
-     "u": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills"
+     "t": "Bears news: Kyler Gordon injury update for Christmas game",
+     "u": "https://clutchpoints.com/nfl/chicago-bears/bears-news-kyler-gordon-injury-update-christmas-game-packers-licking-chops"
     }
    ],
-   "summary": "Green Bay visits Chicago on Christmas Day on a short week. The Bears' eight-game winning streak ended in Buffalo, and their secondary is thin: Kyler Gordon, Clark Phillips, Elijah Hicks and Dillon Thieneman all missed Tuesday's practice. TE Colston Loveland returned to practice. Josh Jacobs and Christian Watson were limited for Green Bay, which is without TE Tucker Kraft (IR)."
+   "summary": "Green Bay visits Chicago on Christmas Day. The Bears got healthier Wednesday: TE Colston Loveland, out since Thanksgiving, and S Dillon Thieneman were full participants, but CB Kyler Gordon (hamstring) is expected to miss the game. Micah Parsons practiced fully for Green Bay after missing one game, while Josh Jacobs and Christian Watson were limited and Tucker Kraft is on IR."
   },
   "nfl_2026_16_HOU_PHI": {
-   "at": "2026-12-23T17:07:00Z",
+   "at": "2026-12-24T00:06:00Z",
    "game": "HOU @ PHI",
    "items": [
     {
-     "at": "2026-12-22T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0.4,
+     "src": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html",
      "team": "PHI",
-     "text": "Sirianni confirmed Tanner McKee starts at QB; Joe Milton III has a high ankle sprain and may miss the rest of the season.",
+     "text": "TE Dallas Goedert (shoulder) is available for the first time since Week 12 after missing three games.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html",
+     "team": "PHI",
+     "text": "Tanner McKee starts at QB; Joe Milton (ankle) is out and rookie Cole Payton is the backup.",
      "total": 0,
      "type": "other"
     },
     {
      "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/",
+     "src": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html",
      "team": "PHI",
-     "text": "Saquon Barkley (neck) is doubtful after missing Tuesday's practice.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
-     "team": "PHI",
-     "text": "Jalen Hurts is out for the season with blood clots in his calf and lungs.",
+     "text": "Out: Saquon Barkley (neck, to IR), Will Shipley, Riq Woolen, Byron Young, Darius Cooper; Tank Bigsby likely leads the run game.",
      "total": 0,
      "type": "injury"
     },
     {
      "at": "2026-12-23T12:00:00Z",
      "impact": 0,
-     "src": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/",
-     "team": "HOU",
-     "text": "Will Anderson Jr. (foot) was limited but is probable; Tank Dell (abdomen) also probable.",
+     "src": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html",
+     "team": "PHI",
+     "text": "Questionable: DT Jalen Carter (neck), CB Jonathan Jones (ankle), CB Kelee Ringo (hamstring).",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-22T12:00:00Z",
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nfl/texans/onsi/texans-vs-eagles-injury-report-houston-rules-out-3-starters-for-tnf",
+     "team": "HOU",
+     "text": "Out: LB Henry To'oTo'o, OL Ed Ingram, DT Tommy Togiai, TE Marlin Klein; WR Tank Dell questionable.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": null,
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/c-j-stroud-texans-bad-075855954.html",
      "team": "HOU",
-     "text": "Texans (5-9) are effectively eliminated and have lost three in a row.",
+     "text": "Texans are effectively eliminated and have lost three in a row.",
      "total": 0,
      "type": "motivation"
     }
@@ -4210,19 +4458,69 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
-     "u": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/"
+     "t": "Tight end Dallas Goedert slated to return against Texans, Tank Bigsby in line to start at running back for Eagles",
+     "u": "https://www.inquirer.com/eagles/nfl-week-16-injury-report-texans-saquon-barkley-dallas-goedert-20261223.html"
     },
     {
-     "t": "NFL Christmas Injury Report: Watson Probable, Barkley Doubtful",
-     "u": "https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/"
-    },
-    {
-     "t": "C.J. Stroud, Texans Get Bad News Before Showdown With Eagles",
-     "u": "https://sports.yahoo.com/nfl/articles/c-j-stroud-texans-bad-075855954.html"
+     "t": "Texans vs. Eagles Injury Report: Houston Rules Out 3 Starters for TNF",
+     "u": "https://www.si.com/nfl/texans/onsi/texans-vs-eagles-injury-report-houston-rules-out-3-starters-for-tnf"
     }
    ],
-   "summary": "Two teams out of the playoff race meet on Christmas Eve. Philadelphia (4-10) starts Tanner McKee with Joe Milton (high ankle sprain) and Jalen Hurts (blood clots) out, and Saquon Barkley is doubtful with a neck injury. Houston (5-9) has lost three straight; Will Anderson Jr. and Tank Dell are expected to play."
+   "summary": "Two teams out of the playoff race meet on Christmas Eve. Philadelphia starts Tanner McKee and has ruled out Saquon Barkley, now headed to injured reserve, plus Will Shipley and Riq Woolen, but TE Dallas Goedert is back after three missed games. Houston has lost three straight and rules out LB Henry To'oTo'o, G Ed Ingram and DT Tommy Togiai."
+  },
+  "nfl_2026_16_LAC_MIA": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "LAC @ MIA",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.chargers.com/news/dolphins-injury-report-week-16-2026",
+     "team": "MIA",
+     "text": "QB Malik Willis (groin) was a full participant Wednesday and starts.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.chargers.com/news/dolphins-injury-report-week-16-2026",
+     "team": "MIA",
+     "text": "G Jonah Savaiinaea (ankle), CB JuJu Brents (knee) and S Zayne Anderson (neck) did not practice Wednesday.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.chargers.com/news/dolphins-injury-report-week-16-2026",
+     "team": "LAC",
+     "text": "WR Tre' Harris (back), LB Daiyan Henley (knee) and S RJ Mickens (shin) did not practice; TE David Njoku limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-20T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nfl.com/news/race-to-the-no-1-pick-all-eyes-on-chargers-dolphins-showdown-in-week-16",
+     "team": "",
+     "text": "Miami (1-13) and Los Angeles (2-12) are the league's two worst records.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Chargers-Dolphins Injury Report Week 16 2026",
+     "u": "https://www.chargers.com/news/dolphins-injury-report-week-16-2026"
+    },
+    {
+     "t": "Race to the No. 1 pick: All eyes on Chargers-Dolphins showdown in Week 16",
+     "u": "https://www.nfl.com/news/race-to-the-no-1-pick-all-eyes-on-chargers-dolphins-showdown-in-week-16"
+    }
+   ],
+   "summary": "The NFL's two worst teams meet in Miami: the Dolphins are 1-13 and the Chargers 2-12. Malik Willis, back from a groin injury, practiced fully and starts for Miami under first-year coach Jeff Hafley. Justin Herbert has played better since the Chargers moved on from coordinator Mike McDaniel. WR Tre' Harris and LB Daiyan Henley missed Wednesday's practice."
   },
   "nfl_2026_16_LA_SEA": {
    "at": "2026-12-23T17:07:00Z",
@@ -4291,6 +4589,182 @@
    ],
    "summary": "A Christmas night NFC West game with playoff stakes: the Rams (8-6) sit just behind Seattle. Davante Adams, out since Week 6 with a hamstring injury, was limited in practice off injured reserve and the Rams hope he plays, possibly on a pitch count. Myles Garrett and Byron Young missed practice; Seattle's Charbonnet, Nelson and Jobe are questionable."
   },
+  "nfl_2026_16_NE_NYJ": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "NE @ NYJ",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets",
+     "team": "NE",
+     "text": "QB Drake Maye (fibula) did not practice; Tommy DeVito (chest) was limited Wednesday.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets",
+     "team": "NE",
+     "text": "RB TreVeyon Henderson (illness) did not practice; RB Rhamondre Stevenson and T Morgan Moses limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets",
+     "team": "NYJ",
+     "text": "No Jets missed practice; edge David Bailey and OL Dylan Parham were limited.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Week 16 Injury Report: Patriots at Jets",
+     "u": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets"
+    }
+   ],
+   "summary": "New England visits the Jets for the second time this season. Drake Maye (fibula) missed practice again and Tommy DeVito, who is starting, was limited with a chest injury; Behren Morton is the next option. RB TreVeyon Henderson was out sick and Rhamondre Stevenson limited. The Jets had no one miss Wednesday's practice."
+  },
+  "nfl_2026_16_SF_KC": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "SF @ KC",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/mike-evans-deebo-samuel-will-not-practice-on-wed",
+     "team": "SF",
+     "text": "WR Mike Evans (bilateral Achilles tendinitis) is unlikely to play; WR Deebo Samuel did not practice Wednesday.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/chiefs-49ers-week-16-wednesday-214500098.html",
+     "team": "KC",
+     "text": "C Creed Humphrey missed Wednesday's practice.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/mike-evans-deebo-samuel-will-not-practice-on-wed",
+     "team": "SF",
+     "text": "The 49ers can clinch the NFC's No. 1 seed with a win plus Bears and Lions losses or ties.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Mike Evans, Deebo Samuel will not practice on Wed.",
+     "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/mike-evans-deebo-samuel-will-not-practice-on-wed"
+    },
+    {
+     "t": "Chiefs-49ers Week 16 Wednesday injury report: Creed Humphrey misses practice",
+     "u": "https://sports.yahoo.com/nfl/articles/chiefs-49ers-week-16-wednesday-214500098.html"
+    }
+   ],
+   "summary": "San Francisco, which can clinch the NFC's top seed with a win and help, visits Kansas City. The 49ers' passing game may be thin: Mike Evans (Achilles tendinitis) is unlikely to play and Deebo Samuel did not practice Wednesday. Chiefs C Creed Humphrey also missed practice."
+  },
+  "nfl_2026_16_TB_ATL": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "TB @ ATL",
+   "items": [
+    {
+     "at": "2026-12-20T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buccaneers.com/news/next-game-tampa-bay-buccaneers-vs-atlanta-falcons-nfl-season-week-16-2026",
+     "team": "ATL",
+     "text": "Andy Dalton starts at QB; Michael Penix Jr. is out with a shoulder injury from Week 13.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-23-anzalone-and-irving-did-not-participate",
+     "team": "ATL",
+     "text": "RB Bijan Robinson (knee) did not practice Wednesday; WR Drake London (concussion) and G Chris Lindstrom limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-23-anzalone-and-irving-did-not-participate",
+     "team": "TB",
+     "text": "RB Bucky Irving (ankle) and LB Alex Anzalone (ankle) did not practice; T Tristan Wirfs and NT Vita Vea are on IR.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-20T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buccaneers.com/news/next-game-tampa-bay-buccaneers-vs-atlanta-falcons-nfl-season-week-16-2026",
+     "team": "",
+     "text": "Both teams are eliminated; Tampa Bay (5-9) and Atlanta (4-10) play for a season sweep.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Buccaneers-Falcons Injury Report Dec. 23",
+     "u": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-23-anzalone-and-irving-did-not-participate"
+    },
+    {
+     "t": "Next game: Buccaneers vs. Falcons, Week 16 2026",
+     "u": "https://www.buccaneers.com/news/next-game-tampa-bay-buccaneers-vs-atlanta-falcons-nfl-season-week-16-2026"
+    }
+   ],
+   "summary": "Two eliminated NFC South teams meet in Atlanta. Andy Dalton starts again for the Falcons with Michael Penix out (shoulder); Bijan Robinson (knee) missed Wednesday's practice and Drake London (concussion) was limited. Tampa Bay is without Tristan Wirfs and Vita Vea (IR), and Bucky Irving and LB Alex Anzalone did not practice."
+  },
+  "nfl_2026_16_TEN_LV": {
+   "at": "2026-12-24T00:06:00Z",
+   "game": "TEN @ LV",
+   "items": [
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.raiders.com/news/raiders-titans-week-16-injury-report",
+     "team": "LV",
+     "text": "DE Maxx Crosby, S Jeremy Chinn, TE Michael Mayer and DT Folorunso Fatukasi did not practice; TE Brock Bowers limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-23T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.raiders.com/news/raiders-titans-week-16-injury-report",
+     "team": "TEN",
+     "text": "WR Carnell Tate and DL John Franklin-Myers did not practice Wednesday.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Raiders-Titans Week 16 Injury Report",
+     "u": "https://www.raiders.com/news/raiders-titans-week-16-injury-report"
+    },
+    {
+     "t": "Maxx Crosby misses Las Vegas Raiders practice with shoulder injury, Brock Bowers limited",
+     "u": "https://www.reviewjournal.com/sports/raiders/maxx-crosby-doesnt-practice-for-raiders-but-not-ruled-out-for-sundays-game-3930853/"
+    }
+   ],
+   "summary": "Tennessee visits Las Vegas. The Raiders' Wednesday report was worrying: DE Maxx Crosby (shoulder), S Jeremy Chinn and TE Michael Mayer did not practice and TE Brock Bowers was limited. For the Titans, WR Carnell Tate and DL John Franklin-Myers sat out."
+  },
   "nfl_2026_16_WAS_MIN": {
    "at": "2026-12-23T17:07:00Z",
    "game": "WAS @ MIN",
@@ -4325,8 +4799,8 @@
   }
  },
  "meta": {
-  "at": "2026-12-23T17:08:00Z",
-  "games": 23,
-  "note": "3 NFL, 15 NBA (Dec 23 slate), 5 EPL Boxing Day; EPL press conferences still to come."
+  "at": "2026-12-24T00:08:00Z",
+  "games": 14,
+  "note": "Week 16 NFL Christmas and Sunday games plus Hull-Liverpool and Newcastle-Man City."
  }
 }
