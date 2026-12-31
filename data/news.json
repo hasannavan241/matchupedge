@@ -36,6 +36,14 @@
    ],
    "summary": "Brighton, who drew at Tottenham on 29 December, are still without captain Lewis Dunk, Kaoru Mitoma, Evan Ferguson, Malick Yalcouye and Zadok Yohanna. Pochettino's United, near the bottom, play Sunderland first and carry a long absence list: Ugarte, Sesko, Baleba, Yoro and De Ligt, with Matheus Cunha ill."
   },
+  "epl_401878729": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "Bournemouth v Aston Villa",
+   "items": [],
+   "lg": "epl",
+   "sources": [],
+   "summary": "Marco Rose's Bournemouth host Unai Emery's Aston Villa on 2 January. No confirmed team news was found yet; the managers' pre-match press conferences are still to come."
+  },
   "epl_401878730": {
    "at": "2026-12-30T17:06:38Z",
    "game": "Coventry v Brentford",
@@ -757,15 +765,24 @@
    "summary": "Liverpool host Coventry after the trip to Villa, with Milos Kerkez back from his ban. Ekitike, Gravenberch, Bradley and Endo remain out and Virgil van Dijk's knee is a worry. Frank Lampard's Coventry, 16th and winless in four, are without Haji Wright, Taiwo Awoniyi and Josh Eccles."
   },
   "epl_401879182": {
-   "at": "2026-12-30T00:05:00Z",
+   "at": "2026-12-31T00:10:00Z",
    "game": "Leeds v Everton",
    "items": [
     {
-     "at": "2026-12-26T12:00:00Z",
+     "at": "2026-12-30T12:00:00Z",
      "impact": -0.05,
-     "src": "https://www.footballdream.in/blog/leeds-united-vs-everton-gw19-premier-league-2026-27",
+     "src": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html",
      "team": "Leeds",
-     "text": "Brenden Aaronson (foot) and Mateo Joseph (knee) are out; Gudmundsson, Stach and Okafor were doubts.",
+     "text": "Brenden Aaronson (ankle) and Mateo Joseph (knee) are out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": -0.05,
+     "src": "https://uk.headtopics.com/news/farke-s-leeds-team-news-for-new-year-s-day-everton-clash-91152672",
+     "team": "Leeds",
+     "text": "Doubts: Joe Rodon, Noah Okafor, Gabi Gudmundsson and Sean Longstaff; Anton Stach's minutes will be managed.",
      "total": 0,
      "type": "injury"
     },
@@ -782,11 +799,15 @@
    "lg": "epl",
    "sources": [
     {
-     "t": "Leeds United vs Everton GW19 Premier League 2026-27 (Football Dream)",
-     "u": "https://www.footballdream.in/blog/leeds-united-vs-everton-gw19-premier-league-2026-27"
+     "t": "Leeds predicted lineup vs. Everton: Daniel Farke to make two changes? (Sports Mole)",
+     "u": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html"
+    },
+    {
+     "t": "Farke's Leeds team news for New Year's Day Everton clash (Head Topics)",
+     "u": "https://uk.headtopics.com/news/farke-s-leeds-team-news-for-new-year-s-day-everton-clash-91152672"
     }
    ],
-   "summary": "Daniel Farke's Leeds, high up the table after a strong first half of the season, host David Moyes' Everton, who have won one of their last five. Leeds are without Brenden Aaronson and Mateo Joseph and have several knocks to assess; Everton are missing Christian Norgaard. The managers' pre-match news is still to come."
+   "summary": "Fourth-placed Leeds come off a 5-0 win over Hull and host David Moyes' Everton on New Year's Day. Brenden Aaronson and Mateo Joseph are out, and Daniel Farke has late calls on Joe Rodon, Noah Okafor, Gabi Gudmundsson and Sean Longstaff, with Anton Stach's minutes managed. Everton are without Christian Norgaard."
   },
   "epl_401879184": {
    "at": "2026-12-30T17:06:38Z",
@@ -4394,7 +4415,7 @@
    "summary": "Washington (6-7-1) visits Minnesota (10-4) on Saturday night. Frankie Luvu is active for the Commanders, who are without WR Treylon Burks, S Quan Martin and DE Charles Omenihu. Kirk Cousins starts for the Vikings, who have OLB Kyle Van Noy and CB James Pierre inactive."
   },
   "nfl_2026_17_BAL_CIN": {
-   "at": "2026-12-30T17:06:38Z",
+   "at": "2026-12-31T00:10:00Z",
    "game": "BAL @ CIN",
    "items": [
     {
@@ -4407,34 +4428,34 @@
      "type": "other"
     },
     {
-     "at": "2026-12-29T22:51:00Z",
+     "at": "2026-12-30T20:02:00Z",
      "impact": 0,
-     "src": "https://news-usa.today/ravens-hamilton-humphrey-stanley-remain-dnps-second/",
+     "src": "https://sports.yahoo.com/nfl/articles/ravens-rule-multiple-starters-ahead-200236769.html",
      "team": "BAL",
-     "text": "Kyle Hamilton (groin), Marlon Humphrey (stinger) and Ronnie Stanley (ankle) did not practise Monday or Tuesday.",
+     "text": "Ruled out: S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), T Ronnie Stanley (ankle), CB Chidobe Awuzie (neck).",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-29T22:51:00Z",
+     "at": "2026-12-30T12:00:00Z",
      "impact": 0,
-     "src": "https://news-usa.today/ravens-hamilton-humphrey-stanley-remain-dnps-second/",
+     "src": "https://sports.yahoo.com/nfl/articles/ravens-rule-multiple-starters-ahead-200236769.html",
      "team": "BAL",
-     "text": "Safety Jaylinn Hawkins (back) was placed on injured reserve, ending his season.",
+     "text": "Safety Jaylinn Hawkins (back) went to injured reserve; CB Nate Wiggins is back from a concussion.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-29T23:18:00Z",
+     "at": "2026-12-29T12:00:00Z",
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-injury-report-231816760.html",
      "team": "CIN",
-     "text": "Dax Hill is in the concussion protocol; Dalton Risner (illness) missed two practices; Shemar Stewart and Cedric Johnson look out.",
+     "text": "Dax Hill is in the concussion protocol and Dalton Risner (illness) missed practice.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-29T22:51:00Z",
+     "at": "2026-12-29T12:00:00Z",
      "impact": 0,
      "src": "https://news-usa.today/ravens-hamilton-humphrey-stanley-remain-dnps-second/",
      "team": "CIN",
@@ -4446,15 +4467,137 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Ravens' Hamilton, Humphrey, Stanley Remain DNPs for Second Day",
-     "u": "https://news-usa.today/ravens-hamilton-humphrey-stanley-remain-dnps-second/"
+     "t": "Ravens Rule Out Multiple Starters Ahead of Bengals Matchup (Yahoo Sports)",
+     "u": "https://sports.yahoo.com/nfl/articles/ravens-rule-multiple-starters-ahead-200236769.html"
     },
     {
-     "t": "Bengals vs. Ravens Injury Report: Dalton Risner, Dax Hill still sidelined",
+     "t": "Bengals vs. Ravens Injury Report: Dalton Risner, Dax Hill still sidelined (Yahoo Sports)",
      "u": "https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-injury-report-231816760.html"
     }
    ],
-   "summary": "Cincinnati (10-5) can clinch the AFC North by beating Baltimore on New Year's Eve; Joe Burrow (ribs) is practising fully. The Ravens (5-9-1), out of the playoff race, stay with Jacoby Brissett, while Kyle Hamilton, Marlon Humphrey and Ronnie Stanley missed the first two practices and Jaylinn Hawkins went to injured reserve."
+   "summary": "Cincinnati can clinch the AFC North by beating Baltimore on New Year's Eve, with Joe Burrow practising fully. The Ravens, out of the race, stay with Jacoby Brissett and have ruled out Kyle Hamilton, Marlon Humphrey, Ronnie Stanley and Chidobe Awuzie; Nate Wiggins is back from a concussion."
+  },
+  "nfl_2026_17_BUF_MIA": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "BUF @ MIA",
+   "items": [
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17",
+     "team": "MIA",
+     "text": "QB Malik Willis (core muscle) is out for the season; rookie Kyle McCord starts.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/buffalo-bills/bills-dalton-kincaid-injury-update-dolphins/",
+     "team": "BUF",
+     "text": "WR DJ Moore (knee) and TE Dawson Knox did not practise Wednesday; TE Dalton Kincaid (hip) was limited.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17",
+     "team": "BUF",
+     "text": "A win clinches the AFC's No. 1 seed and home-field advantage.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Top Storylines for Bills vs. Dolphins (buffalobills.com)",
+     "u": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17"
+    },
+    {
+     "t": "Bills Announce Troubling Dalton Kincaid Injury News Ahead of Dolphins Showdown (Heavy)",
+     "u": "https://heavy.com/sports/nfl/buffalo-bills/bills-dalton-kincaid-injury-update-dolphins/"
+    }
+   ],
+   "summary": "Buffalo clinches the AFC's top seed with a win in Miami or a Jacksonville loss. The Dolphins lost Malik Willis for the season and turn back to rookie Kyle McCord, who struggled in the first meeting. DJ Moore and Dawson Knox missed Wednesday's practice; Dalton Kincaid was limited."
+  },
+  "nfl_2026_17_DET_CHI": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "DET @ CHI",
+   "items": [
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-140206473.html",
+     "team": "DET",
+     "text": "Penei Sewell needs knee surgery and is out.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/ben-johnson-shares-injury-updates-185539729.html",
+     "team": "CHI",
+     "text": "CB Kyler Gordon (hamstring) and CB Clark Phillips (knee) have missed two games; Phillips has not practised.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/dan-campbell-ben-johnson-bask-012245091.html",
+     "team": "",
+     "text": "The NFC North title and the No. 2 seed are at stake for both teams.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Dan Campbell, Ben Johnson bask in stakes of Lions-Bears matchup (Yahoo Sports)",
+     "u": "https://sports.yahoo.com/nfl/articles/dan-campbell-ben-johnson-bask-012245091.html"
+    },
+    {
+     "t": "Ben Johnson shares injury updates on Bears secondary (Yahoo Sports)",
+     "u": "https://sports.yahoo.com/nfl/articles/ben-johnson-shares-injury-updates-185539729.html"
+    }
+   ],
+   "summary": "A division decider: a Lions win clinches the NFC North, while Chicago is one win from its second straight title, with the No. 2 seed also in play. Detroit is without Penei Sewell (knee surgery); Chicago's secondary is thin, with Kyler Gordon and Clark Phillips having missed two games."
+  },
+  "nfl_2026_17_IND_CLE": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "IND @ CLE",
+   "items": [
+    {
+     "at": "2026-12-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/cleveland-browns/colts-qb-decision-turnover-nightmare/",
+     "team": "IND",
+     "text": "Shane Steichen says Anthony Richardson stays the starter despite five turnovers and an elbow knock last week.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/cleveland-browns/colts-qb-decision-turnover-nightmare/",
+     "team": "CLE",
+     "text": "DT Maliek Collins is out for the season.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Colts Make QB Decision for Browns Game After 5-Turnover Nightmare (Heavy)",
+     "u": "https://heavy.com/sports/nfl/cleveland-browns/colts-qb-decision-turnover-nightmare/"
+    }
+   ],
+   "summary": "Indianapolis (4-11) sticks with Anthony Richardson after his five-turnover game against Cincinnati, though he took a blow to his left elbow. Cleveland keeps evaluating Shedeur Sanders over the final starts before choosing its 2027 quarterback, and has lost DT Maliek Collins for the season."
   },
   "nfl_2026_17_KC_LAC": {
    "at": "2026-12-30T17:06:38Z",
@@ -4506,25 +4649,312 @@
    ],
    "summary": "Kansas City visit the Chargers at SoFi on Saturday night. Patrick Mahomes (knee/hamstring) practised fully, but Xavier Worthy (shoulder) did not practise and backup Justin Fields was away for personal reasons. The Chargers put defensive lineman Teair Tart on season-ending injured reserve, and Daiyan Henley (knee) sat out Tuesday."
   },
-  "nfl_2026_17_WAS_JAX": {
-   "at": "2026-12-30T00:05:00Z",
-   "game": "WAS @ JAX",
+  "nfl_2026_17_LA_TB": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "LA @ TB",
    "items": [
     {
-     "at": "2026-12-29T12:00:00Z",
+     "at": "2026-12-28T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/commanders-announce-bad-news-pass-202647976.html",
-     "team": "WAS",
-     "text": "Edge Deatrich Wise Jr. was placed on injured reserve; Charles Omenihu (calf) did not practice Tuesday.",
+     "src": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers",
+     "team": "LA",
+     "text": "Puka Nacua had knee surgery; Sean McVay says Davante Adams (hamstring) is unlikely to play.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-29T12:00:00Z",
+     "at": "2026-12-28T12:00:00Z",
      "impact": 0,
-     "src": "https://www.hogshaven.com/washington-commanders-injuries/465517/commanders-jaguars-tuesday-injury-report-treylon-burks-quan-martin-branon-aiyuk-jauan-jennings-stefon-diggs",
+     "src": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers",
+     "team": "LA",
+     "text": "Myles Garrett has swelling in his surgically repaired knee; Colby Parkinson is expected to play.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers",
+     "team": "LA",
+     "text": "Must-win: the Rams are eliminated with a loss.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Rams don't expect to have WR Davante Adams back for must-win game at Buccaneers (FOX Sports)",
+     "u": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers"
+    }
+   ],
+   "summary": "The 8-7 Rams must win their last two games and need Minnesota to lose twice to reach the playoffs. They are without Puka Nacua (knee surgery) and probably Davante Adams (hamstring); Myles Garrett has swelling in his repaired knee."
+  },
+  "nfl_2026_17_LV_ARI": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "LV @ ARI",
+   "items": [
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/raiders-cardinals-wednesday-week-17-225110345.html",
+     "team": "LV",
+     "text": "Did not practise Wednesday: DE Maxx Crosby (shoulder), DT Folorunso Fatukasi, CB Taron Johnson (concussion).",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/raiders-cardinals-wednesday-week-17-225110345.html",
+     "team": "ARI",
+     "text": "Estimated non-participants: CB Denzel Burke (concussion), LB Josh Sweat (foot), QB Kedon Slovis (chest).",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Raiders-Cardinals Wednesday Week 17 injury report (Yahoo Sports)",
+     "u": "https://sports.yahoo.com/nfl/articles/raiders-cardinals-wednesday-week-17-225110345.html"
+    }
+   ],
+   "summary": "Las Vegas missed Maxx Crosby (shoulder), Folorunso Fatukasi and three players in the concussion protocol at Wednesday's practice, though Jeremy Chinn returned. Arizona only walked through; Denzel Burke, Josh Sweat and backup QB Kedon Slovis were listed as non-participants."
+  },
+  "nfl_2026_17_MIN_NYJ": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "MIN @ NYJ",
+   "items": [
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026",
+     "team": "NYJ",
+     "text": "Geno Smith (knee, likely MCL) starts only if healthy; otherwise rookie Cade Klubnik starts.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026",
+     "team": "NYJ",
+     "text": "OL Anez Cooper was activated from injured reserve; OL Jordan Meredith went to IR.",
+     "total": 0,
+     "type": "other"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Jets Notebook: Geno Smith injury update, Cade Klubnik (newyorkjets.com)",
+     "u": "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026"
+    }
+   ],
+   "summary": "The Jets have won four of five since a 2-8 start, with the defence allowing under 15 points a game since Brian Duker took over play-calling. Geno Smith hurt his knee (likely MCL) against New England and starts only if healthy; otherwise rookie Cade Klubnik, who threw for 260 yards in relief, gets the nod."
+  },
+  "nfl_2026_17_NO_ATL": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "NO @ ATL",
+   "items": [
+    {
+     "at": "2026-12-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://fieldlevelmedia.com/news/daniel-jones-expected-to-start-again-for-falcons-vs-saints/",
+     "team": "ATL",
+     "text": "Expected starter is Daniel Jones, not Andy Dalton.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://fieldlevelmedia.com/news/daniel-jones-expected-to-start-again-for-falcons-vs-saints/",
+     "team": "ATL",
+     "text": "Michael Penix Jr. is on injured reserve with a sprained throwing shoulder.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Daniel Jones expected to start again for Falcons vs. Saints (Field Level Media)",
+     "u": "https://fieldlevelmedia.com/news/daniel-jones-expected-to-start-again-for-falcons-vs-saints/"
+    }
+   ],
+   "summary": "Atlanta has turned to Daniel Jones, its fourth starting quarterback of the season, with an eye on 2027; Kevin Stefanski says Jones starts again after a 26-9 debut loss to Tampa Bay. Michael Penix Jr. is on injured reserve with a throwing-shoulder sprain."
+  },
+  "nfl_2026_17_NYG_DAL": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "NYG @ DAL",
+   "items": [
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17",
+     "team": "NYG",
+     "text": "J.J. McCarthy fractured his throwing thumb; Jameis Winston starts.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17",
+     "team": "NYG",
+     "text": "CB Greg Newsome II was designated to return from injured reserve (ankle).",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://bolavip.com/en/nfl/jerry-jones-latest-injury-update-on-cowboys-star-ceedee-lamb-catches-attention-of-ny-giants-john-harbaugh",
+     "team": "DAL",
+     "text": "CeeDee Lamb is in the concussion protocol; his status is uncertain.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17",
+     "team": "NYG",
+     "text": "A win can clinch the NFC East, depending on Washington's result.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Injury Update: Latest on J.J. McCarthy (thumb); Jameis Winston to start (giants.com)",
+     "u": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17"
+    },
+    {
+     "t": "Jerry Jones drops CeeDee Lamb injury update (Bolavip)",
+     "u": "https://bolavip.com/en/nfl/jerry-jones-latest-injury-update-on-cowboys-star-ceedee-lamb-catches-attention-of-ny-giants-john-harbaugh"
+    }
+   ],
+   "summary": "The 8-6-1 Giants lead the NFC East by a game and can clinch in Dallas, depending on Washington's result. J.J. McCarthy broke his throwing thumb, so Jameis Winston starts. Dallas, out of contention, waits on CeeDee Lamb, who is in the concussion protocol."
+  },
+  "nfl_2026_17_PHI_SF": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "PHI @ SF",
+   "items": [
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers",
+     "team": "PHI",
+     "text": "Tanner McKee starts; Cole Payton may also play some packages.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers",
+     "team": "PHI",
+     "text": "LB Jeremiah Trotter Jr. reportedly tore his ACL and is likely out for the season.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Nick Sirianni: Eagles could play both Tanner McKee, Cole Payton at 49ers (philadelphiaeagles.com)",
+     "u": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers"
+    }
+   ],
+   "summary": "Philadelphia goes west with Tanner McKee at quarterback; Nick Sirianni says Cole Payton may also get packages. The Eagles lost LB Jeremiah Trotter Jr. to a reported torn ACL in the loss to Houston and carry a long injury list. San Francisco leads the NFC West."
+  },
+  "nfl_2026_17_PIT_TEN": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "PIT @ TEN",
+   "items": [
+    {
+     "at": "2026-12-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.foxsports.com/stories/nfl/steelers-start-rookie-qb-drew-allar-vs-titans-after-benching-will-howard",
+     "team": "PIT",
+     "text": "Rookie Drew Allar makes his first start after Will Howard was benched; Mason Rudolph (hamstring) is hurt.",
+     "total": 0,
+     "type": "other"
+    },
+    {
+     "at": "2026-12-27T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.foxsports.com/stories/nfl/steelers-start-rookie-qb-drew-allar-vs-titans-after-benching-will-howard",
+     "team": "PIT",
+     "text": "Pittsburgh holds the last AFC wild-card spot by half a game.",
+     "total": 0,
+     "type": "motivation"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Steelers start rookie QB Drew Allar vs. Titans after benching Will Howard (FOX Sports)",
+     "u": "https://www.foxsports.com/stories/nfl/steelers-start-rookie-qb-drew-allar-vs-titans-after-benching-will-howard"
+    }
+   ],
+   "summary": "Pittsburgh has lost three straight but still holds a wild-card spot by half a game. Mike McCarthy turns to rookie Drew Allar, the team's fourth starting quarterback of the season, after Will Howard threw four interceptions; Mason Rudolph has a hamstring injury."
+  },
+  "nfl_2026_17_SEA_CAR": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "SEA @ CAR",
+   "items": [
+    {
+     "at": "2026-12-28T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/seahawks-zach-charbonnet-josh-jobe-202532358.html",
+     "team": "SEA",
+     "text": "Mike Macdonald is optimistic Zach Charbonnet and Josh Jobe can return; both must practise first.",
+     "total": 0,
+     "type": "injury"
+    }
+   ],
+   "lg": "nfl",
+   "sources": [
+    {
+     "t": "Seahawks' Zach Charbonnet, Josh Jobe injury updates put Week 17 in play (Yahoo Sports)",
+     "u": "https://sports.yahoo.com/nfl/articles/seahawks-zach-charbonnet-josh-jobe-202532358.html"
+    }
+   ],
+   "summary": "Seattle hopes to get RB Zach Charbonnet (concussion) and CB Josh Jobe (knee) back after both missed the Christmas game against the Rams; each must practise first. Carolina's left guard Damien Lewis is listed as doubtful."
+  },
+  "nfl_2026_17_WAS_JAX": {
+   "at": "2026-12-31T00:10:00Z",
+   "game": "WAS @ JAX",
+   "items": [
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/commanders-vs-jaguars-wednesday-injury-210642496.html",
      "team": "WAS",
-     "text": "Stefon Diggs (illness) missed Tuesday's practice; Terry McLaurin is still on the reserve list.",
+     "text": "Did not practise Wednesday: WR Stefon Diggs (illness), LT Brandon Coleman (knee), S Quan Martin, S Percy Butler, WR Treylon Burks.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://sports.yahoo.com/nfl/articles/commanders-vs-jaguars-wednesday-injury-210642496.html",
+     "team": "WAS",
+     "text": "DL Charles Omenihu (calf, three games missed) was limited Wednesday; not yet certain to play.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.si.com/nfl/jaguars/onsi/jacksonville-commanders-injury-report-travis-hunter-jessie-bates-bring-good-news-ahead-of-week-17",
+     "team": "JAX",
+     "text": "CB/WR Travis Hunter (thumb) and S Jessie Bates (concussion) were limited; WR Brian Thomas Jr. did not practise.",
      "total": 0,
      "type": "injury"
     },
@@ -4533,7 +4963,7 @@
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/dan-quinn-commanders-talking-heavy-214723699.html",
      "team": "",
-     "text": "Both teams are in playoff races with two weeks left; Dan Quinn calls Jacksonville a heavy hitter.",
+     "text": "Both teams are in playoff races with two weeks left.",
      "total": 0,
      "type": "motivation"
     }
@@ -4541,28 +4971,20 @@
    "lg": "nfl",
    "sources": [
     {
-     "t": "Commanders announce bad news on pass-rushers before Jaguars game (Yahoo Sports)",
-     "u": "https://sports.yahoo.com/nfl/articles/commanders-announce-bad-news-pass-202647976.html"
+     "t": "Commanders vs. Jaguars Wednesday injury report: Veteran DL returns after long layoff (Yahoo Sports)",
+     "u": "https://sports.yahoo.com/nfl/articles/commanders-vs-jaguars-wednesday-injury-210642496.html"
     },
     {
-     "t": "Commanders vs. Jaguars Tuesday injury report: Stefon Diggs a DNP (Hogs Haven)",
-     "u": "https://www.hogshaven.com/washington-commanders-injuries/465517/commanders-jaguars-tuesday-injury-report-treylon-burks-quan-martin-branon-aiyuk-jauan-jennings-stefon-diggs"
-    },
-    {
-     "t": "Dan Quinn: Commanders talking 'heavy hitter' Jaguars, not playoff chances (Yahoo Sports)",
-     "u": "https://sports.yahoo.com/nfl/articles/dan-quinn-commanders-talking-heavy-214723699.html"
-    },
-    {
-     "t": "Battered Commanders won't use injuries as excuses ahead of pivotal game vs. Jaguars (Washington Times)",
-     "u": "https://www.washingtontimes.com/news/2026/dec/29/battered-commanders-wont-use-injuries-excuses-ahead-pivotal-game-vs/"
+     "t": "Jaguars-Commanders Injury Report: Travis Hunter, Jessie Bates bring good news (SI)",
+     "u": "https://www.si.com/nfl/jaguars/onsi/jacksonville-commanders-injury-report-travis-hunter-jessie-bates-bring-good-news-ahead-of-week-17"
     }
    ],
-   "summary": "Washington, still in the playoff hunt after a win over Minnesota, go to Jacksonville, who beat Dallas last week and are chasing a place of their own. The Commanders are banged up: Deatrich Wise Jr. went to injured reserve, Charles Omenihu and Stefon Diggs missed Tuesday's practice, and Terry McLaurin remains on the reserve list."
+   "summary": "Two playoff chasers meet in Jacksonville, and the result also bears on Buffalo's hold on the AFC top seed and on the NFC East. Washington missed Stefon Diggs, Brandon Coleman and Quan Martin at Wednesday's practice, while Charles Omenihu was limited in his return from a calf injury. Jacksonville's Travis Hunter and Jessie Bates were limited; Brian Thomas Jr. sat out."
   }
  },
  "meta": {
-  "at": "2026-12-30T17:12:00Z",
-  "games": 21,
-  "note": "2 NFL, 6 NBA, 13 EPL refreshed; Davis trade to GS noted"
+  "at": "2026-12-31T00:10:00Z",
+  "games": 15,
+  "note": "13 NFL, 2 EPL; Falcons start Daniel Jones; Geno Smith a knee doubt"
  }
 }
