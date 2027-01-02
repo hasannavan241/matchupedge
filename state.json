@@ -1,0 +1,245 @@
+{
+ "inputs": "14245c1d0088",
+ "live": {
+  "inj_n": 233,
+  "inj_at": "2027-01-02T14:37:59Z",
+  "nba_inj_n": 132,
+  "nba_inj_at": "2027-01-02T14:37:59Z",
+  "qb_n": 32,
+  "qb_at": "2027-01-02T14:37:59Z",
+  "wx_n": 11,
+  "epl_dates": 62,
+  "epl_at": "2027-01-02T14:37:59Z",
+  "nba_lines_n": 10,
+  "errors": []
+ },
+ "refit": false,
+ "season": 2026,
+ "week": 17,
+ "games": 15,
+ "players": 278,
+ "built": "2027-01-02T14:38:12Z",
+ "kickoffs": [
+  "2027-01-02T21:30:00Z",
+  "2027-01-03T01:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T18:00:00Z",
+  "2027-01-03T21:05:00Z",
+  "2027-01-03T21:25:00Z",
+  "2027-01-03T21:25:00Z",
+  "2027-01-04T01:20:00Z",
+  "2027-01-05T01:15:00Z"
+ ],
+ "made": "2027-01-02 08:38 CT",
+ "ts": "2027-01-02T14:38:12Z",
+ "fingerprint": {
+  "games": "878ef86fb251",
+  "players": "ba8e10ebdb98"
+ },
+ "record": {
+  "saved": 192,
+  "graded": 175,
+  "won": 125,
+  "lost": 50
+ },
+ "nba": {
+  "season": 2027,
+  "dates": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "games": 18,
+  "players": 332,
+  "tips": [
+   "2027-01-02T18:00:00Z",
+   "2027-01-02T22:00:00Z",
+   "2027-01-03T00:00:00Z",
+   "2027-01-03T00:00:00Z",
+   "2027-01-03T00:30:00Z",
+   "2027-01-03T01:00:00Z",
+   "2027-01-03T01:00:00Z",
+   "2027-01-03T01:30:00Z",
+   "2027-01-03T02:00:00Z",
+   "2027-01-03T03:00:00Z",
+   "2027-01-03T22:00:00Z",
+   "2027-01-03T22:30:00Z",
+   "2027-01-03T23:00:00Z",
+   "2027-01-04T00:00:00Z",
+   "2027-01-04T00:00:00Z",
+   "2027-01-04T00:00:00Z",
+   "2027-01-04T00:00:00Z",
+   "2027-01-04T01:00:00Z"
+  ],
+  "inj_n": 132,
+  "fingerprint": {
+   "games": "18553f92f3d5",
+   "players": "97319f13fbba"
+  },
+  "record": {
+   "saved": 530,
+   "graded": 512,
+   "won": 337,
+   "lost": 175
+  }
+ },
+ "epl": {
+  "season": 2026,
+  "dates": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "games": 8,
+  "src": "espn",
+  "kickoffs": [
+   "2027-01-02T15:00:00Z",
+   "2027-01-02T15:00:00Z",
+   "2027-01-02T15:00:00Z",
+   "2027-01-02T15:00:00Z",
+   "2027-01-02T15:00:00Z",
+   "2027-01-02T17:30:00Z",
+   "2027-01-03T14:00:00Z",
+   "2027-01-03T16:30:00Z"
+  ],
+  "fingerprint": {
+   "games": "61e18b390c5e"
+  },
+  "record": {
+   "saved": 113,
+   "graded": 105,
+   "won": 53,
+   "lost": 52
+  }
+ },
+ "ok": true,
+ "at": "2027-01-02T14:37:53Z",
+ "took": 106,
+ "steps": [
+  [
+   "download",
+   3.9,
+   "season 2026",
+   true
+  ],
+  [
+   "nba download",
+   0.6,
+   "season 2027",
+   true
+  ],
+  [
+   "epl download",
+   1.1,
+   "season 2026-27",
+   true
+  ],
+  [
+   "live inputs",
+   10.9,
+   "233 NFL injury listings, 132 NBA, depth charts for 32 teams, 11 forecasts, EPL scoreboard for 62 dates, 10 NBA lines",
+   true
+  ],
+  [
+   "epl players",
+   2.7,
+   "2025-26 complete (380 matches); 2026-27: 182 matches (1 new); teamsheets for 5 of 5 matches starting soon",
+   true
+  ],
+  [
+   "model",
+   0.1,
+   "model is current: fitted on 3803 games through 2026_17_BAL_CIN",
+   true
+  ],
+  [
+   "grade",
+   0.0,
+   "0 newly graded",
+   true
+  ],
+  [
+   "build",
+   34.1,
+   "season 2026 week 17: 15 games, 278 players (picks 878ef86fb251, players ba8e10ebdb98)",
+   true
+  ],
+  [
+   "check",
+   12.6,
+   "page ok",
+   true
+  ],
+  [
+   "save picks",
+   0.0,
+   "0 picks saved or changed; 192 on record, 125-50 graded",
+   true
+  ],
+  [
+   "nba model",
+   0.1,
+   "model is current: fitted on 15991 games through 2027-01-01",
+   true
+  ],
+  [
+   "nba grade",
+   0.1,
+   "0 newly graded",
+   true
+  ],
+  [
+   "nba build",
+   7.5,
+   "18 games on 2027-01-02 and 2027-01-03, 332 players, 132 listed injured (picks 18553f92f3d5, players 97319f13fbba)",
+   true
+  ],
+  [
+   "nba check",
+   8.0,
+   "nba page ok",
+   true
+  ],
+  [
+   "nba save picks",
+   0.0,
+   "1 picks saved or changed; 530 on record, 337-175 graded",
+   true
+  ],
+  [
+   "epl model",
+   16.2,
+   "fit on 7022 matches: 3358 of 6262 results in testing (53.6%), log loss 0.9757",
+   true
+  ],
+  [
+   "epl grade",
+   0.0,
+   "1 newly graded",
+   true
+  ],
+  [
+   "epl build",
+   2.7,
+   "8 matches on 2027-01-02, 2027-01-03 from the espn schedule (picks 61e18b390c5e)",
+   true
+  ],
+  [
+   "epl check",
+   5.2,
+   "epl page ok",
+   true
+  ],
+  [
+   "epl save picks",
+   0.0,
+   "2 picks saved or changed; 113 on record, 53-52 graded",
+   true
+  ]
+ ],
+ "errors": []
+}
