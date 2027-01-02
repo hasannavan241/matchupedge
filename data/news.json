@@ -37,7 +37,7 @@
    "summary": "Brighton host Pochettino's United on Saturday lunchtime still without captain Lewis Dunk, and Kaoru Mitoma is now listed out alongside Evan Ferguson and Malick Yalcouye. United arrive after a 2-0 win over Sunderland with no fresh injury concerns; only Manuel Ugarte is out long-term."
   },
   "epl_401878729": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "Bournemouth v Aston Villa",
    "items": [
     {
@@ -4019,51 +4019,6 @@
    ],
    "summary": "The NFL's two worst teams meet in Miami: the Dolphins are 1-13 and the Chargers 2-12. Malik Willis starts for Miami, which made G Jonah Savaiinaea, CB JuJu Brents and S Zayne Anderson inactive. The Chargers ruled out WR Tre' Harris again, with TE David Njoku and RB Kimani Vidal questionable."
   },
-  "nfl_2026_16_LA_SEA": {
-   "at": "2026-12-26T00:07:10Z",
-   "game": "LA @ SEA",
-   "items": [
-    {
-     "at": "2026-12-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
-     "team": "LA",
-     "text": "OLB Myles Garrett (knee) is active; WR Davante Adams and LB Omar Speights are inactive.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-25T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.seahawks.com/news/seahawks-vs-rams-week-16-inactives-x2127",
-     "team": "SEA",
-     "text": "Inactive: RB Zach Charbonnet (concussion), CB Josh Jobe, WR Irvin Charles and T Bobby Hart.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": null,
-     "impact": 0,
-     "src": "https://cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window",
-     "team": "",
-     "text": "Rams (8-6) are chasing Seattle, directly ahead of them, with a rematch in Week 18.",
-     "total": 0,
-     "type": "motivation"
-    }
-   ],
-   "lg": "nfl",
-   "sources": [
-    {
-     "t": "Myles Garrett is active for Rams-Seahawks on Christmas",
-     "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas"
-    },
-    {
-     "t": "Seahawks vs. Rams Week 16 Inactives",
-     "u": "https://www.seahawks.com/news/seahawks-vs-rams-week-16-inactives-x2127"
-    }
-   ],
-   "summary": "A Christmas night NFC West game with playoff stakes, the Rams chasing Seattle. Myles Garrett (knee) is active for Los Angeles despite being questionable, while Davante Adams and LB Omar Speights are inactive. Seattle's inactives include RB Zach Charbonnet, CB Josh Jobe and WR Irvin Charles."
-  },
   "nfl_2026_16_NE_NYJ": {
    "at": "2026-12-27T17:07:15Z",
    "game": "NE @ NYJ",
@@ -4549,7 +4504,7 @@
    "summary": "Cincinnati clinches the AFC North with a win tonight. Baltimore, out of the race, starts Jacoby Brissett and has declared Kyle Hamilton, Marlon Humphrey and Chidobe Awuzie inactive, with Ronnie Stanley out. The Bengals are without Dax Hill, Dalton Risner and Shemar Stewart, while Joe Burrow and Chase Brown practised fully all week."
   },
   "nfl_2026_17_BUF_MIA": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "BUF @ MIA",
    "items": [
     {
@@ -4558,15 +4513,6 @@
      "src": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17",
      "team": "MIA",
      "text": "QB Malik Willis (core muscle) is out for the season; rookie Kyle McCord starts.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-31",
-     "team": "BUF",
-     "text": "WR DJ Moore (knee), TE Dalton Kincaid (hip) and TE Dawson Knox did not practise Thursday.",
      "total": 0,
      "type": "injury"
     },
@@ -4587,6 +4533,15 @@
      "text": "A win clinches the AFC's No. 1 seed and home-field advantage.",
      "total": 0,
      "type": "motivation"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/buffalo-bills/bills-dalton-kincaid-injury-update-dolphins/",
+     "team": "BUF",
+     "text": "WR DJ Moore (knee) and TE Dawson Knox did not practise Wednesday; TE Dalton Kincaid (hip) was limited.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -4604,7 +4559,7 @@
      "u": "https://heavy.com/sports/nfl/buffalo-bills/bills-dalton-kincaid-injury-update-dolphins/"
     }
    ],
-   "summary": "Buffalo clinches the AFC's top seed with a win in Miami or a Jacksonville loss. Rookie Kyle McCord starts for the Dolphins with Malik Willis out for the season. The Bills' pass catchers are banged up: DJ Moore, Dalton Kincaid and Dawson Knox all missed Thursday's practice."
+   "summary": "Buffalo clinches the AFC's top seed with a win in Miami or a Jacksonville loss. Rookie Kyle McCord starts for the 1-14 Dolphins with Malik Willis out for the season. The Bills' pass catchers are banged up: DJ Moore (knee) and Dawson Knox sat out, and Dalton Kincaid (hip) was limited."
   },
   "nfl_2026_17_DEN_NE": {
    "at": "2027-01-01T17:06:47Z",
@@ -4661,7 +4616,7 @@
    "summary": "New England, the AFC's No. 7 seed, host Denver on Sunday night needing wins to secure a playoff place. Drake Maye (fractured fibula) is out again, so Tommy DeVito starts, still limited in practice with a chest injury. Denver's Alex Singleton (ankle) has not practised."
   },
   "nfl_2026_17_DET_CHI": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "DET @ CHI",
    "items": [
     {
@@ -4674,24 +4629,6 @@
      "type": "injury"
     },
     {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-31",
-     "team": "CHI",
-     "text": "Did not practise Thursday: RB Kyle Monangai, CB Kyler Gordon, OL Darnell Wright, OL Jonah Jackson.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
-     "team": "DET",
-     "text": "WR Amon-Ra St. Brown (ribs) practised fully.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
      "at": "2026-12-30T12:00:00Z",
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/dan-campbell-ben-johnson-bask-012245091.html",
@@ -4699,6 +4636,24 @@
      "text": "The NFC North title and the No. 2 seed are at stake for both teams.",
      "total": 0,
      "type": "motivation"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.nbcchicago.com/news/local/chicago-bears-injury-report-kyle-monangai-out-coby-bryant-full-go-at-practice/4034359/",
+     "team": "CHI",
+     "text": "RB Kyle Monangai (knee) is on track to miss the game; CB Kyler Gordon, OL Jonah Jackson and CB Jaylon Johnson missed practice.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-29T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.yardbarker.com/nfl/articles/lions_health_heading_into_sundays_game_vs_bears/s1_16931_44775348",
+     "team": "DET",
+     "text": "Brian Branch is in the concussion protocol; Jahmyr Gibbs (hip) and Amon-Ra St. Brown (rib) are expected to play.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -4718,9 +4673,17 @@
     {
      "t": "Ben Johnson shares injury updates on Bears secondary (Yahoo Sports)",
      "u": "https://sports.yahoo.com/nfl/articles/ben-johnson-shares-injury-updates-185539729.html"
+    },
+    {
+     "t": "Bears injury report: Kyle Monangai out",
+     "u": "https://www.nbcchicago.com/news/local/chicago-bears-injury-report-kyle-monangai-out-coby-bryant-full-go-at-practice/4034359/"
+    },
+    {
+     "t": "Lions' health heading into Sunday's game vs. Bears",
+     "u": "https://www.yardbarker.com/nfl/articles/lions_health_heading_into_sundays_game_vs_bears/s1_16931_44775348"
     }
    ],
-   "summary": "A division decider: a Lions win clinches the NFC North, while Chicago is one win from its second straight title, with the No. 2 seed also in play. Detroit is without Penei Sewell; Amon-Ra St. Brown practised fully. Chicago's list is long: Kyle Monangai, Kyler Gordon and two starting linemen missed Thursday."
+   "summary": "A division decider: a Lions win clinches the NFC North, while Chicago is one win from its second straight title, with the No. 2 seed also in play. Detroit is without Penei Sewell; Jahmyr Gibbs and Amon-Ra St. Brown are expected to play. Chicago's RB Kyle Monangai is on track to miss the game, and Kyler Gordon and Jonah Jackson sat out."
   },
   "nfl_2026_17_HOU_GB": {
    "at": "2027-01-01T17:06:47Z",
@@ -4768,7 +4731,7 @@
    "summary": "Houston close Week 17 at Lambeau on Monday night. Green Bay's Josh Jacobs (quad) opened the week unable to practise, and CB Brandon Cisse (ankle) also sat. Houston had six players miss Wednesday's session, including Tank Dell, Woody Marks and Henry To'oTo'o."
   },
   "nfl_2026_17_IND_CLE": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "IND @ CLE",
    "items": [
     {
@@ -4781,15 +4744,6 @@
      "type": "other"
     },
     {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-31",
-     "team": "CLE",
-     "text": "CB Tyson Campbell did not practise; C Elgton Jenkins, OT Tytus Howard and DE Jared Verse were limited.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
      "at": "2026-12-30T12:00:00Z",
      "impact": 0,
      "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
@@ -4797,6 +4751,24 @@
      "text": "DT Maliek Collins is out for the season; QB Deshaun Watson is out for the year.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/cleveland-browns/already-ruling-out-starter-for-week-17-vs-colts/",
+     "team": "CLE",
+     "text": "CB Tyson Campbell (knee) is out; S Grant Delpit, DT Mason Graham and S Ronnie Hickman missed Wednesday's practice.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://heavy.com/sports/nfl/cleveland-browns/already-ruling-out-starter-for-week-17-vs-colts/",
+     "team": "CLE",
+     "text": "The 8-7 Browns need a win to keep their playoff hopes alive.",
+     "total": 0,
+     "type": "motivation"
     }
    ],
    "lg": "nfl",
@@ -4808,23 +4780,18 @@
     {
      "t": "Colts Make QB Decision for Browns Game After 5-Turnover Nightmare (Heavy)",
      "u": "https://heavy.com/sports/nfl/cleveland-browns/colts-qb-decision-turnover-nightmare/"
+    },
+    {
+     "t": "Browns rule out starter for Week 17 vs. Colts",
+     "u": "https://heavy.com/sports/nfl/cleveland-browns/already-ruling-out-starter-for-week-17-vs-colts/"
     }
    ],
-   "summary": "Indianapolis (4-11) sticks with Anthony Richardson after his five-turnover game against Cincinnati. Cleveland keeps evaluating Shedeur Sanders with Deshaun Watson out for the season, and carries a long list: Tyson Campbell did not practise and several starters were limited. DT Maliek Collins is out for the year."
+   "summary": "Indianapolis (4-11) sticks with Anthony Richardson after his five-turnover game. Cleveland (8-7) needs a win to keep playoff hopes alive and keeps evaluating Shedeur Sanders. Todd Monken ruled out CB Tyson Campbell and expects him to be the only absence; Grant Delpit and Mason Graham missed Wednesday."
   },
   "nfl_2026_17_KC_LAC": {
-   "at": "2027-01-01T17:06:47Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "KC @ LAC",
    "items": [
-    {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-final-injury-205714968.html",
-     "team": "KC",
-     "text": "Out: WR Xavier Worthy, DE Felix Anudike-Uzomah, DE Jadon Canady. Questionable: CB L'Jarius Sneed, DE R Mason Thomas.",
-     "total": 0,
-     "type": "injury"
-    },
     {
      "at": "2026-12-31T12:00:00Z",
      "impact": 0,
@@ -4839,18 +4806,27 @@
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-final-injury-205714968.html",
      "team": "LAC",
-     "text": "Out: LB Daiyan Henley, OT Isaiah World (not activated from IR). DL Teair Tart is on season-ending IR.",
+     "text": "DB Deane Leonard, off IR after two full practices, is questionable and expected to play; WR Tre' Harris questionable.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2027-01-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.chiefs.com/news/week-17-injury-report-chiefs-vs-chargers-x3851",
+     "team": "KC",
+     "text": "Out: WR Xavier Worthy, K Harrison Butker (personal), DE Felix Anudike-Uzomah, DB Jadon Canady. Questionable: CB L'Jarius Sneed.",
      "total": 0,
      "type": "injury"
     },
     {
-     "at": "2026-12-31T12:00:00Z",
+     "at": "2027-01-01T12:00:00Z",
      "impact": 0,
-     "src": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-final-injury-205714968.html",
+     "src": "https://www.chiefs.com/news/week-17-injury-report-chiefs-vs-chargers-x3851",
      "team": "LAC",
-     "text": "DB Deane Leonard, off IR after two full practices, is questionable and expected to play; WR Tre' Harris questionable.",
+     "text": "Out: LB Daiyan Henley, OT Isaiah World. Questionable: WR Tre' Harris, DB Deane Leonard. DL Teair Tart on IR.",
      "total": 0,
-     "type": "return"
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -4864,10 +4840,10 @@
      "u": "https://www.chiefs.com/news/week-17-injury-report-chiefs-vs-chargers-x3851"
     }
    ],
-   "summary": "Kansas City visit the Chargers at SoFi on Saturday night with AFC West hopes at stake. Xavier Worthy (shoulder) is out for the first time this season, and Patrick Mahomes has practised fully. The Chargers rule out Daiyan Henley, while DB Deane Leonard may return from injured reserve."
+   "summary": "Kansas City visit the Chargers on Saturday night with AFC West hopes at stake. Xavier Worthy (shoulder) is out, and kicker Harrison Butker is out for personal reasons; Mahomes practised fully. The Chargers rule out Daiyan Henley and Isaiah World, while Deane Leonard, off IR, is questionable."
   },
   "nfl_2026_17_LA_TB": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "LA @ TB",
    "items": [
     {
@@ -4884,27 +4860,27 @@
      "impact": 0,
      "src": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers",
      "team": "LA",
-     "text": "Myles Garrett has swelling in his surgically repaired knee; Colby Parkinson is expected to play.",
+     "text": "Must-win: the Rams are eliminated with a loss.",
+     "total": 0,
+     "type": "motivation"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.buccaneers.com/news/buccaneers-rams-injury-report-dec-30-week-17",
+     "team": "LA",
+     "text": "OLB Myles Garrett (knee) and ILB Omar Speights did not practise Wednesday; Stafford (elbow) was a full participant.",
      "total": 0,
      "type": "injury"
     },
     {
      "at": "2026-12-30T12:00:00Z",
      "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
+     "src": "https://www.buccaneers.com/news/buccaneers-rams-injury-report-dec-30-week-17",
      "team": "TB",
-     "text": "RB Bucky Irving is not expected to play again this season; WR Chris Godwin practised fully.",
+     "text": "RB Bucky Irving and CB Jacob Parrish did not practise; DT Vita Vea, S Antoine Winfield Jr. and LB Josiah Trotter are on IR.",
      "total": 0,
      "type": "injury"
-    },
-    {
-     "at": "2026-12-28T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers",
-     "team": "LA",
-     "text": "Must-win: the Rams are eliminated with a loss.",
-     "total": 0,
-     "type": "motivation"
     }
    ],
    "lg": "nfl",
@@ -4916,12 +4892,16 @@
     {
      "t": "Rams don't expect to have WR Davante Adams back for must-win game at Buccaneers (FOX Sports)",
      "u": "https://www.foxsports.com/articles/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers"
+    },
+    {
+     "t": "Buccaneers-Rams injury report, Dec. 30",
+     "u": "https://www.buccaneers.com/news/buccaneers-rams-injury-report-dec-30-week-17"
     }
    ],
-   "summary": "The 8-7 Rams must win out and need Minnesota to lose twice to reach the playoffs. They are without Puka Nacua and Davante Adams, both on injured reserve, and Matthew Stafford plays through an elbow sprain. Tampa Bay is without Bucky Irving; Chris Godwin practised fully."
+   "summary": "The 8-7 Rams must win out and need Minnesota to lose twice to reach the playoffs. They are without Puka Nacua and Davante Adams, and Myles Garrett missed practice; Matthew Stafford practised fully with an elbow issue. Tampa Bay is without Bucky Irving and put Vita Vea and Antoine Winfield Jr. on injured reserve."
   },
   "nfl_2026_17_LV_ARI": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "LV @ ARI",
    "items": [
     {
@@ -4941,6 +4921,15 @@
      "text": "TE Trey McBride (knee) limited; LB Josh Sweat and CB Denzel Burke did not practise.",
      "total": 0,
      "type": "injury"
+    },
+    {
+     "at": "2026-12-31T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.raiders.com/news/raiders-cardinals-week-17-injury-report",
+     "team": "ARI",
+     "text": "QB Kedon Slovis (chest) did not practise Wednesday or Thursday.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -4956,12 +4945,16 @@
     {
      "t": "Raiders-Cardinals Wednesday Week 17 injury report (Yahoo Sports)",
      "u": "https://sports.yahoo.com/nfl/articles/raiders-cardinals-wednesday-week-17-225110345.html"
+    },
+    {
+     "t": "Raiders-Cardinals Week 17 injury report",
+     "u": "https://www.raiders.com/news/raiders-cardinals-week-17-injury-report"
     }
    ],
    "summary": "Maxx Crosby returned to practice Thursday after missing the last game with a shoulder injury, and Jeremy Chinn practised again. Las Vegas still has three players in the concussion protocol and put Michael Mayer on injured reserve. Arizona sticks with Carson Beck; Trey McBride was limited and Josh Sweat and Denzel Burke sat out."
   },
   "nfl_2026_17_MIN_NYJ": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "MIN @ NYJ",
    "items": [
     {
@@ -4999,6 +4992,15 @@
      "text": "Vikings waived QB Carson Wentz.",
      "total": 0,
      "type": "other"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.foxsports.com/articles/nfl/aaron-glenn-reiterates-that-geno-smith-will-start-vs-vikings-and-not-cade-klubnik-if-his-knee-is-ok",
+     "team": "NYJ",
+     "text": "Geno Smith has a sprained left MCL; C Josh Myers and G Dylan Parham (knees) were limited Wednesday.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -5014,12 +5016,16 @@
     {
      "t": "Jets Notebook: Geno Smith injury update, Cade Klubnik (newyorkjets.com)",
      "u": "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026"
+    },
+    {
+     "t": "Aaron Glenn reiterates Geno Smith will start vs. Vikings if his knee is OK",
+     "u": "https://www.foxsports.com/articles/nfl/aaron-glenn-reiterates-that-geno-smith-will-start-vs-vikings-and-not-cade-klubnik-if-his-knee-is-ok"
     }
    ],
    "summary": "The Jets have won four of five since a 2-8 start, with the defence allowing under 15 points a game since Brian Duker took over play-calling. Geno Smith (knee, likely MCL) was limited in practice and starts if healthy; otherwise rookie Cade Klubnik gets his first start. Minnesota waived Carson Wentz; Kyle Van Noy missed practice."
   },
   "nfl_2026_17_NO_ATL": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "NO @ ATL",
    "items": [
     {
@@ -5086,7 +5092,7 @@
    "summary": "Atlanta starts Daniel Jones again, its fourth starter of the season, with Michael Penix Jr. on injured reserve. The Falcons released edge rusher James Pearce Jr. after fights with teammate Za'Darius Smith. New Orleans put Tyler Shough on injured reserve, so Spencer Rattler starts the final two games. Bijan Robinson and Drake London practised fully."
   },
   "nfl_2026_17_NYG_DAL": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "NYG @ DAL",
    "items": [
     {
@@ -5157,7 +5163,7 @@
    "summary": "The 8-6-1 Giants lead the NFC East and can clinch in Dallas, depending on Washington's result. With J.J. McCarthy's thumb broken and Jaxson Dart out, Jameis Winston starts. Dallas, out of contention, needs independent clearance for CeeDee Lamb, still in the concussion protocol, and put three more players on injured reserve."
   },
   "nfl_2026_17_PHI_SF": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "PHI @ SF",
    "items": [
     {
@@ -5170,29 +5176,29 @@
      "type": "other"
     },
     {
-     "at": "2026-12-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
-     "team": "PHI",
-     "text": "Saquon Barkley is on season-ending IR; DT Jalen Carter and WR DeVonta Smith missed practice.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-30T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
-     "team": "SF",
-     "text": "WRs Mike Evans (Achilles) and Deebo Samuel (shoulder) remain out.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
      "at": "2026-12-28T12:00:00Z",
      "impact": 0,
      "src": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers",
      "team": "PHI",
      "text": "LB Jeremiah Trotter Jr. reportedly tore his ACL and is likely out for the season.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2027-01-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/",
+     "team": "PHI",
+     "text": "Out: WR DeVonta Smith, LT Jordan Mailata, CB Quinyon Mitchell, RB Will Shipley. Doubtful: DT Jalen Carter.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2027-01-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/",
+     "team": "SF",
+     "text": "Out: RB Christian McCaffrey (kidney), WRs Mike Evans and Deebo Samuel, OL Dominick Puni, EDGE Mykel Williams.",
      "total": 0,
      "type": "injury"
     }
@@ -5210,12 +5216,16 @@
     {
      "t": "Nick Sirianni: Eagles could play both Tanner McKee, Cole Payton at 49ers (philadelphiaeagles.com)",
      "u": "https://www.philadelphiaeagles.com/news/nick-sirianni-eagles-could-play-both-tanner-mckee-cole-payton-at-49ers"
+    },
+    {
+     "t": "Eagles-49ers Week 17 injury report analysis",
+     "u": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/"
     }
    ],
-   "summary": "Philadelphia goes west with Tanner McKee at quarterback, Jalen Hurts on injured reserve and Saquon Barkley done for the year; Cole Payton may get packages. The Eagles added Marcus Epps to injured reserve. San Francisco leads the NFC West but is without Mike Evans and Deebo Samuel, and Christian McCaffrey is doubtful."
+   "summary": "Philadelphia goes west with Tanner McKee at quarterback and Jalen Hurts and Saquon Barkley on injured reserve. The Eagles rule out DeVonta Smith, Jordan Mailata and Quinyon Mitchell, and Jalen Carter is doubtful. San Francisco leads the NFC West but rules out Christian McCaffrey (kidney), Mike Evans and Deebo Samuel."
   },
   "nfl_2026_17_PIT_TEN": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "PIT @ TEN",
    "items": [
     {
@@ -5228,15 +5238,6 @@
      "type": "other"
     },
     {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://steelersdepot.com/2026/12/titans-week-17-thursday-injury-report-carnell-tate-expects-to-play-despite-not-practicing-again/",
-     "team": "TEN",
-     "text": "WRs Chimere Dike and Wan'Dale Robinson are out for the year; Carnell Tate expects to play.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
      "at": "2026-12-27T12:00:00Z",
      "impact": 0,
      "src": "https://www.foxsports.com/stories/nfl/steelers-start-rookie-qb-drew-allar-vs-titans-after-benching-will-howard",
@@ -5244,6 +5245,24 @@
      "text": "Pittsburgh holds the last AFC wild-card spot by half a game.",
      "total": 0,
      "type": "motivation"
+    },
+    {
+     "at": "2027-01-01T12:00:00Z",
+     "impact": 0.2,
+     "src": "https://www.steelers.com/news/week-17-injury-report-titans",
+     "team": "PIT",
+     "text": "G Mason McCormick practised off injured reserve and is questionable, no longer ruled out.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2027-01-01T12:00:00Z",
+     "impact": 0,
+     "src": "https://www.steelers.com/news/week-17-injury-report-titans",
+     "team": "TEN",
+     "text": "Out: WR Carnell Tate, CB Cor'Dale Flott. Questionable: S Kevin Winston Jr., DT Solomon Thomas, LB James Williams.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -5259,12 +5278,16 @@
     {
      "t": "Steelers start rookie QB Drew Allar vs. Titans after benching Will Howard (FOX Sports)",
      "u": "https://www.foxsports.com/stories/nfl/steelers-start-rookie-qb-drew-allar-vs-titans-after-benching-will-howard"
+    },
+    {
+     "t": "Week 17 injury report: Titans",
+     "u": "https://www.steelers.com/news/week-17-injury-report-titans"
     }
    ],
-   "summary": "Pittsburgh has lost three straight but holds the last AFC wild-card spot by half a game. Rookie Drew Allar makes his first start, with Will Howard benched and Mason Rudolph out for the season with a hamstring tear. Tennessee lost Chimere Dike and Wan'Dale Robinson for the year; Carnell Tate expects to play despite not practising."
+   "summary": "Pittsburgh has lost three straight but holds the last AFC wild-card spot by half a game. Rookie Drew Allar makes his first start with Mason Rudolph out. Guard Mason McCormick, designated to return from injured reserve, is questionable. Tennessee rules out Carnell Tate and Cor'Dale Flott."
   },
   "nfl_2026_17_SEA_CAR": {
-   "at": "2027-01-01T00:06:08Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "SEA @ CAR",
    "items": [
     {
@@ -5313,27 +5336,9 @@
    "summary": "Seattle gets Zach Charbonnet back from the concussion protocol, with him practising fully, and designated George Holani to return from injured reserve. Quenton Nelson and DeMarcus Lawrence missed Wednesday's practice. Carolina's Damien Lewis is doubtful; Darren Waller, who missed three games, was limited and may return."
   },
   "nfl_2026_17_WAS_JAX": {
-   "at": "2027-01-01T17:06:47Z",
+   "at": "2027-01-02T00:05:47Z",
    "game": "WAS @ JAX",
    "items": [
-    {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nfl/commanders/onsi/commanders-jaguars-final-injury-report-week-17",
-     "team": "WAS",
-     "text": "Out: WR Treylon Burks, S Quan Martin, S Percy Butler. Questionable: WR Stefon Diggs (illness), LT Brandon Coleman, C Lucas Patrick.",
-     "total": 0,
-     "type": "injury"
-    },
-    {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nfl/commanders/onsi/commanders-jaguars-final-injury-report-week-17",
-     "team": "WAS",
-     "text": "DE Charles Omenihu (calf), out three straight games, is questionable after two limited practices.",
-     "total": 0,
-     "type": "return"
-    },
     {
      "at": "2026-12-31T12:00:00Z",
      "impact": 0,
@@ -5344,15 +5349,6 @@
      "type": "add"
     },
     {
-     "at": "2026-12-31T12:00:00Z",
-     "impact": 0,
-     "src": "https://www.si.com/nfl/commanders/onsi/commanders-jaguars-final-injury-report-week-17",
-     "team": "JAX",
-     "text": "Out: WR Brian Thomas Jr., G Wyatt Milum, DE Zach Durfee. Questionable: Travis Hunter (thumb), S Jessie Bates (concussion).",
-     "total": 0,
-     "type": "injury"
-    },
-    {
      "at": null,
      "impact": 0,
      "src": "https://sports.yahoo.com/nfl/articles/dan-quinn-commanders-talking-heavy-214723699.html",
@@ -5360,6 +5356,33 @@
      "text": "Both teams are in playoff races with two weeks left.",
      "total": 0,
      "type": "motivation"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://commanders.com/news/commanders-vs-jaguars-week-17-injury-report",
+     "team": "WAS",
+     "text": "Out: WR Treylon Burks, S Quan Martin, S Percy Butler. Questionable: WR Stefon Diggs, T Brandon Coleman, C Lucas Patrick.",
+     "total": 0,
+     "type": "injury"
+    },
+    {
+     "at": "2026-12-30T12:00:00Z",
+     "impact": 0,
+     "src": "https://commanders.com/news/commanders-vs-jaguars-week-17-injury-report",
+     "team": "WAS",
+     "text": "DE Charles Omenihu (calf), out three straight games, is questionable after limited practices Wednesday and Thursday.",
+     "total": 0,
+     "type": "return"
+    },
+    {
+     "at": "2026-12-29T12:00:00Z",
+     "impact": 0,
+     "src": "https://clutchpoints.com/nfl/jacksonville-jaguars/jaguars-news-travis-hunter-returns-practice-thumb-injury-before-commanders-game",
+     "team": "JAX",
+     "text": "WR Brian Thomas Jr., S Jessie Bates and G Wyatt Milum missed Tuesday; Travis Hunter (thumb) was limited and uncertain.",
+     "total": 0,
+     "type": "injury"
     }
    ],
    "lg": "nfl",
@@ -5371,14 +5394,22 @@
     {
      "t": "NFL news roundup: Thursday, Dec. 31",
      "u": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-31"
+    },
+    {
+     "t": "Commanders vs. Jaguars Week 17 injury report",
+     "u": "https://commanders.com/news/commanders-vs-jaguars-week-17-injury-report"
+    },
+    {
+     "t": "Travis Hunter returns to practice before Commanders game",
+     "u": "https://clutchpoints.com/nfl/jacksonville-jaguars/jaguars-news-travis-hunter-returns-practice-thumb-injury-before-commanders-game"
     }
    ],
-   "summary": "Two playoff chasers meet in Jacksonville on Saturday with two weeks left. Washington rule out Treylon Burks, Quan Martin and Percy Butler, with Stefon Diggs (illness) back at practice and questionable. Jacksonville are without Brian Thomas Jr.; Travis Hunter and Jessie Bates are questionable."
+   "summary": "Two playoff chasers meet in Jacksonville on Saturday. Washington's final report rules out Treylon Burks, Quan Martin and Percy Butler; Stefon Diggs (illness) and Charles Omenihu are questionable after limited Thursday work. Jacksonville are without Brian Thomas Jr.; Travis Hunter (thumb) returned to practice on a limited basis."
   }
  },
  "meta": {
-  "at": "2027-01-01T17:12:00Z",
-  "games": 19,
-  "note": "4 NFL, 6 NBA (new game day) and 9 EPL refreshed"
+  "at": "2027-01-02T00:10:00Z",
+  "games": 14,
+  "note": "13 NFL (final Week 17 reports) and 1 EPL refreshed"
  }
 }
